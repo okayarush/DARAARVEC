@@ -18,6 +18,10 @@
 </p>
 
 <p align="center">
+  <strong>Demo Video:</strong> <a href="https://youtu.be/5y3ZPF2Ymcg">https://youtu.be/5y3ZPF2Ymcg</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Model-BharatGen%20Param%202%201.4B-FF4B00?style=flat-square" alt="BharatGen Param 2 1.4B" />
   <img src="https://img.shields.io/badge/LLMs%20Used-0-0D0C0B?style=flat-square" alt="0 LLMs Used" />
   <img src="https://img.shields.io/badge/Python-3.11%2B-1A1816?style=flat-square" alt="Python 3.11+" />

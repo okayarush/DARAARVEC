@@ -36,7 +36,10 @@ from daraarvec.signals.space import load_active_space, load_calibration
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-BB_DIR = "logs/blackbox"
+IS_VERCEL = bool(os.environ.get("VERCEL"))
+if IS_VERCEL:
+    os.environ.setdefault("DARAARVEC_WARM", "0")
+BB_DIR = "/tmp/daraarvec/logs/blackbox" if IS_VERCEL else "logs/blackbox"
 MODE_NAMES = {"F1": "Cable Corrosion & Fracture", "F2": "Joint & Suspender Fatigue", "F3": "Excessive Dead Load",
               "F4": "Overloading & Resonance", "F5": "Foundation & Pier Scour", "N0": "Routine / Cosmetic Noise"}
 PROVENANCE = {

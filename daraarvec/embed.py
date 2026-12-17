@@ -19,7 +19,8 @@ import numpy as np
 from daraarvec.config import EMBED_DIM, MODEL_ID
 
 CACHE_DIR = "data/cache"
-CALL_LOG_PATH = "logs/param2_calls.jsonl"
+_WRITABLE_CACHE_DIR = "/tmp/daraarvec/cache" if os.environ.get("VERCEL") else CACHE_DIR
+CALL_LOG_PATH = "/tmp/daraarvec/param2_calls.jsonl" if os.environ.get("VERCEL") else "logs/param2_calls.jsonl"
 POOLING = "latent-attention pooler + masked mean over text tokens (model.encode, no instruction), L2-normalized"
 
 _lock = threading.Lock()
@@ -47,8 +48,13 @@ def _load():
         return _model, _tokenizer
     with _lock:
         if _model is None:
-            import torch
-            from transformers import AutoModel, AutoTokenizer
+            try:
+                import torch
+                from transformers import AutoModel, AutoTokenizer
+            except ImportError as e:
+                raise RuntimeError(
+                    "Local Param 2 model requires torch and transformers; set PARAM2_PROVIDER=api for serverless."
+                ) from e
             dev = _pick_device()
             dtype = torch.float32 if dev == "cpu" else torch.bfloat16  # card precision is bf16; fp32 on CPU
             tok = AutoTokenizer.from_pretrained(MODEL_ID, trust_remote_code=True)
@@ -142,22 +148,25 @@ def _key(text: str) -> str:
     return hashlib.sha256(f"{pre}{MODEL_ID}|{EMBED_DIM}|{text}".encode("utf-8")).hexdigest()
 
 
-def _cache_path(key: str) -> str:
-    return os.path.join(CACHE_DIR, key[:2], key + ".npy")
+def _cache_path(key: str, root: str = CACHE_DIR) -> str:
+    return os.path.join(root, key[:2], key + ".npy")
 
 
 def _cache_get(key: str) -> np.ndarray | None:
-    p = _cache_path(key)
-    try:
-        v = np.load(p)
-    except (FileNotFoundError, ValueError, OSError):
-        return None
-    return v if v.shape == (EMBED_DIM,) else None
+    roots = (CACHE_DIR, _WRITABLE_CACHE_DIR) if _WRITABLE_CACHE_DIR != CACHE_DIR else (CACHE_DIR,)
+    for root in roots:
+        try:
+            v = np.load(_cache_path(key, root))
+            if v.shape == (EMBED_DIM,):
+                return v
+        except (FileNotFoundError, ValueError, OSError):
+            continue
+    return None
 
 
 def _cache_put(key: str, v: np.ndarray) -> None:
     """Atomic write (temp file + os.replace) so concurrent readers never see a partial file."""
-    p = _cache_path(key)
+    p = _cache_path(key, _WRITABLE_CACHE_DIR)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=os.path.dirname(p), suffix=".tmp")
     try:

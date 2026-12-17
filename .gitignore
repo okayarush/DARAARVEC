@@ -6,3 +6,5 @@ logs/
 data/cache/
 __pycache__/
 video/footage/
+.vercel
+.env*

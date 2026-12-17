@@ -1,0 +1,16 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+web/node_modules
+video
+submission
+DaraarVec_Presentation_Source
+presentation_assets
+assets
+phases
+scripts
+tests
+logs
+.env
+.DS_Store

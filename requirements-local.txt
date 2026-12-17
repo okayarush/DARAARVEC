@@ -1,0 +1,5 @@
+-r requirements.txt
+torch>=2.2
+transformers>=4.44
+pytest>=8
+uvicorn[standard]>=0.29
