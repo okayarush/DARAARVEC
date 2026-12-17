@@ -1,214 +1,280 @@
-# DaraarVec — Cross-Lingual Structural Decay & Collapse Radar
+<p align="center">
+  <img src="assets/banner.svg" alt="DaraarVec — Cross-Lingual Structural Decay & Collapse Radar" width="100%" />
+</p>
 
-A read-only sidecar for a grievance portal. It reads citizen complaints in any Indian script, Hinglish or English, and scores each one against five engineering failure mechanisms. It groups retellings of the same observation across languages. It then turns the evidence into asset-level alerts, inspection briefs and a replayable audit log.
+<h1 align="center">DARAARVEC</h1>
 
-**BharatGen Param 2 Embedding is the only AI model in the product.** The system uses no LLM, no second embedding model, no reranker and no ML language detection, and it generates no text. Everything after the embedding is deterministic arithmetic:
-- Unicode script ranges;
-- cosine similarity;
-- NumPy PCA;
-- graph rules;
-- least squares;
-- static JSON templates.
+<p align="center">
+  <strong>Cross-Lingual Structural Decay &amp; Collapse Radar</strong><br/>
+  <em>THE COMPLAINT WAS FILED. THE WARNING WAS NEVER CONNECTED.</em>
+</p>
 
-> All citizen reports in this repository are **synthetic** (see [data/README_SYNTHETIC.md](data/README_SYNTHETIC.md)). The Morbi collapse of 30 Oct 2022 is real. The reports around it are a hand-authored reconstruction. Nothing here shows that the collapse could have been prevented.
+<p align="center">
+  An infrastructure intelligence layer that connects multilingual citizen grievances across existing government reporting systems to identify related structural failure patterns.
+</p>
+
+<p align="center">
+  <strong>BharatGen Embeddathon 2026</strong> · <strong>Techfest 2026–27</strong> · <strong>IIT Bombay</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Model-BharatGen%20Param%202%201.4B-FF4B00?style=flat-square" alt="BharatGen Param 2 1.4B" />
+  <img src="https://img.shields.io/badge/LLMs%20Used-0-0D0C0B?style=flat-square" alt="0 LLMs Used" />
+  <img src="https://img.shields.io/badge/Python-3.11%2B-1A1816?style=flat-square" alt="Python 3.11+" />
+  <img src="https://img.shields.io/badge/Backend-FastAPI-1A1816?style=flat-square" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Frontend-React%2019%20%2B%20D3-1A1816?style=flat-square" alt="React 19 + D3" />
+</p>
 
 ---
 
-## Run it
+## The Problem
 
-```bash
-# Python 3.11+, from the repo root
-uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
-(cd web && npm install && npm run build)          # builds web/dist
+Citizens already report infrastructure hazards through national and state grievance portals (CPGRAMS, SWAGAT, Aaple Sarkar, CM helplines). Yet those observations arrive across **languages, scripts, departments, locations, and days**.
 
-.venv/bin/uvicorn server.app:app --port 8000       # serves API + UI at http://localhost:8000
-```
+One citizen reports rusted cable runoff in Gujarati under *Tourism*; another reports deck bounce in Hinglish under *Municipal Services*; a third reports loose suspender bolts in Marathi under *PWD*. Each complaint is treated as an isolated administrative ticket, so converging warnings of a single structural failure are never connected.
 
-To work on the frontend, run `cd web && npm run dev` (it proxies `/api` to `:8000`).
+<p align="center">
+  <img src="assets/problem_flow.svg" alt="Citizen reports to missing intelligence layer vs DaraarVec sidecar" width="100%" />
+</p>
 
-At startup the server runs two batches through the full pipeline:
-- the Morbi replay (`replay`);
-- the sample portal export (`demo`).
+**Example — Same Physical Hazard (`F1` Cable Corrosion) Across Scripts:**
 
-Both batches use the vector cache in `data/cache`, so a fresh checkout makes **0 model calls** for the bundled data. The model loads in a background thread for live scoring. Set `DARAARVEC_WARM=0` to skip that.
-
-### Embedding provider
-
-| env | default | meaning |
+| Script / Language | Citizen Observation | Routed Portal Queue |
 |---|---|---|
-| `PARAM2_PROVIDER` | `local` | `local` runs `bharatgenai/Param2-Embedding-1.4B` through transformers (MPS/CUDA/CPU); `api` uses the hosted endpoint |
-| `PARAM2_API_URL` | – | hosted endpoint (POST `{"model","input":[...]}`; accepts `data[].embedding` or `embeddings`) |
-| `PARAM2_API_KEY` | – | Bearer token, read from the environment only and never logged |
+| Gujarati (`gu`) | *"પુલના મુખ્ય દોરડા પર કાટ લાગી ગયો છે, થોડા તાર તૂટી ગયા છે"* | Municipal / Heritage |
+| Hindi (`hi`) | *"पुल की मोटी रस्सी पर जंग लगी है, कुछ तार टूटकर बाहर निकल आए हैं"* | Public Works |
+| Hinglish (`hinglish`) | *"cable ko chhua to haath pe laal-bhura rang lag gaya, naya paint tha phir bhi"* | Painting / Maintenance |
+| Tamil (`ta`) | *"பாலத்தின் கம்பியில் துரு பிடித்து சில கம்பிகள் அறுந்துள்ளன"* | General Grievance |
 
-Settings can also live in a local `.env` file. It is git-ignored and readable only by its owner, and real environment variables override it. `PARAM2_API_MODEL` sets the hosted model name and defaults to `param2-embedding`.
-
-**Hosted vs local, measured on 17 Dec 2026 over the 72 replay texts.**
-- The hosted endpoint returns 2048-d unit vectors.
-- After the same truncation to 1024 dimensions, the per-text cosine to the local model is ≥ 0.9999.
-- The pairwise-similarity correlation is 1.000, and the largest difference in any pairwise similarity is 0.002.
-- Calibrated thresholds therefore carry over unchanged. The replay's first RED (28 Oct 08:15), precision/recall and the demo triage are identical under both providers.
-
-API calls retry 3 times with exponential backoff. Authentication and request errors (4xx) fail at once instead of retrying. Cache keys carry a provider prefix, so vectors from different providers are never mixed. **If you switch to `api`,** check that the vectors match the local ones. If they don't, recalibrate:
-
-```bash
-python -m daraarvec.anchors build --force && python -m daraarvec.lens fit --force   # anchors + lens in the new space
-python -m daraarvec.evaluate --real                                  # re-derive λ, τ, cluster threshold
-python -m daraarvec.intel.validate                                   # LCI / per-mode validation
-```
-
-### Tests
-```bash
-.venv/bin/python -m pytest -q -m "not integration"   # 118 tests, stubbed embeddings, never touch the network
-.venv/bin/python -m pytest -q -m integration         # real model
-```
+Without cross-lingual semantic alignment, these four tickets sit in separate queues and never trigger an asset-level structural review.
 
 ---
 
-## Every Param 2 call is counted
+## The Solution
 
-- `daraarvec/embed.py` is the only module that turns text into vectors. Each batch it embeds is appended to `logs/param2_calls.jsonl` with:
-  - timestamp;
-  - provider;
-  - number of texts;
-  - cache hits and misses;
-  - latency.
-- The top bar shows calls this session and calls in the log over its lifetime. Click it to open the log.
-- Each batch reports `model_calls` and `cache_hits` separately.
+DaraarVec operates as a **read-only intelligence sidecar** over existing grievance exports and live portal streams:
+
+1. **Cross-Lingual Semantic Alignment (BharatGen Param 2 Embedding):** Embeds every complaint—across Indic scripts, Hinglish, and English—into a shared 1024-dimensional unit vector space (`bharatgenai/Param2-Embedding-1.4B`).
+2. **Language-Neutral Lens:** Removes per-script offsets and embedding anisotropy (`z = unit(x − μ_script)`) fitted unsupervised on unlabeled background text (`daraarvec/lens.py`).
+3. **v3 Contrastive Failure Matching:** Scores each report against five engineering failure modes (`F1` Cable Corrosion, `F2` Joint & Suspender Fatigue, `F3` Excessive Dead Load, `F4` Overloading & Resonance, `F5` Foundation & Pier Scour) versus routine/cosmetic sub-types (`N0`), combining citizen-voice symptom prototypes and a 7-nearest-neighbour vote from the calibration split (`daraarvec/scoring.py`, `daraarvec/anchor_bank.py`).
+4. **Evidence Clustering & Verbatim Spam Collapse:** Groups cross-lingual retellings of the same observation via mode-gated single-linkage clustering (`cos ≥ 0.60`), while collapsing copy-paste spam (`cos ≥ 0.97`) so repeated identical posts add zero artificial evidence (`daraarvec/cluster.py`, `daraarvec/pipeline.py`).
+5. **Causal Temporal Analysis & Auditability:** Computes asset-level **Collapse Pressure** (noisy-OR with 24 h half-life, 96 h horizon, and `1/√k` echo discount), **Drift Velocity**, **Language Convergence Index (LCI)**, **Failure Fingerprints**, **Near-Miss Radar**, **Static Inspection Briefs**, and a **Black Box** append-only JSONL log (`daraarvec/intel/`).
 
 ---
 
-## How it works
+## How It Works
 
-| step | method | where |
+<p align="center">
+  <img src="assets/architecture.svg" alt="DaraarVec Implemented v3 Pipeline Architecture" width="100%" />
+</p>
+
+| Stage | Method / Formula | Code Location |
 |---|---|---|
-| Script | Unicode block ranges, not a model | `script_tag.py` |
-| Language-neutral lens | `z = unit(x − μ_script)` removes the per-script offset in Param 2 space | `lens.py` |
-| Contrastive margin | `M = max cos(z, F₁..₅) − λ·cos(z, N₀)`; structural if `M > τ` | `scoring.py` |
-| Incidents | mode-gated single-link clustering at cos ≥ 0.62 | `cluster.py` |
-| Collapse pressure | noisy-OR, β = 0.30, 24 h half-life, 96 h horizon, echo discount 1/√k; AMBER ≥ 0.35, RED ≥ 0.65 | `drift.py` |
-| Causal streaming | every alert is computed only from reports received up to that moment | `pipeline.py` |
-
-Calibrated on the calibration split only: λ = 0.95, τ = 0.25, cluster threshold = 0.62, θ_velocity = 0.04. The values are in [outputs/calibration.json](outputs/calibration.json). On the held-out test split, precision is 0.91 and recall is 0.79. See [outputs/ablation.md](outputs/ablation.md) and the **Precision & Recall** screen.
-
-### Intelligence layers (`daraarvec/intel/`)
-
-**Incident Genealogy** (`genealogy.py`)
-- Edges are drawn only between reports with the same asset *and* the same mechanism. Sharing an asset is never enough.
-- *Echo* edges link reports inside one incident cluster.
-- A *convergent* edge links independent clusters. It requires Δt ≤ 72 h and has weight cos·e^(−Δt/48 h).
-- Each edge stores its cosine and Δt.
-
-**Language Convergence Index** (`convergence.py`)
-
-`LCI = V · (0.5 + 0.5·D) · A · T`, where:
-- `V = 1 − e^(−n_eff/3)`, with `n_eff = Σ √|cluster|`;
-- `D` is the Gini–Simpson diversity of originating scripts;
-- `A` is the mean cosine from cluster centroids to the mode anchor;
-- `T = e^(−IQR(t)/24 h)`.
-
-**Failure Fingerprint** (`fingerprint.py`)
-- Each mode has its own direction, `unit(fᵢ − n₀)`, and its own pressure curve.
-- The confidence band is a leave-one-cluster-out jackknife.
-- Slope is reported only when the window holds 3 or more points.
-- Evidence states: NO EVIDENCE / SINGLE OBSERVATION / THIN / CORROBORATED.
-- This measures *how reports change*, not the physical deterioration of the structure.
-
-**Near-Miss Radar** (`nearmiss.py`)
-- Covers reports with τ − 0.12 ≤ M < τ.
-- For each, it shows the exact gap, the nearest mechanism, the N₀ penalty, and the corroboration that would change the result.
-
-**Coverage** (`coverage.py`)
-- States: ELEVATED / LOW REPORTED RISK / OBSERVED – NO STRUCTURAL SIGNAL / INSUFFICIENT OBSERVATIONS.
-- An asset is **never** labelled "safe". Silence is not safety.
-
-**Inspection brief** (`inspection.py`, `data/inspection_checklists.json`)
-- Static checklists per mechanism, ordered by pressure.
-- Each item links to the ticket IDs that triggered it.
-- Every brief ends with a footer saying that on-site verification by a qualified structural engineer is required.
-
-**Black Box** (`blackbox.py`)
-- An append-only JSONL log of:
-  - ingest;
-  - embed;
-  - score;
-  - decision;
-  - cluster;
-  - state;
-  - alert transitions;
-  - officer actions.
-- `reconstruct(asset, t)` rebuilds the state from the log alone. A test checks it against a rerun of the pipeline on the same prefix.
-
-**CSV ingest** (`ingest.py`)
-- Accepts UTF-8 (with or without BOM) and UTF-16, and detects the delimiter.
-- Each row gets a status: ok / repaired / duplicate / quarantined.
-- Rows whose embedding failed stay as `pending_embed`.
-- **No row is dropped silently.** Quarantined and unscored rows can be exported.
-
-### Validation findings (from [outputs/lci_validation.md](outputs/lci_validation.md))
-
-- **A spam vulnerability, found and fixed.**
-  - With only the 1/√k echo discount, re-posting reports verbatim pulled the first RED forward from 28 Oct 08:15 to 26 Oct 20:01.
-  - A report with cos ≥ 0.97 to an earlier report on the same asset now adds no evidence. With that rule the first RED goes back to 08:15.
-  - Cross-lingual retellings sit well below 0.97, so they still count, as discounted echoes.
-- **Per-mode vs global direction.** Mode accuracy is 0.87 for argmax per-mode stress against 0.85 for anchor cosine. The fingerprint uses per-mode pressure. The asset alert still uses the calibrated global pressure.
-- **Linkage.**
-  - Complete linkage scores better on the replay (pairwise F1 0.70 vs 0.34) but worse on the calibration data (0.24 vs 0.36).
-  - Single linkage stays, so that the replay, which is test data, is never used for tuning.
-  - Known cost: chaining merges F4 reports, giving 2 clusters where gold has 12 independent observations. That under-counts independence, which is the conservative direction.
+| **1. CSV Ingest** | UTF-8 / UTF-16 detection, delimiter repair, quarantine (`ok` / `repaired` / `duplicate` / `quarantined`; no silent drops) | [`daraarvec/intel/ingest.py`](daraarvec/intel/ingest.py) |
+| **2. Script Tagging** | Deterministic Unicode block ranges (12 Indic scripts + Latin English/Hinglish stopword rule; 0 ML) | [`daraarvec/script_tag.py`](daraarvec/script_tag.py) |
+| **3. Embedding** | `bharatgenai/Param2-Embedding-1.4B` (2048-d truncated to 1024-d, L2-normalized), SHA-256 disk cache + JSONL call log | [`daraarvec/embed.py`](daraarvec/embed.py) |
+| **4. Language-Neutral Lens** | `z = unit(x − μ_script)` with `shrink = 8.0`, fitted unsupervised on unlabeled background corpus | [`daraarvec/lens.py`](daraarvec/lens.py) |
+| **5. v3 Contrastive Margin** | `M(z) = max_i topk_3(P_i) − 0.9·max_j cos(z, R_j) + 0.1·knn_vote_7(z)`; `Structural Risk` iff `M > 0.00` | [`daraarvec/scoring.py`](daraarvec/scoring.py) |
+| **6. Incident Clustering** | Mode-gated single-linkage clustering (`cos ≥ 0.60`, `Δt ≤ 72 h`) + verbatim collapse (`cos ≥ 0.97`) | [`daraarvec/cluster.py`](daraarvec/cluster.py) |
+| **7. Collapse Pressure & Drift** | Causal noisy-OR (`β = 0.30`, `t½ = 24 h`, `1/√k` echo discount); `AMBER ≥ 0.35`, `RED ≥ 0.65` or multi-mode velocity | [`daraarvec/drift.py`](daraarvec/drift.py), [`daraarvec/pipeline.py`](daraarvec/pipeline.py) |
+| **8. Intelligence & Audit** | Genealogy, `LCI = V·(0.5+0.5D)·A·T`, jackknife Fingerprint, Near-Miss Radar, static Inspection Briefs, Black Box replay | [`daraarvec/intel/`](daraarvec/intel/) |
 
 ---
 
-## Morbi replay: what is and is not claimed
+## Model Transparency
 
-The replay screen labels every panel with one of four kinds of provenance:
+**BharatGen Param 2 Embedding (`bharatgenai/Param2-Embedding-1.4B`) is the sole AI model in DaraarVec.**  
+A full audit of `daraarvec/` and `server/` confirms: **0 LLM calls, 0 secondary embedding models, 0 rerankers, 0 ML language detectors, and 0 runtime text generation.** Every step after `daraarvec/embed.py` is deterministic NumPy/Python arithmetic and static JSON templates.
 
-| chip | meaning |
+### Every Model Call in the Application
+
+| Model | Purpose | Input | Output | API / Code Location |
+|---|---|---|---|---|
+| `bharatgenai/Param2-Embedding-1.4B` | Embed live single-complaint queries (`POST /api/score`) | `list[str]` (1 citizen text) | `(1, 1024)` float32 unit vector | [`server/app.py`](server/app.py#L246) → [`daraarvec/embed.py`](daraarvec/embed.py#L194) |
+| `bharatgenai/Param2-Embedding-1.4B` | Embed batch CSV / replay / upload records | `list[str]` (chunk size 16) | `(n, 1024)` float32 unit vectors | [`daraarvec/pipeline.py`](daraarvec/pipeline.py#L79) → [`daraarvec/embed.py`](daraarvec/embed.py#L194) |
+| `bharatgenai/Param2-Embedding-1.4B` | Offline: build PRD failure anchors (`F1`–`F5`, `N0`) | Anchor descriptions + phrases | `data/anchors.npy` | [`daraarvec/anchors.py`](daraarvec/anchors.py#L58) → [`daraarvec/embed.py`](daraarvec/embed.py#L194) |
+| `bharatgenai/Param2-Embedding-1.4B` | Offline: fit unsupervised Language-Neutral Lens | Unlabeled `calib` + `export` texts + anchors | `data/lens.npz`, `data/anchors_lens.npy` | [`daraarvec/lens.py`](daraarvec/lens.py#L125) → [`daraarvec/embed.py`](daraarvec/embed.py#L194) |
+| `bharatgenai/Param2-Embedding-1.4B` | Offline: build v3 citizen-voice bank & `calib` 7-NN index | `SYMPTOMS`, `ROUTINE`, `calib` texts | `data/anchor_bank_lens.npz` | [`daraarvec/anchor_bank.py`](daraarvec/anchor_bank.py#L129) → [`daraarvec/embed.py`](daraarvec/embed.py#L194) |
+| `bharatgenai/Param2-Embedding-1.4B` | Evaluation script (`python -m daraarvec.evaluate`) | Validation + export + replay texts | `outputs/eval_report.json` | [`daraarvec/evaluate.py`](daraarvec/evaluate.py#L103) → [`daraarvec/embed.py`](daraarvec/embed.py#L194) |
+
+Every call is logged to `logs/param2_calls.jsonl` (timestamp, provider, text count, caller) and surfaced live in the UI top bar (`GET /api/meta`, `GET /api/calls`). Bundled datasets (`morbi_replay.jsonl`, `aaple_sarkar_morbi_export.csv`, `validation_labeled.csv`) are pre-cached in `data/cache/`, so startup makes **0 model calls**.
+
+### External APIs & Services Disclosure
+
+- **Optional Hosted Param 2 HTTP API (`PARAM2_PROVIDER=api`):** `daraarvec/embed.py` posts `{"model", "input"}` via `httpx` with `Authorization: Bearer $PARAM2_API_KEY` (3 retries with exponential backoff; 4xx fails immediately).
+- **Local Model Weights (`PARAM2_PROVIDER=local`, default):** Downloads `bharatgenai/Param2-Embedding-1.4B` via `transformers` (`AutoModel` / `AutoTokenizer` with `trust_remote_code=True`) on first uncached live call.
+- **No Other Runtime External APIs:** The backend makes zero calls to OpenAI, Anthropic, ElevenLabs, Google, or external translation/geocoding services. The Implementation Guide page (`web/src/data/states.ts`) contains static reference hyperlinks to official Indian state grievance portals.
+
+---
+
+## Product Screenshots
+
+All screenshots below are captured directly from the running DaraarVec application.
+
+| Signal Lab (Live Cross-Lingual Scoring + 2D PCA) | Incident Genealogy (Cross-Lingual Echo & Convergence Graph) |
 |---|---|
-| **VERIFIED HISTORICAL** | public facts only: reopening on 26 Oct 2022, collapse on 30 Oct ~18:30 IST, the mechanisms named by the SIT |
-| **SYNTHETIC** | the 72 citizen reports (hand-authored) |
-| **RETROSPECTIVE EXPERIMENT** | DaraarVec run causally over those reports |
-| **COUNTERFACTUAL** | the alert timeline and the what-if sliders |
+| ![Signal Lab](assets/screenshots/signal_lab.jpg) | ![Incident Genealogy](assets/screenshots/incident_genealogy.jpg) |
+| *Scores any live complaint in any Indic script, Hinglish, or English against `F1`–`F5` and `N0`, projecting it onto the 2D PCA map alongside nearest calibration examples.* | *Links same-asset, same-mode reports across scripts: solid orange arcs show independent cross-lingual convergence (`Δt ≤ 72 h`); dashed arcs show discounted echoes.* |
 
-- On this synthetic reconstruction, the first RED transition is at **28 Oct 08:15 IST, 58 h before the collapse**. It fires after 6 corroborating reports.
-- The banner takes this value from the Black Box. It is not hard-coded.
-- The PRD's hypothesis of "28 Oct 14:20" is shown as a hypothesis, next to the measured value.
-- The what-if simulator recomputes the alert time, precision and recall when τ, λ or the cluster threshold changes.
+| Failure Fingerprint & Collapse Drift | Morbi Forensic Replay (Synthetic Reconstruction) |
+|---|---|
+| ![Failure Fingerprint](assets/screenshots/failure_fingerprint.jpg) | ![Morbi Replay](assets/screenshots/morbi_replay.jpg) |
+| *Per-mode pressure radar with leave-one-cluster-out jackknife bands, evidence status (`CORROBORATED` / `THIN` / `SINGLE OBSERVATION`), and hourly Collapse Drift ribbon.* | *Causal hour-by-hour replay over 72 synthetic reports reconstructed around the 30 Oct 2022 Morbi collapse mechanisms, with explicit provenance tags (`VERIFIED HISTORICAL`, `SYNTHETIC`, `RETROSPECTIVE EXPERIMENT`, `COUNTERFACTUAL`).* |
 
----
-
-## Product walkthrough
-
-COLLECT → CONNECT → ANALYSE → ANTICIPATE → ACT → PROOF, on the left rail:
-
-1. **Command Centre**:
-   - KPIs;
-   - a schematic Morbi site plan, where each beacon's pulse period is 1 / pressure;
-   - a coverage-aware asset register.
-2. **Batch Triage**: upload a CSV, validate, embed, then a sorting animation. You get the structural / near-miss / routine / unscored queues, plus escalation (written to the Black Box) and CSV exports.
-3. **Signal Lab**: score any sentence live and see where it lands in the lens PCA.
-4. **Incident Genealogy**: a time × mechanism graph with a scrubber and edge provenance.
-5. **Fingerprint & Drift**: per-mode radar with a jackknife band, plus the seismic ribbon.
-6. **Near-Miss Radar**: a draggable τ ring and the review queue.
-7. **Morbi Forensic Replay**: a symbolic evidence bridge, conventional queue vs DaraarVec, and the what-if.
-8. **Inspection Brief**: printable as a one-page PDF.
-9. **Black Box**: scrub to any instant to see the reconstructed state and evidence chain.
-10. **Precision & Recall**: confusion zone, threshold curve, per-language and per-tier breakdown, named failures.
-
-### Design notes
-- "Concrete & Signal":
-  - concrete `#EDE7DF`, void `#0D0C0B`, alert `#FF4B00`, signal `#E6D14A`;
-  - type: Anton display, Archivo body, JetBrains Mono for data, Noto for Indic scripts;
-  - every animation encodes data.
-- `prefers-reduced-motion` is honoured.
-- **No map of India is drawn.** A hand-traced national outline could misstate official boundaries, so the Command Centre uses a schematic, not-to-scale site plan of the Morbi assets. A licensed Survey of India base layer can be added for deployment.
+| Precision & Recall Audit | Printable Site Inspection Brief |
+|---|---|
+| ![Precision & Recall](assets/screenshots/precision_recall.jpg) | ![Inspection Brief](assets/screenshots/inspection_brief.jpg) |
+| *Live Confusion Zone, threshold sweep, per-language/per-tier breakdowns, and named false positives/negatives from `outputs/eval_report.json`.* | *Mechanism-ordered checklist linked to triggering ticket IDs, ending with the mandatory on-site structural engineer verification notice.* |
 
 ---
 
-## Known limitations
+## Setup and Execution
 
-- **All evaluation data is synthetic.** n = 105 in the test split is small, and confidence intervals are wide.
-- Recall on adversarial near-misses is 54%. Marathi recall is 50% (n = 15). Both are listed under *named failures* on the Precision & Recall screen.
-- Single-link clustering under-counts independent F4 observations (see above).
-- The pressure model measures **changes in what people report**. It does not measure structural capacity, and it cannot see an asset that nobody reports on. That is why it has coverage states and never says "safe".
-- The asset alert uses the global stress direction. Per-mode pressure is used for explanation only.
-- If the hosted Param 2 API returns vectors that differ from the local model's, recalibrate (see above). Do not reuse thresholds across providers.
+### Prerequisites
+
+- **Python:** 3.11+
+- **Node.js:** 18+ (for building or developing the React frontend)
+- **Package manager:** `uv` (recommended) or `pip`
+
+### 1. Installation
+
+```bash
+# Clone and enter the repository
+cd DARAARVEC
+
+# Python environment
+uv venv .venv
+uv pip install --python .venv/bin/python -r requirements.txt
+
+# Build the frontend static bundle (served by FastAPI at web/dist)
+(cd web && npm install && npm run build)
+```
+
+### 2. Environment Variables & API Key Configuration
+
+Copy `.env.example` to `.env` if you want to configure the hosted Param 2 API or skip background local model warm-up (real environment variables always override `.env`; never commit `.env`):
+
+```bash
+cp .env.example .env
+```
+
+| Variable | Default | Description |
+|---|---|---|
+| `PARAM2_PROVIDER` | `local` | `local` loads `bharatgenai/Param2-Embedding-1.4B` via `transformers` (MPS/CUDA/CPU); `api` uses the hosted endpoint |
+| `PARAM2_API_URL` | `—` | Hosted Param 2 endpoint URL (required when `PARAM2_PROVIDER=api`) |
+| `PARAM2_API_KEY` | `—` | Bearer token for hosted API (read from env only, never logged or cached) |
+| `PARAM2_API_MODEL` | `param2-embedding` | Model identifier sent in the JSON payload to the hosted endpoint |
+| `DARAARVEC_WARM` | `1` | Set to `0` to skip background local model warm-up on server startup |
+
+### 3. Run the Backend & Frontend
+
+```bash
+# Start FastAPI backend (serves API + built UI from web/dist)
+# Use DARAARVEC_WARM=0 if running offline/with cached data only
+.venv/bin/uvicorn server.app:app --port 8000
+```
+
+For frontend development with hot reload (proxies `/api` to `:8000`):
+
+```bash
+cd web && npm run dev
+```
+
+### 4. Access the Application & Run a Sample Query
+
+- **Web UI:** Open `http://localhost:8000`
+- **Sample Live Query (API):**
+
+```bash
+curl -s -X POST http://localhost:8000/api/score \
+  -H "Content-Type: application/json" \
+  -d '{"text": "પુલના મુખ્ય દોરડા પર કાટ લાગી ગયો છે, થોડા તાર તૂટી ગયા છે"}' | python3 -m json.tool
+```
+
+### 5. Run Tests
+
+```bash
+# 123 unit & integration tests with stubbed embeddings (0 network/model calls)
+.venv/bin/python -m pytest -q -m "not integration"
+
+# Real Param 2 model integration tests (requires local model or API key)
+.venv/bin/python -m pytest -q -m integration
+```
+
+---
+
+## Languages Tested
+
+We strictly separate **model capability**, **script handling**, and **verified evaluation evidence**:
+
+1. **Supported by Param 2 Embedding:** BharatGen Param 2 supports India's **22 scheduled languages + English**.
+2. **Handled by DaraarVec Script Tagger (`daraarvec/script_tag.py`):** 12 Unicode script blocks (`Devanagari`, `Gujarati`, `Bengali`, `Gurmukhi`, `Oriya`, `Tamil`, `Telugu`, `Kannada`, `Malayalam`, `Arabic`, `Ol_Chiki`, `Meetei_Mayek`) plus `Latin` split into `English` / `Hinglish` via deterministic stopword rules.
+3. **Actually Tested & Evaluated in DaraarVec:** **13 languages** across our synthetic datasets (`validation_labeled.csv`, `aaple_sarkar_morbi_export.csv`, `morbi_replay.jsonl`).
+
+| Language | Code / Script | Test Evidence (`n` across `test` / `export` / `replay`) | Evaluation Status |
+|---|---|---|---|
+| Gujarati | `gu` / Gujarati | `test`: 25, `export`: 18, `replay`: 19 | **Evaluated** (Test Acc 96.0%, Recall 100%, `n=25`) |
+| Hindi | `hi` / Devanagari | `test`: 23, `export`: 13, `replay`: 14 | **Evaluated** (Test Acc 82.6%, Recall 100%, `n=23`) |
+| English | `en` / Latin | `test`: 17, `export`: 15, `replay`: 13 | **Evaluated** (Test Acc 94.1%, Recall 100%, `n=17`) |
+| Hinglish | `hinglish` / Latin | `test`: 15, `export`: 11, `replay`: 11 | **Evaluated** (Test Acc 80.0%, Recall 100%, `n=15`) |
+| Marathi | `mr` / Devanagari | `test`: 15, `export`: 11, `replay`: 10 | **Evaluated** (Test Acc 93.3%, Recall 100%, `n=15`) |
+| Tamil | `ta` / Tamil | `test`: 3, `export`: 2, `replay`: 1 | **Evaluated (small `n`)** (Test Acc 66.7%, `n=3`; Export 100%, `n=2`) |
+| Bengali | `bn` / Bengali | `test`: 2, `export`: 3, `replay`: 1 | **Evaluated (small `n`)** (Test Acc 100%, `n=2`; Export 100%, `n=3`) |
+| Punjabi | `pa` / Gurmukhi | `test`: 1, `export`: 2, `replay`: 1 | **Evaluated (small `n`)** (Test `n=1` FP; Export 100%, `n=2`) |
+| Telugu | `te` / Telugu | `test`: 1, `export`: 2, `replay`: 0 | **Evaluated (small `n`)** (Test Acc 100%, `n=1`; Export 100%, `n=2`) |
+| Odia | `or` / Oriya | `test`: 2, `export`: 0, `replay`: 0 | **Evaluated (small `n`)** (Test Acc 50.0%, `n=2`) |
+| Malayalam | `ml` / Malayalam | `test`: 1, `export`: 0, `replay`: 0 | **Evaluated (small `n`)** (Test Acc 100%, `n=1`) |
+| Urdu | `ur` / Arabic | `calib`: 4, `export`: 2, `replay`: 2 | **Evaluated on `export` (`n=2`, 100%)**; not in `validation_test` |
+| Kannada | `kn` / Kannada | `calib`: 2, `export`: 1, `replay`: 0 | **Evaluated on `export` (`n=1`, 100%)**; not in `validation_test` |
+
+**Not Yet Tested (11 Scheduled Indian Languages):** Assamese (`as`), Bodo (`brx`), Dogri (`doi`), Konkani (`kok`), Kashmiri (`ks`), Maithili (`mai`), Manipuri (`mni`), Nepali (`ne`), Sanskrit (`sa`), Santali (`sat`), and Sindhi (`sd`) have **0** test cases in the repository.
+
+---
+
+## Evaluation and Results
+
+> **Upstream Model vs. Product Evaluation:**  
+> Any published MTEB / Indic embedding benchmarks for Param 2 belong to BharatGen's upstream model release and are not re-claimed here. All metrics below are **DaraarVec's own end-to-end classification, clustering, and replay measurements** using real Param 2 embeddings (`data/cache/`) on **synthetic, hand-authored datasets**. Full traceable outputs are in [`evaluation/test_queries.csv`](evaluation/test_queries.csv), [`evaluation/product_outputs.csv`](evaluation/product_outputs.csv), and [`evaluation/evaluation_results.md`](evaluation/evaluation_results.md).
+
+<p align="center">
+  <img src="assets/evaluation_chart.svg" alt="DaraarVec Evaluation Chart: Ablation and Threshold Sweep" width="100%" />
+</p>
+
+### 1. Primary Held-Out Evaluation (`validation_test`, `n = 105`, `τ = 0.00`, `λ = 0.90`)
+
+| Confusion Matrix | Pred: Structural Risk | Pred: Routine / Safe | | Key Metrics | Value |
+|---|---|---|---|---|---|
+| **Gold: Structural Risk** | **52** (TP) | **1** (FN) | | **Accuracy** | **87.62%** (92 / 105) |
+| **Gold: Routine / Safe** | **12** (FP) | **40** (TN) | | **Precision / Recall** | **81.25%** / **98.11%** |
+| **Total** | 64 | 41 | | **F1 / F2 / Mode Acc (TP)** | **88.89%** / **94.20%** / **100.0%** |
+
+On the second held-out set (`portal_export`, `n = 80`, `τ = 0.00`): **Accuracy 96.25%** (77/80), **Precision 91.43%** (32/35), **Recall 100.00%** (32/32), **F1 95.52%**, **Mode Accuracy 93.75%** (30/32).
+
+### 2. Hosted API vs. Local Model Parity
+
+Measured on 17 Dec 2026 across all 72 `morbi_replay.jsonl` texts: after truncating the hosted 2048-d vectors to 1024-d, per-text cosine similarity to the local `bharatgenai/Param2-Embedding-1.4B` model is **≥ 0.9999**, pairwise-similarity correlation is **1.000**, and max pairwise difference is **0.002**.
+
+### 3. Morbi Forensic Replay (Synthetic Demonstration, `n = 72`)
+
+- **Verified Historical Facts:** Reopening on 26 Oct 2022, collapse on 30 Oct 2022 (~18:30 IST), and failure mechanisms named by the Gujarat SIT.
+- **Synthetic Reconstruction:** 72 hand-authored multilingual citizen reports (`data/morbi_replay.jsonl`).
+- **Observed Causal Output:** On the active v3 lens pipeline, the first `RED` alert triggers at `2022-10-26T18:01:00+05:30` (96.48 h before collapse, velocity trigger across `F1` + `F4`). On the v2 lens baseline (`outputs/ablation.md`), first `RED` triggers at `2022-10-28T08:15:00+05:30` (58.2 h before collapse). *This is a retrospective synthetic demonstration, not evidence that the historical collapse could have been prevented.*
+
+---
+
+## Limitations and Credits
+
+### Honest Limitations
+
+- **Decision Support Only:** DaraarVec supports infrastructure-risk prioritization from citizen reports; **it does not measure structural capacity and does not replace on-site inspection by a qualified structural engineer**.
+- **Silence Is Not Safety:** Assets with zero or few reports cannot be declared safe (`coverage.py` never labels an asset "safe").
+- **Synthetic Evaluation:** All 257 evaluation and replay records are hand-authored (`data/README_SYNTHETIC.md`). Real municipal exports will contain noisier spelling, OCR errors, and unseen phrasing.
+- **Operating-Point Tradeoff:** Calibrating for high recall (`98.11%` at `τ = 0.00`) produces 12 false positives on `validation_test` (mostly road/drainage/bench maintenance). Raising `τ` to `0.15` reduces FPs to 3 (`93.88%` precision, `86.79%` recall, `90.20%` F1).
+- **Single-Link Chaining:** Single-linkage clustering merges distinct `F4` (overloading) observations (`2` clusters vs `12` gold observations on replay), conservatively under-counting independent observations.
+
+### Credits
+
+- **Embedding Model:** [BharatGen Param 2 Embedding (`bharatgenai/Param2-Embedding-1.4B`)](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B)
+- **Backend & Data Science:** Python 3.11+, NumPy, Pandas, PyTorch, HuggingFace Transformers, FastAPI, Uvicorn, HTTPX, Pytest
+- **Frontend & Visualization:** React 19, TypeScript, Vite, D3.js, Fontsource (Anton, Archivo, JetBrains Mono, Noto Sans Indic/Arabic families)
+- **Synthetic Datasets:** Hand-authored for BharatGen Embeddathon 2026 (`daraarvec/synth/build_datasets.py`), grounded in publicly reported Gujarat SIT failure mechanisms for the 2022 Morbi bridge collapse.

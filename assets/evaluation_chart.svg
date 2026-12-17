@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="auto" role="img" aria-label="DaraarVec Evaluation Results: Ablation and Threshold Operating Points">
+  <rect width="1200" height="400" rx="12" fill="#0D0C0B"/>
+  <rect x="1" y="1" width="1198" height="398" rx="11" fill="none" stroke="#EDE7DF" stroke-opacity="0.14"/>
+
+  <!-- Left Panel: Ablation (v1 raw vs v2 lens vs v3 lens) -->
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#FF4B00" letter-spacing="1.2">HELD-OUT TEST SPLIT (n = 105, SYNTHETIC)</text>
+  <text x="40" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#F3EFEA">Pipeline Ablation: v1 Raw vs v2 Lens vs v3 Lens</text>
+
+  <!-- Legend Left -->
+  <rect x="40" y="84" width="12" height="12" rx="2" fill="#6F6A63"/>
+  <text x="58" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A8A29A">v1 raw</text>
+  <rect x="130" y="84" width="12" height="12" rx="2" fill="#E6D14A"/>
+  <text x="148" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A8A29A">v2 lens</text>
+  <rect x="225" y="84" width="12" height="12" rx="2" fill="#FF4B00"/>
+  <text x="243" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F3EFEA" font-weight="700">v3 lens (active)</text>
+
+  <!-- Chart Grid Left: y=320 is 0%, y=120 is 100% (height=200) -->
+  <line x1="65" y1="320" x2="560" y2="320" stroke="#EDE7DF" stroke-opacity="0.25"/>
+  <line x1="65" y1="270" x2="560" y2="270" stroke="#EDE7DF" stroke-opacity="0.08"/>
+  <line x1="65" y1="220" x2="560" y2="220" stroke="#EDE7DF" stroke-opacity="0.08"/>
+  <line x1="65" y1="170" x2="560" y2="170" stroke="#EDE7DF" stroke-opacity="0.08"/>
+  <line x1="65" y1="120" x2="560" y2="120" stroke="#EDE7DF" stroke-opacity="0.14"/>
+
+  <text x="32" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6F6A63">0%</text>
+  <text x="26" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6F6A63">50%</text>
+  <text x="20" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6F6A63">100%</text>
+
+  <!-- Group 1: Accuracy (86.7%, 84.8%, 87.6%) -->
+  <rect x="85" y="146.6" width="24" height="173.4" rx="2" fill="#6F6A63"/>
+  <text x="97" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#A8A29A">86.7</text>
+  <rect x="113" y="150.4" width="24" height="169.6" rx="2" fill="#E6D14A"/>
+  <text x="125" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">84.8</text>
+  <rect x="141" y="144.8" width="24" height="175.2" rx="2" fill="#FF4B00"/>
+  <text x="153" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#FF4B00">87.6</text>
+  <text x="125" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#EDE7DF">Accuracy</text>
+
+  <!-- Group 2: Recall (91.0%, 79.0%, 98.1%) -->
+  <rect x="205" y="138" width="24" height="182" rx="2" fill="#6F6A63"/>
+  <text x="217" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#A8A29A">91.0</text>
+  <rect x="233" y="162" width="24" height="158" rx="2" fill="#E6D14A"/>
+  <text x="245" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">79.0</text>
+  <rect x="261" y="123.8" width="24" height="196.2" rx="2" fill="#FF4B00"/>
+  <text x="273" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#FF4B00">98.1</text>
+  <text x="245" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#EDE7DF">Recall</text>
+
+  <!-- Group 3: F1 (87.0%, 84.0%, 88.9%) -->
+  <rect x="325" y="146" width="24" height="174" rx="2" fill="#6F6A63"/>
+  <text x="337" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#A8A29A">87.0</text>
+  <rect x="353" y="152" width="24" height="168" rx="2" fill="#E6D14A"/>
+  <text x="365" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">84.0</text>
+  <rect x="381" y="142.2" width="24" height="177.8" rx="2" fill="#FF4B00"/>
+  <text x="393" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#FF4B00">88.9</text>
+  <text x="365" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#EDE7DF">F1 Score</text>
+
+  <!-- Group 4: Mode Accuracy on TP (90.0%, 95.0%, 100.0%) -->
+  <rect x="445" y="140" width="24" height="180" rx="2" fill="#6F6A63"/>
+  <text x="457" y="134" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#A8A29A">90.0</text>
+  <rect x="473" y="130" width="24" height="190" rx="2" fill="#E6D14A"/>
+  <text x="485" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">95.0</text>
+  <rect x="501" y="120" width="24" height="200" rx="2" fill="#FF4B00"/>
+  <text x="513" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#FF4B00">100</text>
+  <text x="485" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#EDE7DF">Mode Acc</text>
+
+  <!-- Vertical Divider -->
+  <line x1="600" y1="36" x2="600" y2="364" stroke="#EDE7DF" stroke-opacity="0.14"/>
+
+  <!-- Right Panel: v3 Threshold Sweep -->
+  <text x="640" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#E6D14A" letter-spacing="1.2">v3 LENS OPERATING POINTS (λ = 0.90)</text>
+  <text x="640" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#F3EFEA">Precision vs Recall Across Threshold τ</text>
+
+  <!-- Legend Right -->
+  <rect x="640" y="84" width="12" height="12" rx="2" fill="#8FA7C4"/>
+  <text x="658" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A8A29A">Precision</text>
+  <rect x="745" y="84" width="12" height="12" rx="2" fill="#FF4B00"/>
+  <text x="763" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A8A29A">Recall</text>
+  <rect x="830" y="84" width="12" height="12" rx="2" fill="#E6D14A"/>
+  <text x="848" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A8A29A">F1</text>
+
+  <!-- Grid Right -->
+  <line x1="665" y1="320" x2="1155" y2="320" stroke="#EDE7DF" stroke-opacity="0.25"/>
+  <line x1="665" y1="270" x2="1155" y2="270" stroke="#EDE7DF" stroke-opacity="0.08"/>
+  <line x1="665" y1="220" x2="1155" y2="220" stroke="#EDE7DF" stroke-opacity="0.08"/>
+  <line x1="665" y1="170" x2="1155" y2="170" stroke="#EDE7DF" stroke-opacity="0.08"/>
+  <line x1="665" y1="120" x2="1155" y2="120" stroke="#EDE7DF" stroke-opacity="0.14"/>
+
+  <!-- tau = 0.00 (calibrated): P=81.25%, R=98.11%, F1=88.89% -->
+  <rect x="688" y="157.5" width="24" height="162.5" rx="2" fill="#8FA7C4"/>
+  <text x="700" y="151" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#8FA7C4">81.3</text>
+  <rect x="716" y="123.8" width="24" height="196.2" rx="2" fill="#FF4B00"/>
+  <text x="728" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#FF4B00">98.1</text>
+  <rect x="744" y="142.2" width="24" height="177.8" rx="2" fill="#E6D14A"/>
+  <text x="756" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">88.9</text>
+  <text x="728" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FF4B00">τ=0.00*</text>
+
+  <!-- tau = 0.15: P=93.88%, R=86.79%, F1=90.20% -->
+  <rect x="808" y="132.2" width="24" height="187.8" rx="2" fill="#8FA7C4"/>
+  <text x="820" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#8FA7C4">93.9</text>
+  <rect x="836" y="146.4" width="24" height="173.6" rx="2" fill="#FF4B00"/>
+  <text x="848" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#FF4B00">86.8</text>
+  <rect x="864" y="139.6" width="24" height="180.4" rx="2" fill="#E6D14A"/>
+  <text x="876" y="133" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">90.2</text>
+  <text x="848" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#EDE7DF">τ=0.15</text>
+
+  <!-- tau = 0.25: P=97.62%, R=77.36%, F1=86.32% -->
+  <rect x="928" y="124.8" width="24" height="195.2" rx="2" fill="#8FA7C4"/>
+  <text x="940" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#8FA7C4">97.6</text>
+  <rect x="956" y="165.3" width="24" height="154.7" rx="2" fill="#FF4B00"/>
+  <text x="968" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#FF4B00">77.4</text>
+  <rect x="984" y="147.4" width="24" height="172.6" rx="2" fill="#E6D14A"/>
+  <text x="996" y="141" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">86.3</text>
+  <text x="968" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#EDE7DF">τ=0.25</text>
+
+  <!-- tau = 0.35: P=100.0%, R=60.38%, F1=75.29% -->
+  <rect x="1048" y="120" width="24" height="200" rx="2" fill="#8FA7C4"/>
+  <text x="1060" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#8FA7C4">100</text>
+  <rect x="1076" y="199.2" width="24" height="120.8" rx="2" fill="#FF4B00"/>
+  <text x="1088" y="193" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#FF4B00">60.4</text>
+  <rect x="1104" y="169.4" width="24" height="150.6" rx="2" fill="#E6D14A"/>
+  <text x="1116" y="163" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#E6D14A">75.3</text>
+  <text x="1088" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#EDE7DF">τ=0.35</text>
+
+  <text x="640" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6F6A63">* Calibrated on calib split (n=105) for max recall s.t. precision ≥ 0.80. Also evaluated on portal_export (n=80): Acc 96.25%, F1 95.52%.</text>
+</svg>

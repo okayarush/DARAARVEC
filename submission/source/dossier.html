@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DaraarVec — Project Information</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:NDeva;src:url(fonts/noto-sans-devanagari-devanagari-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:NDeva;src:url(fonts/noto-sans-devanagari-devanagari-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:NGujr;src:url(fonts/noto-sans-gujarati-gujarati-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:NGujr;src:url(fonts/noto-sans-gujarati-gujarati-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:NBeng;src:url(fonts/noto-sans-bengali-bengali-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:NBeng;src:url(fonts/noto-sans-bengali-bengali-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:NGuru;src:url(fonts/noto-sans-gurmukhi-gurmukhi-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:NGuru;src:url(fonts/noto-sans-gurmukhi-gurmukhi-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:NTaml;src:url(fonts/noto-sans-tamil-tamil-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:NTaml;src:url(fonts/noto-sans-tamil-tamil-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:NTelu;src:url(fonts/noto-sans-telugu-telugu-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:NTelu;src:url(fonts/noto-sans-telugu-telugu-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:NArab;src:url(fonts/noto-naskh-arabic-arabic-400-normal.woff2) format("woff2")}
+
+:root{
+  --ink:#0D0C0B; --paper:#EEE8DE; --paper2:#E5DED2; --orange:#FF4B00; --grey:#8A837A; --mid:#5A544D;
+  --rule:#0D0C0B; --amber:#C9A400;
+  --sans:Archivo,"Helvetica Neue",Arial,sans-serif;
+  --mono:JBM,Menlo,monospace;
+  --indic:Archivo,NDeva,NGujr,NBeng,NGuru,NTaml,NTelu,NArab,"Kannada Sangam MN","Malayalam Sangam MN","Noto Sans Oriya","Noto Sans Meetei Mayek","Noto Sans Ol Chiki",sans-serif;
+}
+@page{size:420mm 297mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#777}
+body{font-family:var(--indic);color:var(--ink);-webkit-font-smoothing:antialiased;font-size:12px;line-height:1.38}
+.page{width:420mm;height:297mm;position:relative;overflow:hidden;background:var(--paper);page-break-after:always;break-after:page;padding:40px 46px 0 46px}
+.page:last-child{page-break-after:auto;break-after:auto}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.32;z-index:50;background:url(../assets/grain.png) repeat;background-size:320px 320px}
+.deva{font-family:NDeva,var(--sans)} .gujr{font-family:NGujr,var(--sans)} .beng{font-family:NBeng}
+.guru{font-family:NGuru} .taml{font-family:NTaml} .telu{font-family:NTelu} .arab{font-family:NArab}
+.knda{font-family:"Kannada Sangam MN","Noto Sans Kannada"} .mlym{font-family:"Malayalam Sangam MN"}
+.orya{font-family:"Noto Sans Oriya","Oriya Sangam MN"} .mtei{font-family:"Noto Sans Meetei Mayek"} .olck{font-family:"Noto Sans Ol Chiki"}
+.latn{font-family:var(--sans)}
+.tile .auto.arab{font-size:16px;line-height:1.55}
+
+/* rails */
+.rail{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:7px}
+.rail b{font-weight:700}
+.rail .pg{font-family:Anton;font-size:20px;letter-spacing:.02em}
+.foot{position:absolute;left:46px;right:46px;bottom:18px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);border-top:1px solid var(--ink);padding-top:6px}
+
+.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.kicker .n{display:inline-block;background:var(--ink);color:var(--paper);padding:2px 6px;margin-right:8px}
+.kicker .o{color:var(--orange)}
+.disp{font-family:Anton;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+.o{color:var(--orange)}
+.mono{font-family:var(--mono)}
+.muted{color:var(--mid)}
+.chip{display:inline-block;font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;padding:1px 5px;line-height:1.4;vertical-align:middle}
+.chip.syn{color:#8a7200;border-style:dashed}
+.chip.hist{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip.or{background:var(--orange);color:#fff;border-color:var(--orange)}
+
+/* shots */
+.shot{position:relative;overflow:hidden;background:#111;border:1.5px solid var(--ink)}
+.shot img{position:absolute;max-width:none}
+.cap{font-family:var(--mono);font-size:9px;letter-spacing:.06em;color:var(--mid);margin-top:5px;line-height:1.35}
+.cap b{color:var(--ink)}
+
+/* svg styles */
+svg .grid{stroke:#0D0C0B;stroke-width:.35;opacity:.09}
+svg .water{fill:none;stroke:#0D0C0B;stroke-width:.8}
+svg .thin{stroke:#0D0C0B;stroke-width:1;fill:none}
+svg rect.thin{fill:url(#hatch)}
+svg .solid{fill:#0D0C0B}
+svg .tower{stroke:#0D0C0B;stroke-width:3.2}
+svg .cable{fill:none;stroke:#0D0C0B;stroke-width:2.6;stroke-linecap:round}
+svg .hanger{stroke:#0D0C0B;stroke-width:.9}
+svg .deck{fill:none;stroke:#0D0C0B;stroke-width:3}
+svg .deck2{fill:none;stroke:#0D0C0B;stroke-width:1}
+svg .crack{fill:none;stroke:#FF4B00;stroke-width:2.6;stroke-linejoin:miter}
+svg .ring{fill:none;stroke:#FF4B00;stroke-width:1}
+svg .sig{fill:none;stroke:#FF4B00;stroke-width:1.5}
+svg .sig2{stroke:#FF4B00;stroke-width:.7;stroke-dasharray:3 3;opacity:.8}
+svg .node{fill:#FF4B00}
+svg .nodering{fill:#EEE8DE;stroke:#FF4B00;stroke-width:1.2}
+svg .nw{font-size:21px;font-weight:700;fill:#0D0C0B}
+svg .nm{font-family:JBM,monospace;font-size:8.5px;letter-spacing:.12em;fill:#5A544D}
+svg .lead{stroke:#0D0C0B;stroke-width:.7}
+svg .ann{font-family:JBM,monospace;font-size:9px;letter-spacing:.14em;fill:#0D0C0B}
+svg .ann.orange{fill:#FF4B00;font-weight:700}
+svg .cg{stroke:#0D0C0B;stroke-width:.5;opacity:.25}
+svg .ct{font-family:JBM,monospace;font-size:8.5px;fill:#5A544D;letter-spacing:.04em}
+svg .ct.b{fill:#0D0C0B;font-weight:700}
+svg .ct.sc{font-family:var(--indic);font-size:10px;fill:#0D0C0B}
+
+/* ============ PAGE 1 ============ */
+.p1-hero{display:grid;grid-template-columns:600px 1fr;gap:20px;margin-top:16px;height:404px}
+.wordmark{font-family:Anton;font-size:118px;line-height:.86;letter-spacing:-.005em;margin-top:2px}
+.wordmark .sl{color:var(--orange)}
+.subt{font-size:19px;font-weight:600;letter-spacing:-.01em;margin-top:10px;line-height:1.15}
+.tag{font-family:Anton;font-size:40px;line-height:.95;margin-top:16px;text-transform:uppercase}
+.event{display:none}
+.record{margin-top:16px;border-top:2px solid var(--ink);padding-top:10px;display:grid;grid-template-columns:118px 1fr;gap:14px}
+.record .big{font-family:Anton;font-size:60px;line-height:.85}
+.record .big small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.1em;margin-top:8px;line-height:1.35}
+.record p{font-size:11.6px;line-height:1.38}
+.record .caveat{font-size:10.5px;color:var(--mid);margin-top:6px}
+.bridgebox{position:relative}
+.bridgebox svg{height:372px;width:auto;display:block;margin:0 0 0 auto}
+.bridgebox .cap{position:absolute;left:30px;right:0;bottom:0}
+
+.p1-problem{display:grid;grid-template-columns:330px 1fr;gap:28px;margin-top:10px;border-top:2px solid var(--ink);padding-top:12px}
+.ph{font-family:Anton;font-size:31px;line-height:.95;text-transform:uppercase;margin-top:8px}
+.pl{list-style:none;margin-top:8px;counter-reset:p}
+.pl li{counter-increment:p;font-size:11.2px;line-height:1.33;padding:4px 0 4px 28px;position:relative;border-top:1px solid rgba(13,12,11,.25)}
+.pl li:before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:5px;font-family:var(--mono);font-size:9.5px;color:var(--orange);font-weight:700}
+.pl li b{font-weight:700}
+
+.flow{display:grid;grid-template-columns:286px 104px 176px 196px 92px 1fr;column-gap:0;position:relative}
+.fh{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:0 10px 6px 0;align-self:end;border-bottom:1.5px solid var(--ink);line-height:1.25;position:relative}
+.fh b{display:block;font-family:Anton;font-size:17px;letter-spacing:.01em;line-height:1;margin-bottom:3px;font-weight:400}
+.fh:after{content:"→";position:absolute;right:6px;bottom:6px;font-size:13px}
+.fh.last:after,.fh.gaph:after{content:""}
+.fh.gaph{color:var(--orange);border-bottom-color:var(--orange);padding-left:16px}
+.fc{padding:6px 10px 6px 0;border-bottom:1px dashed rgba(13,12,11,.35);display:flex;flex-direction:column;justify-content:center;min-height:62px}
+.ticket{background:#F6F2EA;border:1.2px solid var(--ink);padding:14px 8px 5px;position:relative}
+.ticket .tx{font-size:11.8px;line-height:1.3;font-weight:500}
+.ticket .gl{font-size:9.5px;color:var(--mid);margin-top:2px;font-style:italic}
+.ticket .lc{position:absolute;right:-1px;top:-1px;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:8px;letter-spacing:.1em;padding:1px 5px}
+.portal{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;border:1.2px solid var(--ink);padding:6px;text-align:center;line-height:1.25;background:var(--paper2)}
+.meta3{font-family:var(--mono);font-size:9.5px;line-height:1.55}
+.meta3 .dept{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:0}
+.wf{display:flex;gap:3px;flex-wrap:wrap}
+.wf span{font-family:var(--mono);font-size:8.5px;letter-spacing:.06em;border:1px solid var(--ink);padding:2px 4px}
+.wf span.on{background:var(--ink);color:var(--paper)}
+.wf small{display:block;width:100%;font-family:var(--mono);font-size:8.5px;color:var(--mid);margin-top:3px}
+.iso{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:8.5px;color:var(--mid)}
+.iso i{width:13px;height:13px;border:1.6px solid var(--ink);border-radius:50%;display:inline-block;background:var(--paper)}
+.gap{grid-column:6;grid-row:2/6;align-self:stretch;margin-left:14px;border:2px dashed var(--orange);position:relative;display:flex;flex-direction:column;justify-content:center;padding:12px 14px;background:repeating-linear-gradient(135deg,rgba(255,75,0,.06) 0 6px,transparent 6px 12px)}
+.gap .q{font-family:Anton;font-size:30px;color:var(--orange);line-height:.9}
+.gap p{font-size:11.6px;line-height:1.35;margin-top:8px}
+.gap .mono{font-size:9px;letter-spacing:.1em;margin-top:8px;color:var(--orange);text-transform:uppercase}
+.flowcap{font-family:var(--mono);font-size:9px;color:var(--mid);margin-top:7px;letter-spacing:.04em}
+
+.p1-band{position:absolute;left:0;right:0;bottom:0;height:166px;background:var(--ink);color:var(--paper);display:grid;grid-template-columns:840px 1fr;gap:34px;padding:18px 46px 0 46px}
+.quote{font-family:Anton;font-size:46px;line-height:.98;text-transform:uppercase}
+.quote .o{color:var(--orange)}
+.intro .kicker{color:var(--paper)}
+.intro p{font-size:12.2px;line-height:1.42;margin-top:6px;color:#E8E1D6}
+.intro p b{color:#fff}
+.trans{position:absolute;left:0;right:0;bottom:0;height:36px;background:var(--orange);color:var(--ink);font-family:Anton;font-size:22px;letter-spacing:.02em;display:flex;align-items:center;justify-content:space-between;padding:0 46px;text-transform:uppercase}
+.trans span{font-family:var(--mono);font-size:10px;letter-spacing:.14em}
+
+/* ============ PAGE 2 ============ */
+.p2-head{display:grid;grid-template-columns:1fr 600px;gap:30px;margin-top:12px;align-items:end}
+.h2{font-family:Anton;font-size:62px;line-height:.86;text-transform:uppercase}
+.p2-head p{font-size:12px;line-height:1.4}
+.arch{margin-top:10px;position:relative}
+.groups{display:grid;grid-template-columns:2fr 1.55fr 6fr;gap:10px;font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.groups div{border-top:2px solid var(--ink);padding-top:4px}
+.groups .g2{border-color:var(--orange);color:var(--orange);font-weight:700}
+.stages{display:grid;grid-template-columns:repeat(2,1fr) 1.55fr repeat(6,1fr);gap:10px;align-items:stretch}
+.st{border:1.5px solid var(--ink);padding:9px 9px 8px;position:relative;background:var(--paper);display:flex;flex-direction:column;min-height:150px}
+.st:after{content:"";position:absolute;right:-11px;top:50%;width:10px;border-top:1.5px solid var(--ink)}
+.st:last-child:after{display:none}
+.st .num{font-family:var(--mono);font-size:9px;letter-spacing:.1em;color:var(--orange);font-weight:700}
+.st h4{font-family:Anton;font-weight:400;font-size:16px;line-height:1;text-transform:uppercase;margin:4px 0 5px}
+.st p{font-size:10.2px;line-height:1.3}
+.st .mod{margin-top:auto;padding-top:6px;font-family:var(--mono);font-size:8.3px;color:var(--mid);border-top:1px dotted var(--grey)}
+.st.model{background:var(--ink);color:var(--paper);box-shadow:7px 7px 0 var(--orange);border-color:var(--ink)}
+.st.model h4{font-size:23px;color:#fff}
+.st.model .num{color:var(--orange)}
+.st.model p{color:#E5DED2}
+.st.model .mod{color:#B9B1A6;border-color:#555}
+.st.model .badge{display:inline-block;background:var(--orange);color:#fff;font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;padding:2px 6px;margin-bottom:6px;align-self:flex-start}
+.st.human{border-style:double;border-width:4px}
+
+.math{display:grid;grid-template-columns:1fr 1.45fr 1.35fr 1.1fr;gap:10px;margin-top:12px}
+.eq{border-left:3px solid var(--orange);padding:4px 0 4px 10px}
+.eq .l{font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+.eq .f{font-family:"Times New Roman",Georgia,serif;font-size:17px;margin:3px 0 2px;white-space:nowrap}
+.eq .f i{font-style:italic}
+.eq .d{font-size:10px;line-height:1.35;color:var(--ink)}
+
+.intel{display:grid;grid-template-columns:350px 330px 400px 1fr;gap:20px;margin-top:12px;border-top:2px solid var(--ink);padding-top:8px}
+.ib h5{font-family:Anton;font-weight:400;font-size:17px;text-transform:uppercase;line-height:1;margin:3px 0 6px}
+.ib .k{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--orange);font-weight:700}
+.ib svg{display:block;width:100%;height:auto;border:1.5px solid var(--ink);background:#F4EFE6}
+
+.p2-bottom{display:grid;grid-template-columns:1fr 440px;gap:28px;margin-top:10px;border-top:2px solid var(--ink);padding-top:8px}
+.chain{display:grid;grid-template-columns:1fr 1fr 1.25fr 1.25fr 1.1fr;gap:0;margin-top:8px}
+.cn{position:relative;padding-right:18px}
+.cn .box{border:1.5px solid var(--ink);padding:5px 8px;font-family:Anton;font-size:14px;text-transform:uppercase;line-height:1;background:var(--paper);height:34px;display:flex;align-items:center}
+.cn.dv .box{background:var(--orange);color:#fff;border-color:var(--orange)}
+.cn.gov .box{background:var(--ink);color:var(--paper)}
+.cn:after{content:"";position:absolute;right:4px;top:17px;width:10px;height:0;border-top:1.5px solid var(--ink)}
+.cn:before{content:"";position:absolute;right:2px;top:13px;border:4px solid transparent;border-left:6px solid var(--ink)}
+.cn:last-child:after,.cn:last-child:before{display:none}
+.cn ul{list-style:none;margin-top:3px}
+.cn li{font-size:10px;line-height:1.26;padding:3px 0;border-bottom:1px dotted rgba(13,12,11,.35)}
+.cn li b{display:block;font-size:10.4px}
+.cn .role{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-top:4px}
+.note{margin-top:6px;background:var(--ink);color:var(--paper);padding:6px 10px;font-size:11px;display:flex;gap:10px;align-items:center}
+.note b{color:var(--orange);font-family:var(--mono);font-size:9px;letter-spacing:.14em}
+.vs{width:100%;border-collapse:collapse;margin-top:6px}
+.vs th{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;text-align:left;padding:4px 6px;border-bottom:2px solid var(--ink)}
+.vs th.dv{color:var(--orange)}
+.vs td{font-size:10.2px;padding:3px 6px;border-bottom:1px solid rgba(13,12,11,.25);vertical-align:top;line-height:1.3}
+.vs td:first-child{font-family:var(--mono);font-size:8.6px;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);width:86px}
+.vs td.dv{font-weight:600}
+
+/* ============ PAGE 3 ============ */
+.p3{display:grid;grid-template-columns:836px 1fr;gap:30px;margin-top:12px}
+.atlas{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:10px}
+.tile{border:1.4px solid var(--ink);padding:5px 7px 5px;height:64px;display:flex;flex-direction:column;position:relative;background:var(--paper)}
+.tile .auto{font-size:18px;line-height:1.35;font-weight:700;white-space:nowrap;overflow:hidden}
+.tile .tname{font-family:var(--mono);font-size:8.6px;letter-spacing:.1em;text-transform:uppercase;margin-top:auto;font-weight:700}
+.tile .tmeta{font-family:var(--mono);font-size:7.8px;color:var(--mid);white-space:nowrap;overflow:hidden}
+.tile .tstat{display:none}
+.tile.t1{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.tile.t1 .tmeta{color:#B9B1A6}
+.tile.t1 .tstat{color:var(--orange);font-weight:700}
+.tile.t2{border-width:2px;box-shadow:inset 0 -4px 0 var(--orange)}
+.tile.t3{border-style:dashed;background:var(--paper2)}
+.tile.t4{border-color:rgba(13,12,11,.45);color:rgba(13,12,11,.72);border-style:dotted}
+.tile.t4 .tmeta{color:rgba(13,12,11,.62)}
+.legend{display:flex;gap:4px 18px;flex-wrap:wrap;margin-top:8px;white-space:nowrap;font-family:var(--mono);font-size:9px;letter-spacing:.04em}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:16px;height:12px;border:1.4px solid var(--ink);display:inline-block}
+.legend .l1{background:var(--ink)} .legend .l2{border-width:2px;box-shadow:inset 0 -3px 0 var(--orange)}
+.legend .l3{border-style:dashed;background:var(--paper2)} .legend .l4{border-style:dotted;border-color:var(--grey)}
+.lt{width:100%;border-collapse:collapse;margin-top:8px}
+.lt th{font-family:var(--mono);font-size:8.6px;letter-spacing:.12em;text-transform:uppercase;text-align:left;padding:4px 6px;border-bottom:2px solid var(--ink)}
+.lt td{font-size:10.4px;padding:2.2px 6px;border-bottom:1px solid rgba(13,12,11,.2);white-space:nowrap}
+.lt td.mono{font-size:9.2px}
+.lt tr.r1 td:first-child{box-shadow:inset 3px 0 0 var(--ink)}
+.lt tr.r2 td:first-child{box-shadow:inset 3px 0 0 var(--orange)}
+.lt tr.r3 td,.lt tr.r4 td{color:var(--mid)}
+.bar{display:inline-block;width:70px;height:7px;background:rgba(13,12,11,.12);vertical-align:middle;margin-right:6px;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}
+.lt tr.r2 .bar i{background:var(--orange)}
+.accc{min-width:160px}
+.tnote{font-size:10px;color:var(--mid);margin-top:7px;line-height:1.4}
+
+.cred{border:2px solid var(--ink);padding:12px 14px;background:#F4EFE6}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:8px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.stat{padding:6px 8px;border-right:1px solid rgba(13,12,11,.25)}
+.stat:last-child{border-right:0}
+.stat .v{font-family:Anton;font-size:42px;line-height:1}
+.stat .v.o{color:var(--orange)}
+.stat .l{font-family:var(--mono);font-size:8.6px;letter-spacing:.12em;text-transform:uppercase}
+.credgrid{display:grid;grid-template-columns:168px 1fr;gap:16px;margin-top:10px}
+.cm{display:grid;grid-template-columns:30px 1fr 1fr;grid-template-rows:16px 1fr 1fr;gap:2px;font-family:var(--mono);font-size:8px;height:140px}
+.cm div{display:flex;align-items:center;justify-content:center;text-align:center}
+.cm .c{font-family:Anton;font-size:26px;border:1px solid var(--ink);flex-direction:column;line-height:1}
+.cm .c small{font-family:var(--mono);font-size:7.5px;display:block;letter-spacing:.08em;margin-top:3px}
+.cm .tp{background:var(--ink);color:var(--paper)} .cm .tn{background:#D9D1C4} .cm .fp{background:#fff;color:var(--orange)} .cm .fn{background:#fff;color:var(--orange)}
+.cm .rl{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.1em}
+.tt{width:100%;border-collapse:collapse}
+.tt td{font-size:10px;padding:3px 4px;border-bottom:1px solid rgba(13,12,11,.18);text-transform:capitalize}
+.tt td.mono{text-transform:none}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;margin-top:10px;border-top:1px solid var(--ink);padding-top:8px}
+.facts div{font-size:10.2px;line-height:1.32}
+.facts b{display:block;font-family:var(--mono);font-size:8.4px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);font-weight:400}
+.pub{margin-top:10px;border:1.5px dashed var(--ink);padding:7px 10px;display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center}
+.pub .v{font-family:Anton;font-size:30px;line-height:1}
+.pub .l{font-family:var(--mono);font-size:8.4px;letter-spacing:.08em;color:var(--mid);line-height:1.3}
+.lim{margin-top:10px}
+.lim li{font-size:10.2px;line-height:1.35;margin-left:14px;padding:1px 0}
+
+.form{position:absolute;left:46px;right:46px;bottom:40px;height:262px;background:var(--ink);color:var(--paper);display:grid;grid-template-columns:1.05fr 1.25fr 1.15fr 1.25fr;gap:0}
+.fld{padding:14px 16px;border-right:1px solid #3a3632;position:relative}
+.fld:last-child{border-right:0}
+.fld .fl{font-family:var(--mono);font-size:9px;letter-spacing:.16em;color:var(--orange);font-weight:700;text-transform:uppercase}
+.fld .fl span{color:#8E867B;font-weight:400}
+.fld .fv{font-size:10.9px;line-height:1.4;margin-top:7px;color:#ECE5DA}
+.fld .fv b{color:#fff}
+.fld .name{font-family:Anton;font-size:40px;line-height:.95;color:#fff;margin-top:6px}
+.fld .name small{display:block;font-family:var(--sans);font-size:14px;font-weight:600;line-height:1.2;margin-top:6px;color:#ECE5DA}
+.fld ul{list-style:none;margin-top:6px}
+.fld li{font-size:10.8px;line-height:1.32;padding:2px 0 2px 12px;position:relative;color:#ECE5DA}
+.fld li:before{content:"—";position:absolute;left:0;color:var(--orange)}
+.fld .sub{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;color:#8E867B;margin-top:8px;text-transform:uppercase}
+.oneliner{font-family:Anton;font-size:19px;line-height:1.08;color:#fff;margin-top:12px;border-top:1px solid #3a3632;padding-top:10px;text-transform:uppercase}
+.fifty{font-size:10.6px;line-height:1.42;color:#ECE5DA;margin-top:8px}
+</style>
+</head>
+<body>
+
+<!-- ======================================================= PAGE 1 -->
+<section class="page p1">
+  <div class="grain"></div>
+  <div class="rail"><span><b>BharatGen Embeddathon 2026</b> · IIT Bombay</span><span>Project Information Dossier · The Problem &amp; the Idea</span><span class="pg">01 / 03</span></div>
+
+  <div class="p1-hero">
+    <div>
+      <div class="wordmark">DARAARVEC<span class="sl">/</span></div>
+      <div class="subt">Cross-Lingual Structural Decay<br>&amp; Collapse Radar</div>
+      <div class="tag">Find the <span class="o">crack</span><br>before the collapse.</div>
+      <div class="event">BharatGen Embeddathon 2026 · IIT Bombay · Powered by BharatGen Param 2 Embedding</div>
+      <div class="record">
+        <div class="big">135<small>LIVES LOST · 30 OCT 2022</small></div>
+        <div>
+          <div class="kicker" style="margin-bottom:5px"><span class="chip hist">Verified historical</span>&nbsp; Morbi, Gujarat</div>
+          <p>The Jhulto Pul, a suspension footbridge over the Machchhu river, collapsed at about 18:30 IST on 30 October 2022, four days after it reopened following renovation. The Gujarat SIT named corroded cable wires, old suspenders welded to new ones, a heavy aluminium deck and overcrowding.</p>
+          <p class="caveat">We do not claim that any citizen complaint about this bridge existed, or that the collapse could have been prevented. Every report in this project is synthetic and labelled so.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bridgebox">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" class="bridge">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#0D0C0B" stroke-width="0.7" opacity=".55"/></pattern></defs>
+<line x1="50" y1="20" x2="50" y2="470" class="grid"/>
+<line x1="100" y1="20" x2="100" y2="470" class="grid"/>
+<line x1="150" y1="20" x2="150" y2="470" class="grid"/>
+<line x1="200" y1="20" x2="200" y2="470" class="grid"/>
+<line x1="250" y1="20" x2="250" y2="470" class="grid"/>
+<line x1="300" y1="20" x2="300" y2="470" class="grid"/>
+<line x1="350" y1="20" x2="350" y2="470" class="grid"/>
+<line x1="400" y1="20" x2="400" y2="470" class="grid"/>
+<line x1="450" y1="20" x2="450" y2="470" class="grid"/>
+<line x1="500" y1="20" x2="500" y2="470" class="grid"/>
+<line x1="550" y1="20" x2="550" y2="470" class="grid"/>
+<line x1="600" y1="20" x2="600" y2="470" class="grid"/>
+<line x1="650" y1="20" x2="650" y2="470" class="grid"/>
+<line x1="700" y1="20" x2="700" y2="470" class="grid"/>
+<line x1="750" y1="20" x2="750" y2="470" class="grid"/>
+<line x1="800" y1="20" x2="800" y2="470" class="grid"/>
+<line x1="850" y1="20" x2="850" y2="470" class="grid"/>
+<line x1="900" y1="20" x2="900" y2="470" class="grid"/>
+<line x1="950" y1="20" x2="950" y2="470" class="grid"/>
+<line x1="20" y1="20" x2="980" y2="20" class="grid"/>
+<line x1="20" y1="70" x2="980" y2="70" class="grid"/>
+<line x1="20" y1="120" x2="980" y2="120" class="grid"/>
+<line x1="20" y1="170" x2="980" y2="170" class="grid"/>
+<line x1="20" y1="220" x2="980" y2="220" class="grid"/>
+<line x1="20" y1="270" x2="980" y2="270" class="grid"/>
+<line x1="20" y1="320" x2="980" y2="320" class="grid"/>
+<line x1="20" y1="370" x2="980" y2="370" class="grid"/>
+<line x1="20" y1="420" x2="980" y2="420" class="grid"/>
+<line x1="20" y1="470" x2="980" y2="470" class="grid"/>
+<path d="M20,403.1 L30,403.6 L40,403.9 L50,404.1 L60,404.2 L70,404.1 L80,403.8 L90,403.4 L100,402.9 L110,402.4 L120,401.8 L130,401.2 L140,400.7 L150,400.3 L160,400.0 L170,399.8 L180,399.8 L190,400.0 L200,400.3 L210,400.7 L220,401.3 L230,401.9 L240,402.4 L250,403.0 L260,403.5 L270,403.9 L280,404.1 L290,404.2 L300,404.1 L310,403.9 L320,403.5 L330,403.1 L340,402.5 L350,401.9 L360,401.3 L370,400.8 L380,400.4 L390,400.0 L400,399.8 L410,399.8 L420,399.9 L430,400.2 L440,400.6 L450,401.1 L460,401.7 L470,402.3 L480,402.9 L490,403.4 L500,403.8 L510,404.1 L520,404.2 L530,404.2 L540,404.0 L550,403.6 L560,403.2 L570,402.7 L580,402.1 L590,401.5 L600,400.9 L610,400.5 L620,400.1 L630,399.9 L640,399.8 L650,399.9 L660,400.1 L670,400.5 L680,401.0 L690,401.6 L700,402.2 L710,402.7 L720,403.3 L730,403.7 L740,404.0 L750,404.2 L760,404.2 L770,404.0 L780,403.7 L790,403.3 L800,402.8 L810,402.2 L820,401.6 L830,401.1 L840,400.6 L850,400.2 L860,399.9 L870,399.8 L880,399.9 L890,400.1 L900,400.4 L910,400.9 L920,401.4 L930,402.0 L940,402.6 L950,403.1 L960,403.6 L970,403.9 L980,404.1" class="water" opacity="0.75"/>
+<path d="M20,417.7 L30,417.3 L40,416.8 L50,416.2 L60,415.6 L70,415.0 L80,414.5 L90,414.2 L100,413.9 L110,413.8 L120,413.9 L130,414.1 L140,414.4 L150,414.9 L160,415.4 L170,416.0 L180,416.6 L190,417.2 L200,417.6 L210,418.0 L220,418.2 L230,418.2 L240,418.1 L250,417.8 L260,417.4 L270,416.9 L280,416.3 L290,415.8 L300,415.2 L310,414.7 L320,414.2 L330,414.0 L340,413.8 L350,413.8 L360,414.0 L370,414.3 L380,414.8 L390,415.3 L400,415.9 L410,416.5 L420,417.0 L430,417.5 L440,417.9 L450,418.1 L460,418.2 L470,418.1 L480,417.9 L490,417.5 L500,417.0 L510,416.5 L520,415.9 L530,415.3 L540,414.8 L550,414.3 L560,414.0 L570,413.8 L580,413.8 L590,413.9 L600,414.2 L610,414.6 L620,415.2 L630,415.7 L640,416.3 L650,416.9 L660,417.4 L670,417.8 L680,418.1 L690,418.2 L700,418.2 L710,418.0 L720,417.6 L730,417.2 L740,416.6 L750,416.0 L760,415.5 L770,414.9 L780,414.4 L790,414.1 L800,413.9 L810,413.8 L820,413.9 L830,414.1 L840,414.5 L850,415.0 L860,415.6 L870,416.2 L880,416.8 L890,417.3 L900,417.7 L910,418.0 L920,418.2 L930,418.2 L940,418.0 L950,417.7 L960,417.3 L970,416.8 L980,416.2" class="water" opacity="0.63"/>
+<path d="M20,430.4 L30,430.1 L40,429.9 L50,429.8 L60,429.9 L70,430.2 L80,430.5 L90,431.0 L100,431.6 L110,432.2 L120,432.8 L130,433.3 L140,433.7 L150,434.0 L160,434.2 L170,434.2 L180,434.0 L190,433.7 L200,433.3 L210,432.8 L220,432.2 L230,431.6 L240,431.0 L250,430.5 L260,430.1 L270,429.9 L280,429.8 L290,429.9 L300,430.1 L310,430.4 L320,430.9 L330,431.5 L340,432.1 L350,432.6 L360,433.2 L370,433.6 L380,434.0 L390,434.2 L400,434.2 L410,434.1 L420,433.8 L430,433.4 L440,432.9 L450,432.3 L460,431.7 L470,431.2 L480,430.6 L490,430.2 L500,429.9 L510,429.8 L520,429.8 L530,430.0 L540,430.3 L550,430.8 L560,431.3 L570,431.9 L580,432.5 L590,433.0 L600,433.5 L610,433.9 L620,434.1 L630,434.2 L640,434.1 L650,433.9 L660,433.5 L670,433.0 L680,432.5 L690,431.9 L700,431.3 L710,430.8 L720,430.3 L730,430.0 L740,429.8 L750,429.8 L760,430.0 L770,430.2 L780,430.7 L790,431.2 L800,431.8 L810,432.3 L820,432.9 L830,433.4 L840,433.8 L850,434.1 L860,434.2 L870,434.2 L880,434.0 L890,433.6 L900,433.1 L910,432.6 L920,432.0 L930,431.4 L940,430.9 L950,430.4 L960,430.1 L970,429.9 L980,429.8" class="water" opacity="0.51"/>
+<path d="M20,448.7 L30,449.2 L40,449.8 L50,450.4 L60,450.9 L70,451.4 L80,451.8 L90,452.1 L100,452.2 L110,452.1 L120,451.9 L130,451.6 L140,451.1 L150,450.6 L160,450.0 L170,449.4 L180,448.9 L190,448.4 L200,448.1 L210,447.9 L220,447.8 L230,447.9 L240,448.2 L250,448.6 L260,449.1 L270,449.6 L280,450.2 L290,450.8 L300,451.3 L310,451.7 L320,452.0 L330,452.2 L340,452.2 L350,452.0 L360,451.7 L370,451.3 L380,450.7 L390,450.1 L400,449.6 L410,449.0 L420,448.5 L430,448.1 L440,447.9 L450,447.8 L460,447.9 L470,448.1 L480,448.5 L490,448.9 L500,449.5 L510,450.1 L520,450.7 L530,451.2 L540,451.6 L550,452.0 L560,452.2 L570,452.2 L580,452.1 L590,451.8 L600,451.4 L610,450.9 L620,450.3 L630,449.7 L640,449.1 L650,448.6 L660,448.2 L670,447.9 L680,447.8 L690,447.8 L700,448.0 L710,448.4 L720,448.8 L730,449.3 L740,449.9 L750,450.5 L760,451.1 L770,451.5 L780,451.9 L790,452.1 L800,452.2 L810,452.1 L820,451.9 L830,451.5 L840,451.0 L850,450.4 L860,449.8 L870,449.3 L880,448.7 L890,448.3 L900,448.0 L910,447.8 L920,447.8 L930,448.0 L940,448.3 L950,448.7 L960,449.2 L970,449.8 L980,450.4" class="water" opacity="0.39"/>
+<path d="M20,471.9 L30,472.1 L40,472.2 L50,472.1 L60,471.9 L70,471.5 L80,471.0 L90,470.4 L100,469.8 L110,469.2 L120,468.7 L130,468.3 L140,468.0 L150,467.8 L160,467.8 L170,468.0 L180,468.3 L190,468.7 L200,469.2 L210,469.8 L220,470.4 L230,471.0 L240,471.5 L250,471.8 L260,472.1 L270,472.2 L280,472.1 L290,471.9 L300,471.6 L310,471.1 L320,470.6 L330,470.0 L340,469.4 L350,468.8 L360,468.4 L370,468.0 L380,467.8 L390,467.8 L400,467.9 L410,468.2 L420,468.6 L430,469.1 L440,469.7 L450,470.2 L460,470.8 L470,471.3 L480,471.8 L490,472.0 L500,472.2 L510,472.2 L520,472.0 L530,471.7 L540,471.2 L550,470.7 L560,470.1 L570,469.5 L580,469.0 L590,468.5 L600,468.1 L610,467.9 L620,467.8 L630,467.9 L640,468.1 L650,468.5 L660,469.0 L670,469.5 L680,470.1 L690,470.7 L700,471.2 L710,471.7 L720,472.0 L730,472.2 L740,472.2 L750,472.1 L760,471.8 L770,471.4 L780,470.8 L790,470.3 L800,469.7 L810,469.1 L820,468.6 L830,468.2 L840,467.9 L850,467.8 L860,467.8 L870,468.0 L880,468.4 L890,468.8 L900,469.4 L910,470.0 L920,470.5 L930,471.1 L940,471.6 L950,471.9 L960,472.1 L970,472.2 L980,472.1" class="water" opacity="0.27"/>
+<path d="M20,334 L120,334 L140,392 L20,392 Z" fill="url(#hatch)" class="thin"/>
+<path d="M980,334 L880,334 L860,392 L980,392 Z" fill="url(#hatch)" class="thin"/>
+<rect x="44" y="322" width="34" height="14" class="solid"/>
+<rect x="922" y="322" width="34" height="14" class="solid"/>
+<rect x="155" y="330" width="40" height="70" fill="url(#hatch)" class="thin"/>
+<line x1="166" y1="62" x2="164" y2="330" class="tower"/>
+<line x1="184" y1="62" x2="186" y2="330" class="tower"/>
+<line x1="165" y1="74" x2="185" y2="74" class="thin"/>
+<line x1="165" y1="150" x2="185" y2="150" class="thin"/>
+<line x1="165" y1="230" x2="185" y2="230" class="thin"/>
+<rect x="162" y="56" width="26" height="8" class="solid"/>
+<rect x="805" y="330" width="40" height="70" fill="url(#hatch)" class="thin"/>
+<line x1="816" y1="62" x2="814" y2="330" class="tower"/>
+<line x1="834" y1="62" x2="836" y2="330" class="tower"/>
+<line x1="815" y1="74" x2="835" y2="74" class="thin"/>
+<line x1="815" y1="150" x2="835" y2="150" class="thin"/>
+<line x1="815" y1="230" x2="835" y2="230" class="thin"/>
+<rect x="812" y="56" width="26" height="8" class="solid"/>
+<line x1="175" y1="70" x2="61" y2="322" class="cable"/>
+<line x1="825" y1="70" x2="939" y2="322" class="cable"/>
+<path d="M175.0,70.0 L180.0,75.9 L185.0,81.6 L190.0,87.3 L195.0,92.9 L200.0,98.4 L205.0,103.8 L210.0,109.1 L215.0,114.4 L220.0,119.5 L225.0,124.5 L230.0,129.5 L235.0,134.3 L240.0,139.1 L245.0,143.8 L250.0,148.4 L255.0,152.9 L260.0,157.3 L265.0,161.6 L270.0,165.8 L275.0,170.0 L280.0,174.0 L285.0,178.0 L290.0,181.8 L295.0,185.6 L300.0,189.3 L305.0,192.9 L310.0,196.4 L315.0,199.8 L320.0,203.1 L325.0,206.3 L330.0,209.5 L335.0,212.5 L340.0,215.5 L345.0,218.3 L350.0,221.1 L355.0,223.8 L360.0,226.4 L365.0,228.9 L370.0,231.3 L375.0,233.6 L380.0,235.8 L385.0,238.0 L390.0,240.0 L395.0,242.0 L400.0,243.8 L405.0,245.6 L410.0,247.3 L415.0,248.9 L420.0,250.4 L425.0,251.8 L430.0,253.1 L435.0,254.3 L440.0,255.5 L445.0,256.5 L450.0,257.5 L455.0,258.3 L460.0,259.1 L465.0,259.8 L470.0,260.4 L475.0,260.9 L480.0,261.3 L485.0,261.6 L490.0,261.8 L495.0,262.0 L500.0,262.0 L505.0,262.0 L510.0,261.8 L515.0,261.6 L520.0,261.3 L525.0,260.9 L530.0,260.4 L535.0,259.8 L540.0,259.1 L545.0,258.3 L550.0,257.5 L555.0,256.5 L560.0,255.5 L565.0,254.3 L570.0,253.1 L575.0,251.8 L580.0,250.4 L585.0,248.9 L590.0,247.3 L595.0,245.6 L600.0,243.8 L605.0,242.0 L610.0,240.0 L615.0,238.0 L620.0,235.8 L625.0,233.6 L630.0,231.3 L635.0,228.9 L640.0,226.4 L645.0,223.8 L650.0,221.1 L655.0,218.3 L660.0,215.5 L665.0,212.5 L670.0,209.5 L675.0,206.3 L680.0,203.1 L685.0,199.8 L690.0,196.4 L695.0,192.9 L700.0,189.3 L705.0,185.6 L710.0,181.8 L715.0,178.0 L720.0,174.0 L725.0,170.0 L730.0,165.8 L735.0,161.6 L740.0,157.3 L745.0,152.9 L750.0,148.4 L755.0,143.8 L760.0,139.1 L765.0,134.3 L770.0,129.5 L775.0,124.5 L780.0,119.5 L785.0,114.4 L790.0,109.1 L795.0,103.8 L800.0,98.4 L805.0,92.9 L810.0,87.3 L815.0,81.6 L820.0,75.9 L825.0,70.0" class="cable"/>
+<line x1="201" y1="99.5" x2="201" y2="319.1" class="hanger"/>
+<line x1="227" y1="126.5" x2="227" y2="320.1" class="hanger"/>
+<line x1="253" y1="151.1" x2="253" y2="321.0" class="hanger"/>
+<line x1="279" y1="173.2" x2="279" y2="321.8" class="hanger"/>
+<line x1="305" y1="192.9" x2="305" y2="322.5" class="hanger"/>
+<line x1="331" y1="210.1" x2="331" y2="323.1" class="hanger"/>
+<line x1="357" y1="224.8" x2="357" y2="323.6" class="hanger"/>
+<line x1="383" y1="237.1" x2="383" y2="324.1" class="hanger"/>
+<line x1="409" y1="246.9" x2="409" y2="324.5" class="hanger"/>
+<line x1="435" y1="254.3" x2="435" y2="324.7" class="hanger"/>
+<line x1="461" y1="259.2" x2="461" y2="324.9" class="hanger"/>
+<line x1="487" y1="261.7" x2="487" y2="325.0" class="hanger"/>
+<line x1="513" y1="261.7" x2="513" y2="325.0" class="hanger"/>
+<line x1="539" y1="259.2" x2="539" y2="324.9" class="hanger"/>
+<line x1="565" y1="254.3" x2="565" y2="324.7" class="hanger"/>
+<line x1="591" y1="246.9" x2="591" y2="324.5" class="hanger"/>
+<line x1="617" y1="237.1" x2="617" y2="324.1" class="hanger"/>
+<line x1="643" y1="224.8" x2="643" y2="323.6" class="hanger"/>
+<line x1="669" y1="210.1" x2="669" y2="323.1" class="hanger"/>
+<line x1="695" y1="192.9" x2="695" y2="322.5" class="hanger"/>
+<line x1="721" y1="173.2" x2="721" y2="321.8" class="hanger"/>
+<line x1="747" y1="151.1" x2="747" y2="321.0" class="hanger"/>
+<line x1="773" y1="126.5" x2="773" y2="320.1" class="hanger"/>
+<line x1="799" y1="99.5" x2="799" y2="319.1" class="hanger"/>
+<path d="M118,318.0 L124,318.0 L130,318.0 L136,318.0 L142,318.0 L148,318.0 L154,318.0 L160,318.0 L166,318.0 L172,318.0 L178,318.1 L184,318.4 L190,318.6 L196,318.9 L202,319.1 L208,319.3 L214,319.6 L220,319.8 L226,320.0 L232,320.2 L238,320.5 L244,320.7 L250,320.9 L256,321.1 L262,321.2 L268,321.4 L274,321.6 L280,321.8 L286,322.0 L292,322.1 L298,322.3 L304,322.5 L310,322.6 L316,322.8 L322,322.9 L328,323.0 L334,323.2 L340,323.3 L346,323.4 L352,323.5 L358,323.7 L364,323.8 L370,323.9 L376,324.0 L382,324.1 L388,324.2 L394,324.3 L400,324.3 L406,324.4 L412,324.5 L418,324.6 L424,324.6 L430,324.7 L436,324.7 L442,324.8 L448,324.8 L454,324.9 L460,324.9 L466,324.9 L472,324.9 L478,325.0 L484,325.0 L490,325.0 L496,325.0 L502,325.0 L508,325.0 L514,325.0 L520,325.0 L526,325.0 L532,324.9 L538,324.9 L544,324.9 L550,324.8 L556,324.8 L562,324.7 L568,324.7 L574,324.6 L580,324.6 L586,324.5 L592,324.4 L598,324.4 L604,324.3 L610,324.2 L616,324.1 L622,324.0 L628,323.9 L634,323.8 L640,323.7 L646,323.6 L652,323.5 L658,323.3 L664,323.2 L670,323.1 L676,322.9 L682,322.8 L688,322.7 L694,322.5 L700,322.3 L706,322.2 L712,322.0 L718,321.9 L724,321.7 L730,321.5 L736,321.3 L742,321.1 L748,320.9 L754,320.7 L760,320.5 L766,320.3 L772,320.1 L778,319.9 L784,319.7 L790,319.4 L796,319.2 L802,319.0 L808,318.7 L814,318.5 L820,318.2 L826,318.0 L832,318.0 L838,318.0 L844,318.0 L850,318.0 L856,318.0 L862,318.0 L868,318.0 L874,318.0 L880,318.0" class="deck"/>
+<path d="M118,318.0 L124,318.0 L130,318.0 L136,318.0 L142,318.0 L148,318.0 L154,318.0 L160,318.0 L166,318.0 L172,318.0 L178,318.1 L184,318.4 L190,318.6 L196,318.9 L202,319.1 L208,319.3 L214,319.6 L220,319.8 L226,320.0 L232,320.2 L238,320.5 L244,320.7 L250,320.9 L256,321.1 L262,321.2 L268,321.4 L274,321.6 L280,321.8 L286,322.0 L292,322.1 L298,322.3 L304,322.5 L310,322.6 L316,322.8 L322,322.9 L328,323.0 L334,323.2 L340,323.3 L346,323.4 L352,323.5 L358,323.7 L364,323.8 L370,323.9 L376,324.0 L382,324.1 L388,324.2 L394,324.3 L400,324.3 L406,324.4 L412,324.5 L418,324.6 L424,324.6 L430,324.7 L436,324.7 L442,324.8 L448,324.8 L454,324.9 L460,324.9 L466,324.9 L472,324.9 L478,325.0 L484,325.0 L490,325.0 L496,325.0 L502,325.0 L508,325.0 L514,325.0 L520,325.0 L526,325.0 L532,324.9 L538,324.9 L544,324.9 L550,324.8 L556,324.8 L562,324.7 L568,324.7 L574,324.6 L580,324.6 L586,324.5 L592,324.4 L598,324.4 L604,324.3 L610,324.2 L616,324.1 L622,324.0 L628,323.9 L634,323.8 L640,323.7 L646,323.6 L652,323.5 L658,323.3 L664,323.2 L670,323.1 L676,322.9 L682,322.8 L688,322.7 L694,322.5 L700,322.3 L706,322.2 L712,322.0 L718,321.9 L724,321.7 L730,321.5 L736,321.3 L742,321.1 L748,320.9 L754,320.7 L760,320.5 L766,320.3 L772,320.1 L778,319.9 L784,319.7 L790,319.4 L796,319.2 L802,319.0 L808,318.7 L814,318.5 L820,318.2 L826,318.0 L832,318.0 L838,318.0 L844,318.0 L850,318.0 L856,318.0 L862,318.0 L868,318.0 L874,318.0 L880,318.0" class="deck2" transform="translate(0,7)"/>
+<path d="M556,252.08187455621302 l5,5 l4,-7 l4,8 l4,-6 l5,4" class="crack"/>
+<circle cx="567" cy="254.08187455621302" r="15" class="ring"/>
+<circle cx="567" cy="254.08187455621302" r="26" class="ring" opacity=".45"/>
+<path d="M567,250.08187455621302 Q405,221 318,128" class="sig"/>
+<path d="M567,250.08187455621302 Q471,189 420,64" class="sig"/>
+<path d="M567,250.08187455621302 Q549,232 540,150" class="sig"/>
+<path d="M567,250.08187455621302 Q638,183 676,52" class="sig"/>
+<path d="M567,250.08187455621302 Q676,206 735,98" class="sig"/>
+<line x1="318" y1="128" x2="420" y2="64" class="sig2"/>
+<line x1="420" y1="64" x2="540" y2="150" class="sig2"/>
+<line x1="540" y1="150" x2="676" y2="52" class="sig2"/>
+<line x1="676" y1="52" x2="735" y2="98" class="sig2"/>
+<line x1="318" y1="128" x2="540" y2="150" class="sig2"/>
+<line x1="540" y1="150" x2="735" y2="98" class="sig2"/>
+<line x1="420" y1="64" x2="676" y2="52" class="sig2"/>
+<circle cx="318" cy="128" r="9" class="nodering"/><circle cx="318" cy="128" r="4.5" class="node"/>
+<text x="332" y="126" class="nw deva">जंग</text>
+<text x="333" y="141" class="nm">HI · DEVANAGARI</text>
+<circle cx="420" cy="64" r="9" class="nodering"/><circle cx="420" cy="64" r="4.5" class="node"/>
+<text x="434" y="62" class="nw gujr">કાટ</text>
+<text x="435" y="77" class="nm">GU · GUJARATI</text>
+<circle cx="540" cy="150" r="9" class="nodering"/><circle cx="540" cy="150" r="4.5" class="node"/>
+<text x="554" y="148" class="nw deva">गंजलेले</text>
+<text x="555" y="163" class="nm">MR · DEVANAGARI</text>
+<circle cx="676" cy="52" r="9" class="nodering"/><circle cx="676" cy="52" r="4.5" class="node"/>
+<text x="690" y="50" class="nw latn">rust</text>
+<text x="691" y="65" class="nm">EN · LATIN</text>
+<circle cx="735" cy="98" r="9" class="nodering"/><circle cx="735" cy="98" r="4.5" class="node"/>
+<text x="721" y="96" class="nw latn" text-anchor="end">jung</text>
+<text x="720" y="111" class="nm" text-anchor="end">HINGLISH · LATIN</text>
+<line x1="250" y1="148" x2="232" y2="62" class="lead"/><circle cx="250" cy="148" r="2" fill="#0D0C0B"/>
+<text x="236" y="57" class="ann" text-anchor="start">MAIN CABLE</text>
+<line x1="513" y1="295" x2="420" y2="372" class="lead"/><circle cx="513" cy="295" r="2" fill="#0D0C0B"/>
+<text x="424" y="376" class="ann" text-anchor="start">SUSPENDERS</text>
+<line x1="300" y1="326" x2="255" y2="372" class="lead"/><circle cx="300" cy="326" r="2" fill="#0D0C0B"/>
+<text x="259" y="376" class="ann" text-anchor="start">DECK</text>
+<line x1="836" y1="200" x2="905" y2="200" class="lead"/><circle cx="836" cy="200" r="2" fill="#0D0C0B"/>
+<text x="909" y="195" class="ann" text-anchor="start">TOWER</text>
+<text x="598" y="284.08187455621305" class="ann orange">FRACTURE → SIGNAL</text>
+<text x="30" y="492" class="ann">MACHCHHU RIVER</text>
+<text x="970" y="492" class="ann" text-anchor="end">ELEVATION · ILLUSTRATIVE · NOT TO SCALE</text>
+<line x1="175" y1="34" x2="825" y2="34" class="lead"/><line x1="175" y1="28" x2="175" y2="40" class="lead"/><line x1="825" y1="28" x2="825" y2="40" class="lead"/><text x="500.0" y="27" class="ann" text-anchor="middle">SUSPENSION FOOTBRIDGE · MAIN SPAN</text>
+</svg>
+      <div class="cap"><b>Fig. 1</b> — A single fracture becomes a signal network. Words are rust/corrosion terms taken from DaraarVec's synthetic replay reports in five language forms. Original illustration, not a drawing of the actual bridge.</div>
+    </div>
+  </div>
+
+  <div class="p1-problem">
+    <div>
+      <div class="kicker"><span class="n">01</span>The problem</div>
+      <div class="ph">Citizens already report it. <span class="o">Nothing connects the reports.</span></div>
+      <ul class="pl">
+        <li>Citizens file grievances on <b>existing state and central portals</b>; the reporting channel already exists.</li>
+        <li>Reports arrive in <b>different Indian languages and scripts</b>, and in code-mixed Hinglish.</li>
+        <li>They are spread across <b>platforms, departments, locations and dates</b>.</li>
+        <li>Each one can be handled as an <b>individual administrative ticket</b> with its own status and timeline.</li>
+        <li>Two tickets may describe <b>different symptoms of one underlying failure</b>, such as rusting cables and a swaying deck.</li>
+        <li>Grievance workflows are built to resolve tickets, so they <b>do not necessarily join them</b> into one picture of emerging structural risk.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="flow">
+        <div class="fh"><b>Citizens reporting</b>what they see on the bridge</div>
+        <div class="fh"><b>Platforms</b>existing portals</div>
+        <div class="fh"><b>Language · dept · ticket</b>split at intake</div>
+        <div class="fh"><b>Isolated workflows</b>one queue per ticket</div>
+        <div class="fh last"><b>Outcome</b>per ticket</div>
+        <div class="fh gaph"><b>The missing layer</b>reading across tickets</div>
+
+        <div class="fc"><div class="ticket"><span class="lc">HINDI</span><div class="tx deva">मुख्य केबल के तार जंग से फूल गए हैं, दो तार टूट कर लटक रहे हैं</div><div class="gl">“Main-cable wires swollen with rust; two wires broken and hanging.”</div></div></div>
+        <div class="fc"><div class="portal">STATE<br>PORTAL</div></div>
+        <div class="fc meta3"><span class="dept">Municipal Maintenance</span>Devanagari · ILLUS-0001</div>
+        <div class="fc"><div class="wf"><span>RECEIVED</span><span class="on">ASSIGNED</span><span>RESOLVED</span><small>own officer · own deadline</small></div></div>
+        <div class="fc"><div class="iso"><i></i>alone</div></div>
+
+        <div class="fc"><div class="ticket"><span class="lc">GUJARATI</span><div class="tx gujr">મુખ્ય કેબલ ના તાર કાટ થી ફૂલી ગયા છે, બે તાર તૂટી ને લટકે છે</div></div></div>
+        <div class="fc"><div class="portal">STATE<br>PORTAL</div></div>
+        <div class="fc meta3"><span class="dept">Roads &amp; Bridges</span>Gujarati · ILLUS-0002</div>
+        <div class="fc"><div class="wf"><span class="on">RECEIVED</span><span>ASSIGNED</span><span>RESOLVED</span><small>different department</small></div></div>
+        <div class="fc"><div class="iso"><i></i>alone</div></div>
+
+        <div class="fc"><div class="ticket"><span class="lc">MARATHI</span><div class="tx deva">पुलावर क्षमतेपेक्षा कितीतरी जास्त लोक, पूल लयीत वर-खाली होतोय</div><div class="gl">“Far more people than capacity; the bridge moves up and down rhythmically.”</div></div></div>
+        <div class="fc"><div class="portal">CENTRAL<br>PORTAL</div></div>
+        <div class="fc meta3"><span class="dept">Traffic</span>Devanagari · ILLUS-0003</div>
+        <div class="fc"><div class="wf"><span>RECEIVED</span><span class="on">ASSIGNED</span><span>RESOLVED</span><small>logged as crowd control</small></div></div>
+        <div class="fc"><div class="iso"><i></i>alone</div></div>
+
+        <div class="fc"><div class="ticket"><span class="lc">ENGLISH</span><div class="tx">Over 300 people on the bridge, the whole thing swinging hard, boys deliberately rocking it</div></div></div>
+        <div class="fc"><div class="portal">MOBILE<br>APP</div></div>
+        <div class="fc meta3"><span class="dept">Tourism</span>Latin · ILLUS-0004</div>
+        <div class="fc"><div class="wf"><span>RECEIVED</span><span>ASSIGNED</span><span class="on">RESOLVED</span><small>closed as visitor issue</small></div></div>
+        <div class="fc"><div class="iso"><i></i>alone</div></div>
+
+        <div class="gap">
+          <div class="q">?</div>
+          <p>Two of these tickets describe the same cable. Two describe the same swaying deck. They concern <b>one asset</b>, but they sit in four queues, in three scripts.</p>
+          <div class="mono">← no layer reads across them</div>
+        </div>
+      </div>
+      <div class="flowcap"><span class="chip syn">Illustrative · synthetic</span>&nbsp; Report texts are rows of DaraarVec's hand-authored dataset, with the departments as declared there. Portal labels, ticket IDs (ILLUS-000n) and statuses are illustrative. They show no real portal's format and make no claim about any real complaint.</div>
+    </div>
+  </div>
+
+  <div class="p1-band">
+    <div class="quote">“The complaint was filed.<br><span class="o">The warning was never connected.</span>”</div>
+    <div class="intro">
+      <div class="kicker"><span class="n" style="background:var(--orange);color:#fff">02</span>Introducing DaraarVec</div>
+      <p><b>DaraarVec is a cross-lingual infrastructure intelligence layer.</b> It reads citizen observations from existing grievance systems without changing them, identifies related structural failure patterns across languages, departments and days, and helps authorities <b>prioritise potential risks for investigation</b> by qualified engineers.</p>
+    </div>
+  </div>
+  <div class="trans">From individual complaints to connected infrastructure intelligence. <span>Continued → 02 / How it works</span></div>
+</section>
+
+<!-- ======================================================= PAGE 2 -->
+<section class="page p2">
+  <div class="grain"></div>
+  <div class="rail"><span><b>DaraarVec</b> · Cross-Lingual Structural Decay &amp; Collapse Radar</span><span>The Technology &amp; the People</span><span class="pg">02 / 03</span></div>
+
+  <div class="p2-head">
+    <div>
+      <div class="kicker"><span class="n">03</span>Architecture · as implemented in the repository</div>
+      <div class="h2" style="margin-top:8px">One model. <span class="o">Zero LLMs.</span></div>
+    </div>
+    <p><b>BharatGen Param 2 Embedding is the only AI model in the product.</b> There is no LLM, no second embedding model, no reranker, no language-ID model and no generated text. Everything after the embedding is deterministic arithmetic: Unicode ranges, cosine similarity, NumPy PCA, graph rules, least squares and static JSON templates. Every model call is written to <span class="mono">logs/param2_calls.jsonl</span>.</p>
+  </div>
+
+  <div class="arch">
+    <div class="groups"><div>Ingest · unchanged portal data</div><div class="g2">The sole AI model</div><div>Deterministic arithmetic · no generated text · every alert computed causally from reports received so far</div></div>
+    <div class="stages">
+      <div class="st"><span class="num">01</span><h4>Grievance ingestion</h4><p>Read-only CSV/batch export. UTF-8 or UTF-16, delimiter detected. Each row is marked ok, repaired, duplicate or quarantined. <b>No row is dropped silently.</b></p><div class="mod">intel/ingest.py</div></div>
+      <div class="st"><span class="num">02</span><h4>Script handling</h4><p>Unicode block ranges tag Devanagari, Gujarati, Bengali, Gurmukhi, Odia, Tamil, Telugu, Kannada, Malayalam, Arabic and Latin. <b>No ML language detection.</b></p><div class="mod">script_tag.py</div></div>
+      <div class="st model"><span class="badge">THE SOLE AI MODEL</span><span class="num">03</span><h4>BharatGen Param 2 Embedding</h4><p><span class="mono" style="font-size:9.5px">bharatgenai/Param2-Embedding-1.4B</span>. Native 2048-d vector, first 1024 dimensions kept and re-normalised. Runs locally or on the hosted API (per-text cosine to local ≥ 0.9999). Vectors cached on disk.</p><div class="mod">embed.py · the only text→vector code</div></div>
+      <div class="st"><span class="num">04</span><h4>Language-neutral lens</h4><p>Subtracts each script's mean offset so that meaning, not script, sets the distance between reports.</p><div class="mod">lens.py</div></div>
+      <div class="st"><span class="num">05</span><h4>Failure vs noise</h4><p>Contrastive margin against 5 failure modes (cable, joints, dead load, overload, scour) and routine-noise prototypes.</p><div class="mod">scoring.py · anchor_bank.py</div></div>
+      <div class="st"><span class="num">06</span><h4>Evidence clustering</h4><p>Mode-gated single-link clustering at cos ≥ 0.60 groups retellings of one observation across languages.</p><div class="mod">cluster.py</div></div>
+      <div class="st"><span class="num">07</span><h4>Asset intelligence</h4><p>Incident genealogy, Language Convergence Index, per-mode failure fingerprint and coverage states. An asset is <b>never</b> labelled “safe”.</p><div class="mod">intel/genealogy · convergence · fingerprint · coverage</div></div>
+      <div class="st"><span class="num">08</span><h4>Collapse pressure &amp; drift velocity</h4><p>Time-decayed noisy-OR evidence per asset, with echo and verbatim-spam discounts, plus a rolling least-squares slope. Alert levels: AMBER and RED.</p><div class="mod">drift.py</div></div>
+      <div class="st human"><span class="num">09</span><h4>Human review</h4><p>Triage queues, near-miss radar, a printable inspection brief tied to ticket IDs, and an append-only Black Box log that can rebuild any past state.</p><div class="mod">inspection.py · nearmiss.py · blackbox.py</div></div>
+    </div>
+    <div class="math">
+      <div class="eq"><div class="l">04 · lens</div><div class="f"><i>z</i> = unit(<i>x</i> − <i>μ</i><sub>script</sub>)</div><div class="d"><i>x</i>: Param 2 vector. <i>μ</i>: per-script mean, shrunk toward the global mean.</div></div>
+      <div class="eq"><div class="l">05 · contrastive margin (scorer v3)</div><div class="f"><i>M</i> = max<sub><i>i</i></sub> <i>s<sub>i</sub></i>(<i>z</i>) − <i>λ</i>·max<sub><i>j</i></sub> cos(<i>z</i>, <i>r<sub>j</sub></i>) + <i>α</i>·vote(<i>z</i>)</div><div class="d"><i>s<sub>i</sub></i>: mean of the 3 closest phrases of mode <i>i</i>. <i>r<sub>j</sub></i>: routine prototypes. vote: 7 nearest labelled calibration reports. Structural if <i>M</i> &gt; <i>τ</i>. Calibrated: <i>λ</i> = 0.90, <i>α</i> = 0.10, <i>τ</i> = 0.00.</div></div>
+      <div class="eq"><div class="l">08 · collapse pressure</div><div class="f"><i>P</i>(<i>t</i>) = 1 − ∏<sub><i>j</i></sub> (1 − <i>β s<sub>j</sub></i> 2<sup>−Δ<i>t<sub>j</sub></i>/24h</sup>)<sup>1/√<i>k<sub>j</sub></i></sup></div><div class="d"><i>β</i> = 0.30, so no single report reaches AMBER. <i>k</i>: size of the report's echo cluster. Horizon 96 h. AMBER ≥ 0.35, RED ≥ 0.65.</div></div>
+      <div class="eq"><div class="l">worked example · real live call</div><div class="f" style="font-size:15px">0.706 − 0.9·0.037 + 0.1·1.0 = <b class="o">0.773</b></div><div class="d"><span class="gujr">પુલના મુખ્ય કેબલ પર કાટ લાગ્યો છે, બે તાર તૂટી ગયા છે</span> → Structural Risk · F1 cable corrosion <span class="chip syn">synthetic text</span></div></div>
+    </div>
+  </div>
+
+  <div class="intel">
+    <div class="ib"><div class="k">A · FAILURE-MODE MATCHING</div><h5>One report, five mechanisms</h5><div class="shot " style="width:350px;height:198px"><img src="../assets/crops/app_signal_lab_529_757_1536x867.jpg" alt="Signal Lab verdict" style="width:100%;height:100%;left:0;top:0"></div><div class="cap"><b>Real app · Signal Lab.</b> The Gujarati report above scores M 0.773 past the alert line and is matched to F1 Cable Corrosion.</div></div>
+    <div class="ib"><div class="k">B · ACROSS SCRIPTS</div><h5>Same symptom, any script</h5><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 214" class="chart">
+<circle cx="168" cy="100" r="42" fill="none" stroke="#8A837A" stroke-width=".6" stroke-dasharray="2 3"/>
+<text x="200" y="138" class="ct">cos 0.75</text>
+<circle cx="168" cy="100" r="85" fill="none" stroke="#8A837A" stroke-width=".6" stroke-dasharray="2 3"/>
+<text x="230" y="168" class="ct">cos 0.50</text>
+<line x1="168" y1="100" x2="116.4" y2="81.2" stroke="#0D0C0B" stroke-width=".8"/>
+<circle cx="116.4" cy="81.2" r="5" fill="#FF4B00" stroke="#EEE8DE" stroke-width="1.5"/>
+<text x="108.4" y="84.2" class="ct b" text-anchor="end">Punjabi 0.677</text>
+<line x1="168" y1="100" x2="187.3" y2="47.1" stroke="#0D0C0B" stroke-width=".8"/>
+<circle cx="187.3" cy="47.1" r="5" fill="#FF4B00" stroke="#EEE8DE" stroke-width="1.5"/>
+<text x="195.3" y="50.1" class="ct b" text-anchor="start">Gujarati 0.669</text>
+<line x1="168" y1="100" x2="111.2" y2="105.0" stroke="#0D0C0B" stroke-width=".8"/>
+<circle cx="111.2" cy="105.0" r="5" fill="#FF4B00" stroke="#EEE8DE" stroke-width="1.5"/>
+<text x="103.2" y="108.0" class="ct b" text-anchor="end">Hindi 0.665</text>
+<line x1="168" y1="100" x2="113.5" y2="138.1" stroke="#0D0C0B" stroke-width=".8"/>
+<circle cx="113.5" cy="138.1" r="5" fill="#FF4B00" stroke="#EEE8DE" stroke-width="1.5"/>
+<text x="105.5" y="141.1" class="ct b" text-anchor="end">Telugu 0.609</text>
+<line x1="168" y1="100" x2="240.4" y2="73.7" stroke="#0D0C0B" stroke-width=".8"/>
+<circle cx="240.4" cy="73.7" r="5" fill="#C9A400" stroke="#EEE8DE" stroke-width="1.5"/>
+<text x="248.4" y="76.7" class="ct b" text-anchor="start">Gujarati 0.547</text>
+<circle cx="168" cy="100" r="7" fill="#0D0C0B"/><circle cx="168" cy="100" r="12" fill="none" stroke="#FF4B00" stroke-width="1.2"/>
+<text x="168" y="126" class="ct b" text-anchor="middle">QUERY · GUJARATI</text>
+<circle cx="14" cy="201" r="4.5" fill="#FF4B00"/><text x="22" y="204" class="ct">gold F1 cable</text>
+<circle cx="108" cy="201" r="4.5" fill="#C9A400"/><text x="116" y="204" class="ct">gold F2 joint</text>
+<text x="322" y="204" class="ct b" text-anchor="end">RADIUS = 1 − cos</text>
+</svg><div class="cap"><b>Real cosines.</b> The 5 nearest labelled reports to that Gujarati query, from app output: Punjabi, Gujarati, Hindi and Telugu reports of broken cable wires sit closest.</div></div>
+    <div class="ib"><div class="k">C · CONVERGING ON ONE ASSET</div><h5>Scattered reports, one incident</h5><div class="shot " style="width:400px;height:223px"><img src="../assets/crops/app_genealogy_529_214_2631x1465.jpg" alt="Incident Genealogy" style="width:100%;height:100%;left:0;top:0"></div><div class="cap"><b>Real app · Incident Genealogy.</b> 43 structural reports in the synthetic replay link into 19 incidents across 5 mechanisms over 4 days. Solid arcs: independent agreement.</div></div>
+    <div class="ib"><div class="k">D · EVIDENCE OVER TIME → AUTHORITIES</div><h5>Pressure builds, an alert fires</h5><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" class="chart">
+<defs><marker id="ar" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#0D0C0B"/></marker></defs>
+<line x1="34" x2="428" y1="166.0" y2="166.0" class="cg"/><text x="28" y="169.0" class="ct" text-anchor="end">0.0</text>
+<line x1="34" x2="428" y1="90.0" y2="90.0" class="cg"/><text x="28" y="93.0" class="ct" text-anchor="end">0.5</text>
+<line x1="34" x2="428" y1="14.0" y2="14.0" class="cg"/><text x="28" y="17.0" class="ct" text-anchor="end">1.0</text>
+<line x1="34" x2="428" y1="112.8" y2="112.8" stroke="#C9A400" stroke-dasharray="4 3" stroke-width="1"/><text x="38" y="108.8" class="ct">AMBER 0.35</text>
+<line x1="34" x2="428" y1="67.2" y2="67.2" stroke="#FF4B00" stroke-dasharray="4 3" stroke-width="1"/><text x="38" y="63.2" class="ct">RED 0.65</text>
+<line x1="34.0" x2="34.0" y1="166.0" y2="170.0" class="cg"/><text x="36.0" y="182" class="ct">26 OCT</text>
+<line x1="116.6" x2="116.6" y1="166.0" y2="170.0" class="cg"/><text x="118.6" y="182" class="ct">27</text>
+<line x1="199.2" x2="199.2" y1="166.0" y2="170.0" class="cg"/><text x="201.2" y="182" class="ct">28</text>
+<line x1="281.8" x2="281.8" y1="166.0" y2="170.0" class="cg"/><text x="283.8" y="182" class="ct">29</text>
+<line x1="364.3" x2="364.3" y1="166.0" y2="170.0" class="cg"/><text x="366.3" y="182" class="ct">30 OCT</text>
+<path d="M34.0,166.0 L34.0,166.0 L37.4,166.0 L40.9,166.0 L44.3,166.0 L47.8,166.0 L51.2,166.0 L54.6,166.0 L58.1,166.0 L61.5,166.0 L65.0,166.0 L68.4,166.0 L71.9,166.0 L75.3,166.0 L78.7,166.0 L82.2,166.0 L83.9,166.0 L84.0,166.0 L85.6,166.0 L89.1,166.0 L91.0,166.0 L92.4,166.0 L92.5,166.0 L94.3,166.0 L95.9,166.0 L96.0,130.9 L97.8,131.4 L99.4,131.9 L102.8,132.9 L102.9,97.5 L106.3,99.2 L109.7,100.8 L113.1,102.4 L116.6,104.0 L120.0,105.6 L123.5,107.1 L126.9,108.6 L130.3,110.0 L133.8,111.4 L137.2,112.8 L140.7,114.2 L142.6,114.9 L144.1,115.5 L147.6,116.8 L151.0,118.1 L152.0,118.5 L153.9,119.2 L154.4,119.4 L157.9,120.6 L161.3,121.8 L163.0,122.3 L164.8,122.9 L165.9,90.5 L168.2,91.7 L171.6,78.8 L171.6,78.8 L175.1,80.6 L176.4,65.9 L178.5,67.1 L179.5,67.6 L182.0,68.9 L183.6,69.7 L185.4,70.7 L188.8,72.5 L191.0,73.6 L191.5,59.5 L192.3,59.9 L195.7,61.7 L199.2,63.4 L202.6,65.2 L206.1,67.0 L209.5,68.8 L212.9,70.5 L216.4,72.3 L219.8,74.1 L223.3,75.8 L226.7,77.6 L227.6,60.8 L228.6,61.3 L230.1,62.1 L233.6,63.9 L237.0,65.6 L240.0,52.8 L240.5,53.0 L241.8,53.7 L243.7,54.6 L243.9,54.8 L244.2,48.6 L246.1,45.8 L247.3,46.4 L250.8,48.0 L251.2,44.0 L253.7,41.9 L254.2,42.2 L257.7,43.7 L259.5,44.6 L261.1,45.3 L261.3,45.4 L263.0,46.2 L264.6,46.9 L268.0,48.5 L268.9,42.7 L270.7,37.9 L271.4,38.2 L274.7,33.3 L274.9,33.4 L278.3,34.7 L281.8,36.0 L285.2,37.4 L288.6,38.8 L292.1,40.2 L295.5,41.7 L299.0,43.2 L302.4,44.7 L304.1,45.4 L305.8,46.2 L305.8,46.2 L307.3,38.0 L309.2,38.8 L309.3,38.8 L311.1,39.6 L312.7,40.2 L316.2,41.7 L317.0,34.7 L319.6,35.7 L320.0,33.6 L322.2,30.4 L323.0,30.7 L326.5,31.9 L329.9,33.1 L330.8,28.6 L332.7,27.6 L333.4,27.8 L335.8,27.4 L336.8,27.7 L337.8,26.9 L338.2,24.3 L340.3,24.8 L343.7,25.7 L346.0,23.5 L347.1,23.8 L349.5,24.4 L349.9,23.0 L350.6,23.2 L353.7,21.5 L354.0,21.5 L354.7,20.8 L357.5,21.4 L360.9,22.1 L364.3,22.9 L367.8,23.7 L371.2,24.6 L374.7,25.5 L378.1,26.4 L381.5,27.5 L385.0,28.5 L388.4,29.6 L390.2,28.3 L391.9,28.8 L394.6,25.0 L395.3,25.2 L395.4,25.2 L396.9,25.6 L398.8,26.1 L401.7,27.0 L402.2,27.1 L403.6,26.3 L405.6,26.9 L409.1,27.9 L410.9,28.6 L412.5,29.1 L412.6,25.8 L413.3,26.0 L415.6,26.7 L416.0,26.8 L417.3,26.0 L418.5,22.6 L418.8,21.0 L419.2,19.3 L419.4,19.4 L420.8,20.3 L421.2,19.2 L422.8,19.5 L422.9,19.2 L424.0,18.9 L424.4,18.7 L425.7,20.3 L426.3,20.4 L426.3,166.0 Z" fill="#FF4B00" opacity=".12"/><path d="M34.0,166.0 L37.4,166.0 L40.9,166.0 L44.3,166.0 L47.8,166.0 L51.2,166.0 L54.6,166.0 L58.1,166.0 L61.5,166.0 L65.0,166.0 L68.4,166.0 L71.9,166.0 L75.3,166.0 L78.7,166.0 L82.2,166.0 L83.9,166.0 L84.0,166.0 L85.6,166.0 L89.1,166.0 L91.0,166.0 L92.4,166.0 L92.5,166.0 L94.3,166.0 L95.9,166.0 L96.0,130.9 L97.8,131.4 L99.4,131.9 L102.8,132.9 L102.9,97.5 L106.3,99.2 L109.7,100.8 L113.1,102.4 L116.6,104.0 L120.0,105.6 L123.5,107.1 L126.9,108.6 L130.3,110.0 L133.8,111.4 L137.2,112.8 L140.7,114.2 L142.6,114.9 L144.1,115.5 L147.6,116.8 L151.0,118.1 L152.0,118.5 L153.9,119.2 L154.4,119.4 L157.9,120.6 L161.3,121.8 L163.0,122.3 L164.8,122.9 L165.9,90.5 L168.2,91.7 L171.6,78.8 L171.6,78.8 L175.1,80.6 L176.4,65.9 L178.5,67.1 L179.5,67.6 L182.0,68.9 L183.6,69.7 L185.4,70.7 L188.8,72.5 L191.0,73.6 L191.5,59.5 L192.3,59.9 L195.7,61.7 L199.2,63.4 L202.6,65.2 L206.1,67.0 L209.5,68.8 L212.9,70.5 L216.4,72.3 L219.8,74.1 L223.3,75.8 L226.7,77.6 L227.6,60.8 L228.6,61.3 L230.1,62.1 L233.6,63.9 L237.0,65.6 L240.0,52.8 L240.5,53.0 L241.8,53.7 L243.7,54.6 L243.9,54.8 L244.2,48.6 L246.1,45.8 L247.3,46.4 L250.8,48.0 L251.2,44.0 L253.7,41.9 L254.2,42.2 L257.7,43.7 L259.5,44.6 L261.1,45.3 L261.3,45.4 L263.0,46.2 L264.6,46.9 L268.0,48.5 L268.9,42.7 L270.7,37.9 L271.4,38.2 L274.7,33.3 L274.9,33.4 L278.3,34.7 L281.8,36.0 L285.2,37.4 L288.6,38.8 L292.1,40.2 L295.5,41.7 L299.0,43.2 L302.4,44.7 L304.1,45.4 L305.8,46.2 L305.8,46.2 L307.3,38.0 L309.2,38.8 L309.3,38.8 L311.1,39.6 L312.7,40.2 L316.2,41.7 L317.0,34.7 L319.6,35.7 L320.0,33.6 L322.2,30.4 L323.0,30.7 L326.5,31.9 L329.9,33.1 L330.8,28.6 L332.7,27.6 L333.4,27.8 L335.8,27.4 L336.8,27.7 L337.8,26.9 L338.2,24.3 L340.3,24.8 L343.7,25.7 L346.0,23.5 L347.1,23.8 L349.5,24.4 L349.9,23.0 L350.6,23.2 L353.7,21.5 L354.0,21.5 L354.7,20.8 L357.5,21.4 L360.9,22.1 L364.3,22.9 L367.8,23.7 L371.2,24.6 L374.7,25.5 L378.1,26.4 L381.5,27.5 L385.0,28.5 L388.4,29.6 L390.2,28.3 L391.9,28.8 L394.6,25.0 L395.3,25.2 L395.4,25.2 L396.9,25.6 L398.8,26.1 L401.7,27.0 L402.2,27.1 L403.6,26.3 L405.6,26.9 L409.1,27.9 L410.9,28.6 L412.5,29.1 L412.6,25.8 L413.3,26.0 L415.6,26.7 L416.0,26.8 L417.3,26.0 L418.5,22.6 L418.8,21.0 L419.2,19.3 L419.4,19.4 L420.8,20.3 L421.2,19.2 L422.8,19.5 L422.9,19.2 L424.0,18.9 L424.4,18.7 L425.7,20.3 L426.3,20.4" fill="none" stroke="#0D0C0B" stroke-width="1.6"/>
+<line x1="83.9" x2="83.9" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="84.0" x2="84.0" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="91.0" x2="91.0" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="92.4" x2="92.4" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="94.3" x2="94.3" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="96.0" x2="96.0" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="97.8" x2="97.8" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="102.9" x2="102.9" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="142.6" x2="142.6" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="152.0" x2="152.0" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="153.9" x2="153.9" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="163.0" x2="163.0" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="165.9" x2="165.9" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="171.6" x2="171.6" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="176.4" x2="176.4" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="179.5" x2="179.5" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="183.6" x2="183.6" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="191.0" x2="191.0" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="191.5" x2="191.5" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="227.6" x2="227.6" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="228.6" x2="228.6" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="240.0" x2="240.0" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="241.8" x2="241.8" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="243.7" x2="243.7" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="244.2" x2="244.2" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="246.1" x2="246.1" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="251.2" x2="251.2" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="253.7" x2="253.7" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="259.5" x2="259.5" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="261.3" x2="261.3" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="263.0" x2="263.0" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="268.9" x2="268.9" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="270.7" x2="270.7" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="274.7" x2="274.7" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="304.1" x2="304.1" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="305.8" x2="305.8" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="307.3" x2="307.3" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="309.2" x2="309.2" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="311.1" x2="311.1" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="317.0" x2="317.0" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="320.0" x2="320.0" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="322.2" x2="322.2" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="330.8" x2="330.8" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="332.7" x2="332.7" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="335.8" x2="335.8" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="337.8" x2="337.8" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="338.2" x2="338.2" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="346.0" x2="346.0" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="349.5" x2="349.5" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="349.9" x2="349.9" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="353.7" x2="353.7" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="354.7" x2="354.7" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="390.2" x2="390.2" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="394.6" x2="394.6" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="395.4" x2="395.4" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="396.9" x2="396.9" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="401.7" x2="401.7" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="403.6" x2="403.6" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="410.9" x2="410.9" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="412.6" x2="412.6" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="413.3" x2="413.3" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="415.6" x2="415.6" y1="172.0" y2="177.0" stroke="#8A837A" stroke-width="1"/>
+<line x1="417.3" x2="417.3" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="418.5" x2="418.5" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="418.8" x2="418.8" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="419.2" x2="419.2" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="420.8" x2="420.8" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="421.2" x2="421.2" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="422.9" x2="422.9" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="424.0" x2="424.0" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="424.4" x2="424.4" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<line x1="425.7" x2="425.7" y1="172.0" y2="177.0" stroke="#FF4B00" stroke-width="1"/>
+<circle cx="176.4" cy="65.9" r="4.5" fill="#FF4B00" stroke="#EEE8DE" stroke-width="2"/>
+<text x="182.4" y="81.9" class="ct b">FIRST RED · 27 OCT 17:23</text>
+<line x1="428.0" x2="428.0" y1="10" y2="166.0" stroke="#0D0C0B" stroke-width="1.4"/><text x="424.0" y="18" class="ct b" text-anchor="end">COLLAPSE 30 OCT ~18:30</text>
+<line x1="176.4" x2="428.0" y1="147.8" y2="147.8" stroke="#0D0C0B" stroke-width=".8" marker-end="url(#ar)"/><text x="302.2" y="143.8" class="ct" text-anchor="middle">73 h</text>
+</svg><div class="cap"><b>Counterfactual · synthetic reports, real Param 2 vectors.</b> Warning pressure on the replay. First RED after 15 reports, 73 h before the collapse time. Not evidence the collapse was preventable.</div></div>
+  </div>
+
+  <div class="p2-bottom">
+    <div>
+      <div class="kicker"><span class="n">04</span>Intended users · who acts on the signal</div>
+      <div class="chain">
+        <div class="cn"><div class="box">Citizen</div><div class="role">Source of observations</div><ul><li><b>Citizens</b>Their reports are read together, in their own language, without filing again.</li></ul></div>
+        <div class="cn"><div class="box">Existing grievance platform</div><div class="role">Unchanged</div><ul><li><b>Grievance redressal departments</b>Keep their portals and SLAs. DaraarVec reads a copy and writes nothing back.</li></ul></div>
+        <div class="cn dv"><div class="box">DaraarVec</div><div class="role">Read-only intelligence layer</div><ul><li><b>Infrastructure monitoring authorities</b>See asset-level pressure, mechanisms and coverage gaps across all departments' tickets.</li><li><b>District administrators &amp; nodal officers</b>Get an evidence-backed escalation queue instead of hundreds of separate tickets.</li></ul></div>
+        <div class="cn gov"><div class="box">Government authority</div><div class="role">Primary users</div><ul><li><b>Municipal corporations &amp; ULBs</b>Prioritise which bridges, buildings and walls to inspect first.</li><li><b>Public Works Departments</b>Receive multilingual evidence grouped by failure mechanism.</li></ul></div>
+        <div class="cn"><div class="box">Engineering inspection</div><div class="role">Secondary stakeholders</div><ul><li><b>Structural engineers &amp; inspection teams</b>A site checklist per mechanism, each item linked to its ticket IDs.</li><li><b>Maintenance &amp; technical teams</b>Know what citizens saw, and where.</li></ul></div>
+      </div>
+      <div class="note"><b>BOUNDARY</b> DaraarVec supports prioritisation and investigation. It does not replace qualified physical inspection, and it measures what people report, not structural capacity.</div>
+    </div>
+    <div>
+      <div class="kicker"><span class="n">05</span>Differentiation</div>
+      <table class="vs">
+        <tr><th></th><th>Ticket-by-ticket grievance processing</th><th class="dv">With DaraarVec alongside</th></tr>
+                <tr><td>Language</td><td>Individual tickets, read per language and department</td><td class="dv">Cross-lingual semantic matching in one embedding space</td></tr>
+        <tr><td>Meaning</td><td>Category picked by the citizen</td><td class="dv">Contrastive match to 5 structural failure modes</td></tr>
+        <tr><td>Evidence</td><td>Each ticket tracked on its own status</td><td class="dv">Retellings clustered; independent reports aggregated</td></tr>
+        <tr><td>Time</td><td>Ticket SLA clock</td><td class="dv">Decaying pressure and drift velocity per asset</td></tr>
+        <tr><td>Output</td><td>Resolution status</td><td class="dv">Explainable priority: margins, ticket IDs, audit log</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>All citizen reports shown are synthetic (data/README_SYNTHETIC.md). Screens are unaltered frames of the running app, cropped.</span><span>02 / 03</span></div>
+</section>
+
+<!-- ======================================================= PAGE 3 -->
+<section class="page p3page">
+  <div class="grain"></div>
+  <div class="rail"><span><b>DaraarVec</b> · Cross-Lingual Structural Decay &amp; Collapse Radar</span><span>Language Coverage &amp; Submission Summary</span><span class="pg">03 / 03</span></div>
+
+  <div class="p3">
+    <div>
+      <div class="kicker"><span class="n">06</span>The language atlas · model capability ≠ DaraarVec validation</div>
+      <div class="h2" style="font-size:40px;margin-top:6px">24 language forms · <span class="o">5 evaluated</span> · 11 untested</div>
+      <div class="atlas"><div class="tile t1"><div class="auto gujr">ગુજરાતી</div><div class="tname">Gujarati</div><div class="tmeta">Gujarati</div><div class="tstat">24/25 correct</div></div>
+<div class="tile t1"><div class="auto deva">हिन्दी</div><div class="tname">Hindi</div><div class="tmeta">Devanagari</div><div class="tstat">19/23 correct</div></div>
+<div class="tile t1"><div class="auto latn">English</div><div class="tname">English</div><div class="tmeta">Latin</div><div class="tstat">16/17 correct</div></div>
+<div class="tile t1"><div class="auto deva">मराठी</div><div class="tname">Marathi</div><div class="tmeta">Devanagari</div><div class="tstat">14/15 correct</div></div>
+<div class="tile t1"><div class="auto latn">Hinglish</div><div class="tname">Hinglish</div><div class="tmeta">Latin (code-mixed)</div><div class="tstat">12/15 correct</div></div>
+<div class="tile t2"><div class="auto taml">தமிழ்</div><div class="tname">Tamil</div><div class="tmeta">Tamil</div><div class="tstat">2/3 correct</div></div>
+<div class="tile t2"><div class="auto beng">বাংলা</div><div class="tname">Bengali</div><div class="tmeta">Bengali</div><div class="tstat">2/2 correct</div></div>
+<div class="tile t2"><div class="auto orya">ଓଡ଼ିଆ</div><div class="tname">Odia</div><div class="tmeta">Odia</div><div class="tstat">1/2 correct</div></div>
+<div class="tile t2"><div class="auto mlym">മലയാളം</div><div class="tname">Malayalam</div><div class="tmeta">Malayalam</div><div class="tstat">1/1 correct</div></div>
+<div class="tile t2"><div class="auto telu">తెలుగు</div><div class="tname">Telugu</div><div class="tmeta">Telugu</div><div class="tstat">1/1 correct</div></div>
+<div class="tile t2"><div class="auto guru">ਪੰਜਾਬੀ</div><div class="tname">Punjabi</div><div class="tmeta">Gurmukhi</div><div class="tstat">0/1 correct</div></div>
+<div class="tile t3"><div class="auto knda">ಕನ್ನಡ</div><div class="tname">Kannada</div><div class="tmeta">Kannada</div><div class="tstat">no test rows</div></div>
+<div class="tile t3"><div class="auto arab">اردو</div><div class="tname">Urdu</div><div class="tmeta">Perso-Arabic</div><div class="tstat">no test rows</div></div>
+<div class="tile t4"><div class="auto beng">অসমীয়া</div><div class="tname">Assamese</div><div class="tmeta">Bengali–Assamese</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto deva">नेपाली</div><div class="tname">Nepali</div><div class="tmeta">Devanagari</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto deva">कोंकणी</div><div class="tname">Konkani</div><div class="tmeta">Devanagari</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto deva">मैथिली</div><div class="tname">Maithili</div><div class="tmeta">Devanagari</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto deva">डोगरी</div><div class="tname">Dogri</div><div class="tmeta">Devanagari</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto deva">बड़ो</div><div class="tname">Bodo</div><div class="tmeta">Devanagari</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto deva">संस्कृतम्</div><div class="tname">Sanskrit</div><div class="tmeta">Devanagari</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto arab">کٲشُر</div><div class="tname">Kashmiri</div><div class="tmeta">Perso-Arabic</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto arab">سنڌي</div><div class="tname">Sindhi</div><div class="tmeta">Perso-Arabic</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto mtei">ꯃꯤꯇꯩꯂꯣꯟ</div><div class="tname">Manipuri</div><div class="tmeta">Meitei Mayek</div><div class="tstat">untested</div></div>
+<div class="tile t4"><div class="auto olck">ᱥᱟᱱᱛᱟᱲᱤ</div><div class="tname">Santali</div><div class="tmeta">Ol Chiki</div><div class="tstat">untested</div></div></div>
+      <div class="legend">
+        <span><i class="l1"></i>Evaluated on held-out test data (n ≥ 15) · 5</span>
+        <span><i class="l2"></i>Indicative only (n ≤ 3) · 6</span>
+        <span><i class="l3"></i>In calibration/demo data, no held-out result · 2</span>
+        <span><i class="l4"></i>Supported by Param 2, untested here · 11</span>
+      </div>
+      <table class="lt">
+        <tr><th>Language</th><th>Script</th><th>Rows in DaraarVec data (all synthetic)</th><th>Evaluation status</th><th>Held-out accuracy</th></tr>
+        <tr class="r1"><td><b>Gujarati</b></td><td>Gujarati</td><td class="mono">test 25 · calib 14 · demo 18 · replay 19</td><td>Evaluated</td><td class="accc"><span class="bar"><i style="width:96%"></i></span><b>0.96</b> <span class="muted">(24/25)</span></td></tr>
+<tr class="r1"><td><b>Hindi</b></td><td>Devanagari</td><td class="mono">test 23 · calib 18 · demo 13 · replay 14</td><td>Evaluated</td><td class="accc"><span class="bar"><i style="width:83%"></i></span><b>0.83</b> <span class="muted">(19/23)</span></td></tr>
+<tr class="r1"><td><b>English</b></td><td>Latin</td><td class="mono">test 17 · calib 17 · demo 15 · replay 13</td><td>Evaluated</td><td class="accc"><span class="bar"><i style="width:94%"></i></span><b>0.94</b> <span class="muted">(16/17)</span></td></tr>
+<tr class="r1"><td><b>Marathi</b></td><td>Devanagari</td><td class="mono">test 15 · calib 15 · demo 11 · replay 10</td><td>Evaluated</td><td class="accc"><span class="bar"><i style="width:93%"></i></span><b>0.93</b> <span class="muted">(14/15)</span></td></tr>
+<tr class="r1"><td><b>Hinglish</b></td><td>Latin (code-mixed)</td><td class="mono">test 15 · calib 16 · demo 11 · replay 11</td><td>Evaluated</td><td class="accc"><span class="bar"><i style="width:80%"></i></span><b>0.80</b> <span class="muted">(12/15)</span></td></tr>
+<tr class="r2"><td><b>Tamil</b></td><td>Tamil</td><td class="mono">test 3 · calib 5 · demo 2 · replay 1</td><td>Indicative only</td><td class="accc"><span class="bar"><i style="width:67%"></i></span><b>0.67</b> <span class="muted">(2/3)</span></td></tr>
+<tr class="r2"><td><b>Bengali</b></td><td>Bengali</td><td class="mono">test 2 · calib 6 · demo 3 · replay 1</td><td>Indicative only</td><td class="accc"><span class="bar"><i style="width:100%"></i></span><b>1.00</b> <span class="muted">(2/2)</span></td></tr>
+<tr class="r2"><td><b>Odia</b></td><td>Odia</td><td class="mono">test 2 · calib 0 · demo 0 · replay 0</td><td>Indicative only</td><td class="accc"><span class="bar"><i style="width:50%"></i></span><b>0.50</b> <span class="muted">(1/2)</span></td></tr>
+<tr class="r2"><td><b>Malayalam</b></td><td>Malayalam</td><td class="mono">test 1 · calib 2 · demo 0 · replay 0</td><td>Indicative only</td><td class="accc"><span class="bar"><i style="width:100%"></i></span><b>1.00</b> <span class="muted">(1/1)</span></td></tr>
+<tr class="r2"><td><b>Telugu</b></td><td>Telugu</td><td class="mono">test 1 · calib 4 · demo 2 · replay 0</td><td>Indicative only</td><td class="accc"><span class="bar"><i style="width:100%"></i></span><b>1.00</b> <span class="muted">(1/1)</span></td></tr>
+<tr class="r2"><td><b>Punjabi</b></td><td>Gurmukhi</td><td class="mono">test 1 · calib 2 · demo 2 · replay 1</td><td>Indicative only</td><td class="accc"><span class="bar"><i style="width:0%"></i></span><b>0.00</b> <span class="muted">(0/1)</span></td></tr>
+<tr class="r3"><td><b>Kannada</b></td><td>Kannada</td><td class="mono">test 0 · calib 2 · demo 1 · replay 0</td><td>Not evaluated</td><td class="accc"><span class="muted">—</span></td></tr>
+<tr class="r3"><td><b>Urdu</b></td><td>Perso-Arabic</td><td class="mono">test 0 · calib 4 · demo 2 · replay 2</td><td>Not evaluated</td><td class="accc"><span class="muted">—</span></td></tr>
+<tr class="r4"><td><b>11 others</b></td><td>various</td><td class="mono">none</td><td>Untested</td><td><span class="muted">Param 2 supports them; DaraarVec has no data</span></td></tr>
+      </table>
+      <div class="tnote">Test: held-out split (n = 105), never used for tuning. Calib: calibration split (n = 105). Demo: 80-row sample export. Replay: 72-row Morbi reconstruction. Accuracy at calibrated τ = 0.00. Tiles: English + 22 scheduled languages (Param 2 model card) + Hinglish (code-mixed). No India map is drawn, because a hand-traced outline could misstate official boundaries.</div>
+    </div>
+
+    <div>
+      <div class="cred">
+        <div class="kicker"><span class="n">07</span>Technical credibility · DaraarVec's own results</div>
+        <div class="stats">
+          <div class="stat"><div class="v">0.81</div><div class="l">Precision</div></div>
+          <div class="stat"><div class="v o">0.98</div><div class="l">Recall</div></div>
+          <div class="stat"><div class="v">0.89</div><div class="l">F1</div></div>
+          <div class="stat"><div class="v">0.876</div><div class="l">Accuracy</div></div>
+        </div>
+        <div class="credgrid">
+          <div>
+            <div class="cm">
+              <div></div><div>flagged</div><div>not flagged</div>
+              <div class="rl">structural</div><div class="c tp">52<small>TRUE POS.</small></div><div class="c fn">1<small>MISSED</small></div>
+              <div class="rl">routine</div><div class="c fp">12<small>FALSE ALARM</small></div><div class="c tn">40<small>TRUE NEG.</small></div>
+            </div>
+          </div>
+          <div>
+            <table class="tt">
+              <tr><td colspan="3" class="mono" style="font-size:8.5px;letter-spacing:.12em;color:#5A544D">ACCURACY BY DIFFICULTY TIER</td></tr>
+              <tr><td>adversarial near miss</td><td class="mono">23</td><td><span class="bar"><i style="width:91%"></i></span> <b>0.91</b></td></tr><tr><td>clear failure</td><td class="mono">40</td><td><span class="bar"><i style="width:98%"></i></span> <b>0.97</b></td></tr><tr><td>clear noise</td><td class="mono">30</td><td><span class="bar"><i style="width:70%"></i></span> <b>0.70</b></td></tr><tr><td>emotional nonstructural</td><td class="mono">12</td><td><span class="bar"><i style="width:92%"></i></span> <b>0.92</b></td></tr>
+              <tr><td>failure-mode accuracy (on true positives)</td><td></td><td><b>1.00</b></td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="facts">
+          <div><b>Sole AI model</b>bharatgenai/Param2-Embedding-1.4B</div>
+          <div><b>Embedding</b>2048-d → first 1024 dims, re-normalised; document mode, no instruction prefix</div>
+          <div><b>Test set</b>105 held-out synthetic labelled reports, 10 languages + Hinglish; objective: max recall at precision ≥ 0.80 on calibration</div>
+          <div><b>Replay (counterfactual)</b>72 synthetic reports · 9 language forms · 6 script groups · first RED 73 h before the collapse time</div>
+        </div>
+        <div class="pub">
+          <div class="l"><b style="color:#0D0C0B">PUBLISHED BY BHARATGEN, NOT A DARAARVEC RESULT</b><br>Param2-Embedding-1.4B model card, BharatGen's own evaluation: MTEB(Indic, v1) mean (task). 1.42B parameters; English + 22 scheduled languages.</div>
+          <div><div class="v">79.97</div><div class="l">2048-d</div></div>
+          <div><div class="v">79.93</div><div class="l">1024-d (used here)</div></div>
+        </div>
+        <ul class="lim">
+          <li><b>All evaluation data is synthetic</b> and hand-authored. n = 105 is small and confidence intervals are wide.</li>
+          <li>12 false alarms out of 64 alerts; clear-noise accuracy is the weakest tier. Single-link clustering under-counts independent F4 reports.</li>
+          <li>It measures changes in what people report, not structural capacity. It cannot see an asset that nobody reports on, so it never says “safe”.</li>
+        </ul>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px">
+        <div><div class="shot " style="width:306px;height:149px"><img src="../assets/crops/app_precision_recall_529_1125_1885x918.jpg" alt="Precision &amp; Recall beeswarm" style="width:100%;height:100%;left:0;top:0"></div><div class="cap"><b>Real app · Precision &amp; Recall.</b> Every test report: naive similarity (top) vs DaraarVec's margin (bottom).</div></div>
+        <div><div class="shot " style="width:306px;height:125px"><img src="../assets/crops/app_replay_529_587_2658x1086.jpg" alt="Morbi replay evidence bridge" style="width:100%;height:100%;left:0;top:0"></div><div class="cap"><b>Real app · Morbi replay.</b> <span class="chip syn">counterfactual</span> Synthetic reports light up the bridge parts they describe.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="form">
+    <div class="fld">
+      <div class="fl">01 · Project name</div>
+      <div class="name">DaraarVec<small>Cross-Lingual Structural Decay &amp; Collapse Radar</small></div>
+      <div class="oneliner">An embedding-powered intelligence layer that connects multilingual citizen grievances into actionable infrastructure-risk signals.</div>
+    </div>
+    <div class="fld">
+      <div class="fl">02 · Problem statement</div>
+      <div class="fv">Citizens already report visible infrastructure distress, such as rusting cables, sagging decks and swaying spans, through state and central grievance portals. These reports arrive in many languages and scripts, go to different departments and are handled as separate tickets. Related observations of one developing failure are rarely joined into a single picture of structural risk, so an emerging pattern on one asset can go unrecognised. <b>DaraarVec connects them, using BharatGen Param 2 Embedding as its only AI model.</b></div>
+    </div>
+    <div class="fld">
+      <div class="fl">03 · Intended users</div>
+      <div class="sub" style="margin-top:6px">Primary</div>
+      <ul><li>Municipal corporations &amp; urban local bodies</li><li>Public Works Departments</li><li>Infrastructure monitoring authorities</li><li>Grievance redressal departments</li><li>District administrators &amp; nodal officers</li></ul>
+      <div class="sub">Secondary</div>
+      <ul><li>Structural engineers &amp; inspection teams</li><li>Maintenance &amp; technical teams</li><li>Citizens, the source of the observations</li></ul>
+    </div>
+    <div class="fld">
+      <div class="fl">04 · Languages tested <span>· synthetic data</span></div>
+      <div class="fv"><b>Evaluated on held-out test data:</b> Gujarati, Hindi, English, Marathi, Hinglish.<br><b>Indicative only (1–3 test rows each):</b> Tamil, Bengali, Odia, Malayalam, Telugu, Punjabi.<br><b>In calibration/demo data only:</b> Kannada, Urdu.<br><span style="color:#8E867B">The other 11 scheduled languages are untested.</span></div>
+      <div class="sub">50-word description</div>
+      <div class="fifty">DaraarVec is a read-only intelligence layer for existing grievance portals. Using BharatGen Param 2 Embedding as its sole AI model, it reads citizen complaints in Indian languages, scores them against five structural failure modes, links retellings across languages and departments, and surfaces evidence-backed infrastructure risks for qualified engineers to inspect.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Sources: outputs/eval_report.json · GET /api/replay · data/*.csv · Param2-Embedding-1.4B model card. Rebuild: submission/source/build.py</span><span>03 / 03</span></div>
+</section>
+</body>
+</html>

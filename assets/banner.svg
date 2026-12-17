@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="100%" height="auto" role="img" aria-label="DaraarVec — Cross-Lingual Structural Decay &amp; Collapse Radar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0C0B"/>
+      <stop offset="100%" stop-color="#1A1816"/>
+    </linearGradient>
+    <linearGradient id="cable" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4B00" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#FF4B00" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E6D14A" stop-opacity="0.85"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EDE7DF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" rx="14" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="14" fill="url(#grid)"/>
+
+  <!-- Subtle suspension bridge & seismic waveform motif on right -->
+  <g transform="translate(770, 42)" opacity="0.9">
+    <!-- Towers -->
+    <rect x="85" y="45" width="10" height="225" fill="#EDE7DF" fill-opacity="0.18"/>
+    <rect x="375" y="45" width="10" height="225" fill="#EDE7DF" fill-opacity="0.18"/>
+    <!-- Main catenary cable -->
+    <path d="M 0 185 Q 45 110 90 50 Q 235 195 380 50 Q 425 110 470 185" fill="none" stroke="url(#cable)" stroke-width="3"/>
+    <!-- Suspender hangers -->
+    <line x1="130" y1="88" x2="130" y2="205" stroke="#E6D14A" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="170" y1="115" x2="170" y2="208" stroke="#E6D14A" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="210" y1="126" x2="210" y2="210" stroke="#FF4B00" stroke-opacity="0.85" stroke-width="2"/>
+    <line x1="250" y1="126" x2="250" y2="210" stroke="#FF4B00" stroke-opacity="0.85" stroke-width="2"/>
+    <line x1="290" y1="115" x2="290" y2="208" stroke="#E6D14A" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="330" y1="88" x2="330" y2="205" stroke="#E6D14A" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Deck -->
+    <path d="M 20 205 Q 235 218 450 205" fill="none" stroke="#EDE7DF" stroke-opacity="0.45" stroke-width="4"/>
+    <!-- Cross-lingual nodes -->
+    <circle cx="90" cy="50" r="5" fill="#FF4B00"/>
+    <circle cx="210" cy="126" r="5.5" fill="#FF4B00"/>
+    <circle cx="250" cy="126" r="5.5" fill="#E6D14A"/>
+    <circle cx="380" cy="50" r="5" fill="#FF4B00"/>
+    <!-- Radar rings -->
+    <circle cx="230" cy="165" r="42" fill="none" stroke="#FF4B00" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="230" cy="165" r="76" fill="none" stroke="#FF4B00" stroke-opacity="0.16" stroke-width="1"/>
+  </g>
+
+  <!-- Top event bar -->
+  <rect x="56" y="42" width="446" height="28" rx="4" fill="#1D1B19" stroke="#EDE7DF" stroke-opacity="0.16"/>
+  <circle cx="74" cy="56" r="4.5" fill="#FF4B00"/>
+  <text x="88" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#EDE7DF" letter-spacing="1.4">BHARATGEN EMBEDDATHON 2026 · IIT BOMBAY</text>
+
+  <!-- Brand title + signal slash -->
+  <text x="56" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="900" fill="#F3EFEA" letter-spacing="2">DARAARVEC</text>
+  <polygon points="484,96 502,96 480,152 462,152" fill="#FF4B00"/>
+
+  <!-- Subtitle -->
+  <text x="58" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#A8A29A" letter-spacing="0.4">Cross-Lingual Structural Decay &amp; Collapse Radar</text>
+
+  <!-- Tagline -->
+  <rect x="56" y="216" width="4" height="30" fill="#FF4B00"/>
+  <text x="72" y="237" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#F3EFEA" letter-spacing="1.2">THE COMPLAINT WAS FILED. THE WARNING WAS NEVER CONNECTED.</text>
+
+  <!-- Bottom metadata strip -->
+  <line x1="56" y1="278" x2="740" y2="278" stroke="#EDE7DF" stroke-opacity="0.14"/>
+  <text x="56" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#A8A29A">SOLE AI MODEL: <tspan fill="#EDE7DF" font-weight="700">BharatGen Param 2 Embedding (1.4B)</tspan>  ·  0 LLMs  ·  13 TESTED LANGUAGES</text>
+</svg>

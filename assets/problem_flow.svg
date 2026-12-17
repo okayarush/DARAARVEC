@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="100%" height="auto" role="img" aria-label="The Problem: Fragmented Citizen Reports vs Unified Cross-Lingual Intelligence">
+  <defs>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#787878"/>
+    </marker>
+    <marker id="arrow-alert" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF4B00"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="290" rx="12" fill="#F3EFEA" stroke="#D6CEC2" stroke-width="1.5"/>
+
+  <!-- Top Row: Current Fragmentation Chain -->
+  <text x="36" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#6D675F" letter-spacing="1.4">STATUS QUO: SILOED ADMINISTRATIVE QUEUES</text>
+
+  <!-- Step 1 -->
+  <rect x="36" y="56" width="200" height="84" rx="8" fill="#FFFFFF" stroke="#D6CEC2" stroke-width="1.5"/>
+  <text x="52" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1A1816">1. Citizen Reports</text>
+  <text x="52" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">Gujarati, Hindi, Marathi,</text>
+  <text x="52" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">Hinglish, Tamil, English…</text>
+
+  <line x1="236" y1="98" x2="266" y2="98" stroke="#787878" stroke-width="2" marker-end="url(#arrow-muted)"/>
+
+  <!-- Step 2 -->
+  <rect x="272" y="56" width="200" height="84" rx="8" fill="#FFFFFF" stroke="#D6CEC2" stroke-width="1.5"/>
+  <text x="288" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1A1816">2. Grievance Portals</text>
+  <text x="288" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">CPGRAMS, SWAGAT,</text>
+  <text x="288" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">Aaple Sarkar, helplines</text>
+
+  <line x1="472" y1="98" x2="502" y2="98" stroke="#787878" stroke-width="2" marker-end="url(#arrow-muted)"/>
+
+  <!-- Step 3 -->
+  <rect x="508" y="56" width="200" height="84" rx="8" fill="#FFFFFF" stroke="#D6CEC2" stroke-width="1.5"/>
+  <text x="524" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1A1816">3. Isolated Tickets</text>
+  <text x="524" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">Routed to PWD, Electrical,</text>
+  <text x="524" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">Tourism, or Municipality</text>
+
+  <line x1="708" y1="98" x2="738" y2="98" stroke="#787878" stroke-width="2" marker-end="url(#arrow-muted)"/>
+
+  <!-- Step 4 -->
+  <rect x="744" y="56" width="200" height="84" rx="8" fill="#FFFFFF" stroke="#D6CEC2" stroke-width="1.5"/>
+  <text x="760" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1A1816">4. Fragmented Evidence</text>
+  <text x="760" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">Same structural failure</text>
+  <text x="760" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#6D675F">split across scripts &amp; days</text>
+
+  <line x1="944" y1="98" x2="974" y2="98" stroke="#FF4B00" stroke-width="2.2" marker-end="url(#arrow-alert)"/>
+
+  <!-- Step 5 -->
+  <rect x="980" y="56" width="184" height="84" rx="8" fill="#0D0C0B" stroke="#FF4B00" stroke-width="2"/>
+  <text x="996" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#FF4B00">5. Missing Layer</text>
+  <text x="996" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#EDE7DF">No cross-lingual</text>
+  <text x="996" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#EDE7DF">structural correlation</text>
+
+  <!-- Bottom Row: DaraarVec Sidecar Bridge -->
+  <rect x="36" y="172" width="1128" height="86" rx="8" fill="#151413"/>
+  <rect x="36" y="172" width="6" height="86" rx="2" fill="#FF4B00"/>
+  <text x="60" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#FF4B00" letter-spacing="1.2">DARAARVEC READ-ONLY SIDECAR</text>
+  <text x="60" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" fill="#F3EFEA">Connects existing CSV / portal exports without replacing state workflows:</text>
+  <text x="60" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#A8A29A">Param 2 Embedding (1.4B)  →  Language-Neutral Lens  →  F1–F5 Contrastive Margin  →  Incident Clusters  →  Collapse Pressure &amp; Inspection Brief</text>
+</svg>

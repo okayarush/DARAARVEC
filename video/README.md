@@ -1,7 +1,7 @@
 # DaraarVec — product film
 
-**Current cut:** `renders/daraarvec_film_v3_elevenlabs.mp4`. It is 1920×1080, 30 fps, exactly 2330 frames (77.7 s), H.264 High (yuv420p) with AAC 320 kb/s stereo at 48 kHz, and it plays without this project.
-`renders/daraarvec_film_v2_reported.mp4` is kept as the temporary macOS `say`-voice cut. `renders/daraarvec_film_final.mp4` is the earlier 60 s cut, kept unchanged. `renders/daraarvec_film_v1.mp4` is the first cut.
+**Current cut:** `renders/daraarvec_film_v4_arva.mp4`. It is 1920×1080, 30 fps, exactly 2660 frames (88.7 s), H.264 High (yuv420p) with AAC 320 kb/s stereo at 48 kHz, and it plays without this project.
+`renders/daraarvec_film_v3_elevenlabs.mp4` is the 77.7 s ElevenLabs cut prior to the ARVA ending. `renders/daraarvec_film_v2_reported.mp4` is kept as the temporary macOS `say`-voice cut. `renders/daraarvec_film_final.mp4` is the earlier 60 s cut, kept unchanged. `renders/daraarvec_film_v1.mp4` is the first cut.
 
 ## Structure (frames are in `assets/timeline.json`)
 
@@ -14,6 +14,7 @@
 | 05 | Proof | 54–64 | Precision, recall, F1, accuracy, the confusion matrix and per-language accuracy, followed by the same numbers live in the app. |
 | 06 | Retro + Implementation | 64–72 | The real Replay playing GREEN → RED, with provenance chips. Then the real Implementation screen (Maharashtra × Aaple Sarkar, labelled as a proposal). |
 | 07 | Manifesto | 72–78 | "THE NEXT WARNING SHOULDN'T GO UNCONNECTED." Then the wordmark and "FIND THE CRACK BEFORE THE COLLAPSE." |
+| 08 | ARVA Signature | 78–89 | The `y=590` signal-orange thread reignites, branches at `18°` into an architectural network, and pulls back to reveal `DARAARVEC` as one node. After 6 frames of silence, a `-18°` diagonal sweep reveals `ARVA` — "MADE IN THE WORLD OF ARVA." / "WE BUILD WHAT CONNECTS WHAT'S NEXT." |
 
 ## Where every claim comes from
 
@@ -59,7 +60,7 @@ Supporting scripts:
 
 ## Voiceover
 
-`audio/vo_lines/vo1..9.wav` are generated with **ElevenLabs** (`Nishant - Professional Indian English`, voice ID `j33FKwn3yd055HQ1DQKY`, model `eleven_v4_turbo`) via `scripts/make_elevenlabs_vo.py` (reads `ELEVENLABS_API_KEY` from the environment or `video/.env`). The temporary macOS `say` (Rishi, en-IN) guide tracks from `scripts/make_temp_vo.sh` are backed up in `audio/vo_lines_say/`. The film also works without sound, because all the text is on screen. To regenerate or replace lines, pick one of the two options below, then run `../.venv/bin/python scripts/mix.py` and render:
+`audio/vo_lines/vo1..11.wav` are generated with **ElevenLabs** (`Nishant - Professional Indian English`, voice ID `j33FKwn3yd055HQ1DQKY`, model `eleven_v4_turbo`) via `scripts/make_elevenlabs_vo.py` (reads `ELEVENLABS_API_KEY` from the environment or `video/.env`). The temporary macOS `say` (Rishi, en-IN) guide tracks from `scripts/make_temp_vo.sh` are backed up in `audio/vo_lines_say/`. The film also works without sound, because all the text is on screen. To regenerate or replace lines, pick one of the two options below, then run `../.venv/bin/python scripts/mix.py` and render:
 - Overwrite the nine line files, which are placed at the start times in `assets/vo_cues.json`.
 - Or drop in one full-length `audio/vo.wav` and set `"full_track": true` in that file.
 
@@ -74,6 +75,8 @@ Supporting scripts:
 | "Powered by BharatGen Param 2 Embedding, it connects citizen reports across languages, and turns fragmented grievances into actionable infrastructure intelligence." | 43.1 s | ≤ 10.6 s |
 | "Not just an AI concept. A system built to be measured." | 54.3 s | ≤ 9 s |
 | "We replay the evidence to explore earlier intervention, alongside India's existing grievance systems." | 64.4 s | ≤ 7 s |
+| "A world built to see what others miss." | 78.4 s | ≤ 3.6 s (silence at 82.3 s) |
+| "Made in the world of Arva. We build what connects what's next." | 83.2 s | ≤ 4.8 s |
 
 ## Credits and licences
 

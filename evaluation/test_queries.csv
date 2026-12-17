@@ -1,0 +1,186 @@
+query_id,dataset_split,language,script,input_complaint,expected_class,expected_failure_mode,test_type
+GJ-2022-11170,validation_test,bn,Bengali,"এই সেতুতে যেতে আমার খুব ভয় করে, কেউ কিছু শোনে না",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-12849,validation_test,en,Latin/English,"Bolts at several deck joints are loose and a couple of rivets are snapped, metal clanks when walking",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-13092,validation_test,mr,Devanagari,"रस्त्यावरचे दिवे बंद आहेत, रात्री अंधार",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-13503,validation_test,gu,Gujarati,"પુલ પર મોબાઈલ થી વીડિયો લઉં તો આખો વીડિયો હાલતો આવે, હાથ સ્થિર હોય તો પણ",Structural Risk,F4,validation_test:adversarial_near_miss
+GJ-2022-14015,validation_test,hi,Devanagari,सड़क पर गड्ढे इतने हैं कि स्कूटर वाले गिर जाते हैं,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-15268,validation_test,hinglish,Latin/Hinglish,gate ke bahar selfie point pe itni bheed ki ticket line aage hi nahi badhti,Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-15490,validation_test,or,Oriya,"ପୋଲର ଖୁଣ୍ଟ ତଳୁ ମାଟି ଧୋଇ ହୋଇଯାଇଛି, ମୂଳଦୁଆ ଦେଖାଯାଉଛି",Structural Risk,F5,validation_test:clear_failure
+GJ-2022-17857,validation_test,en,Latin/English,Riverfront garden lawn is overgrown and the fountain doesn't work,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-18510,validation_test,bn,Bengali,"সেতুর থামের গোড়ায় মাটি ধুয়ে গেছে, ভিত বেরিয়ে পড়েছে",Structural Risk,F5,validation_test:clear_failure
+GJ-2022-20219,validation_test,hinglish,Latin/Hinglish,"streetlight band hai pure road pe, raat ko dar lagta hai chalne me",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-20326,validation_test,en,Latin/English,"Walking from the ends to the middle feels like going slightly downhill, never noticed that before the repair",Structural Risk,F3,validation_test:adversarial_near_miss
+GJ-2022-20734,validation_test,ta,Tamil,"பாலத்தின் முக்கிய கம்பியில் துரு, புதிய பெயிண்ட் அடித்து மறைத்திருக்கிறார்கள்",Structural Risk,F1,validation_test:clear_failure
+GJ-2022-21082,validation_test,en,Latin/English,"No limit on tickets, guards let everyone on, deck bouncing up and down with the crowd walking in step",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-21686,validation_test,hi,Devanagari,"जोड़ पर लगी कीलें (रिवेट) टूटी पड़ी हैं, नीचे नदी में गिर रही होंगी",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-22008,validation_test,hi,Devanagari,"टिकट काउंटर की कांच की खिड़की में दरार है, कभी भी टूट सकती है",Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-22051,validation_test,gu,Gujarati,"કેબલ ના ઉપર ના ભાગ માં કાટ ના પોપડા ઊખડે છે, અંદર તાર પાતળા થઈ ગયા દેખાય છે",Structural Risk,F1,validation_test:clear_failure
+GJ-2022-22441,validation_test,hinglish,Latin/Hinglish,"itni bheed thi ki pul pe jagah nahi, pura bridge jhoole ki tarah hil raha tha",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-23196,validation_test,hinglish,Latin/Hinglish,"jodon pe welding ekdum kachchi hai, purana zang laga rod aur naya rod bas chipka diya",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-23459,validation_test,mr,Devanagari,नगरपालिकेच्या स्वच्छतागृहात पाणी नाही,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-24532,validation_test,hi,Devanagari,"शिकायत पर शिकायत की, कोई सुनता ही नहीं, बहुत गुस्सा आता है",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-24852,validation_test,mr,Devanagari,"नगरपालिका इमारतीच्या भिंतीवरचं प्लास्टर निघालंय, ओल आलीय",Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-26616,validation_test,gu,Gujarati,"એલ્યુમિનિયમ ના ચાર-ચાર પડ વાળા પતરા, આટલું વજન આ જૂનો પુલ ઝીલી શકશે? કોઈ ચકાસણી થઈ નથી",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-28489,validation_test,en,Latin/English,"Filed three complaints, zero response, the system is a joke",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-29328,validation_test,gu,Gujarati,રસ્તા પર રખડતા ઢોર થી ટ્રાફિક જામ થાય છે,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-29459,validation_test,en,Latin/English,"Rusty old dustbins near the bridge entrance, replace them",Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-30111,validation_test,en,Latin/English,"The new aluminium name board at the gate is heavy and slightly tilted, fix it",Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-30569,validation_test,gu,Gujarati,રોડ ના ડિવાઇડર માં તિરાડ પડી છે અને રંગ ઉખડી ગયો છે,Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-31879,validation_test,en,Latin/English,"Thick support cable has rust bubbling through fresh paint, some wires look thinner than others",Structural Risk,F1,validation_test:clear_failure
+GJ-2022-32465,validation_test,hi,Devanagari,"रंग वाले ने बताया कि रस्सी पर रंग से पहले कुछ साफ नहीं किया, सीधे ऊपर से पोत दिया",Structural Risk,F1,validation_test:adversarial_near_miss
+GJ-2022-32888,validation_test,gu,Gujarati,"રવિવારે પુલ પર ચારસો-પાંચસો લોકો, પુલ એટલો હાલે કે ઉભા રહેવાતું નહોતું",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-32905,validation_test,mr,Devanagari,"जुन्या गंजलेल्या हँगरवर नवीन तुकडा वेल्डिंग करून चिकटवलाय, बदललाच नाही",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-35083,validation_test,te,Telugu,"వంతెన స్తంభం అడుగున మట్టి కొట్టుకుపోయింది, పునాది బయటపడింది",Structural Risk,F5,validation_test:clear_failure
+GJ-2022-35202,validation_test,hi,Devanagari,"पुराने हल्के लकड़ी के फट्टों की जगह मोटी धातु की परतें, पुल का वजन बहुत बढ़ गया होगा",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-35673,validation_test,mr,Devanagari,कार्यालयात अर्ज घेतला पण पावती दिली नाही,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-35993,validation_test,hi,Devanagari,"पुल के जोड़ों पर नए-पुराने लोहे को जोड़ने वाला वेल्ड उखड़ा हुआ है, बीच में गैप दिखता है",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-36785,validation_test,hi,Devanagari,"नदी किनारे के घाट की सीढ़ियों पर काई जमी है, लोग फिसलते हैं",Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-37412,validation_test,en,Latin/English,Municipal office queue for water connection takes the whole day,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-38988,validation_test,gu,Gujarati,"મારી મા એ કીધું કે આ પુલ પર ના જતો, મને પણ ડર લાગે છે",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-39156,validation_test,mr,Devanagari,"नवीन फरशीचं वजन जास्त आहे, पूल खाली वाकलेला वाटतो, तपासणी झाली का?",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-40752,validation_test,gu,Gujarati,"આ કોન્ટ્રાક્ટર બધા ચોર છે, ફક્ત દિવાળી ની કમાણી માટે પુલ ખોલ્યો",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-41066,validation_test,mr,Devanagari,"केबलचा एक पदर तुटून लोंबकळतोय, रंग देऊन लपवायचा प्रयत्न केलाय",Structural Risk,F1,validation_test:clear_failure
+GJ-2022-41438,validation_test,mr,Devanagari,"पुलाच्या टॉवरच्या पायथ्याला मोठी भेग पडलीय, दर पावसाळ्यात वाढते",Structural Risk,F5,validation_test:clear_failure
+GJ-2022-41902,validation_test,gu,Gujarati,"ટિકિટ પર કોઈ મર્યાદા નથી, જેટલા આવે એટલા ને પુલ પર ચડાવી દે છે, પુલ ડોલે છે",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-42409,validation_test,hinglish,Latin/Hinglish,"signal kharab hai chowk pe, roz jam lagta hai",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-42444,validation_test,hi,Devanagari,"पुल का बीच वाला हिस्सा नीचे लटक गया है, पहले सीधा था",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-42836,validation_test,gu,Gujarati,"રાતે રિવરફ્રન્ટ પર લાઈટ નથી, દારૂડિયા બેસે છે",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-45751,validation_test,mr,Devanagari,"तिकीट विक्रीला मर्यादाच नाही, पुलावर माणसं मावत नव्हती आणि पूल झोके घेत होता",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-45926,validation_test,hi,Devanagari,"पुल पर क्षमता से कई गुना ज्यादा लोग चढ़ा दिए, पूरा पुल जोर-जोर से झूल रहा था",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-46238,validation_test,hi,Devanagari,"कंपनी वालों को बस पैसे से मतलब है, लोगों की सुरक्षा से नहीं",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-46613,validation_test,hinglish,Latin/Hinglish,"cable ki ek strand tooti hui hai, wire ke sire bahar nikle hai bilkul",Structural Risk,F1,validation_test:clear_failure
+GJ-2022-46998,validation_test,gu,Gujarati,મણિ મંદિર રોડ પર સ્ટ્રીટ લાઈટ ઝબકે છે,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-47000,validation_test,hinglish,Latin/Hinglish,"parking ka koi intezaam nahi, gaadi kahan lagaye",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-47309,validation_test,gu,Gujarati,ઓફિસ માં જન્મ પ્રમાણપત્ર માટે ત્રણ ધક્કા ખવડાવ્યા,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-47353,validation_test,hinglish,Latin/Hinglish,"riverfront pe dustbin nahi hai, log nadi me plastic phenk rahe",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-48222,validation_test,en,Latin/English,"Boatmen say the river is cutting into the bank near the bridge tower, their mooring post fell in last week",Structural Risk,F5,validation_test:adversarial_near_miss
+GJ-2022-51443,validation_test,hinglish,Latin/Hinglish,"lakdi hata ke metal ki chadar, itna wazan kisne approve kiya? koi testing nahi hui",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-51588,validation_test,hi,Devanagari,पुल पर लगे सजावटी बल्ब आधे फ्यूज हैं,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-52356,validation_test,gu,Gujarati,પુલ પર ચાલીએ ત્યારે નીચે થી કોઈ લોખંડ નો ટુકડો હલતો હોય એમ ટક-ટક થાય,Structural Risk,F2,validation_test:adversarial_near_miss
+GJ-2022-52485,validation_test,or,Oriya,"ରାସ୍ତାରେ ବହୁତ ଗାତ, ବର୍ଷାରେ ପାଣି ଜମିଯାଉଛି",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-53973,validation_test,hinglish,Latin/Hinglish,"cable ko chhua to haath pe laal-bhura rang lag gaya, naya paint tha phir bhi",Structural Risk,F1,validation_test:adversarial_near_miss
+GJ-2022-54663,validation_test,en,Latin/English,"Old hanger rods were not replaced, they just welded new pieces onto the rusty ends",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-55481,validation_test,gu,Gujarati,"પુલ ના થાંભલા ના પાયા પાસે નદી નું પાણી માટી ખોતરી ગયું છે, પાયો દેખાય છે",Structural Risk,F5,validation_test:clear_failure
+GJ-2022-55780,validation_test,gu,Gujarati,"પુલ પાસે ના બગીચા માં ઘાસ ઉગી ગયું છે, કાપણી કરાવો",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-56039,validation_test,hinglish,Latin/Hinglish,"gate wala paint ukhad raha hai, photo me accha nahi lagta",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-56782,validation_test,ta,Tamil,"பாலத்தின் தூண் அடியில் மண் அரித்துச் சென்றுவிட்டது, அஸ்திவாரம் தெரிகிறது",Structural Risk,F5,validation_test:clear_failure
+GJ-2022-58288,validation_test,hi,Devanagari,"पुल पर कुछ जगह लोहे पर नए चमकदार पैबंद लगे हैं और बगल में पुराना काला लोहा, दोनों के बीच बारीक लाइन",Structural Risk,F2,validation_test:adversarial_near_miss
+GJ-2022-58968,validation_test,gu,Gujarati,"પાર્કિંગ ની જગ્યા નથી, લોકો રોડ પર ગાડી મૂકી દે છે",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-59643,validation_test,pa,Gurmukhi,"ਸੜਕ ਤੇ ਬਹੁਤ ਟੋਏ ਹਨ, ਮੀਂਹ ਵਿੱਚ ਪਾਣੀ ਭਰ ਜਾਂਦਾ ਹੈ",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-60063,validation_test,gu,Gujarati,"પુલ નો વચલો ભાગ નમી ગયો છે, બંને છેડા ઊંચા અને વચ્ચે ખાડો હોય એમ",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-60068,validation_test,hinglish,Latin/Hinglish,"kinare ke ped jo pillar ke paas the wo jhuk gaye, jaise neeche se zameen khisak rahi ho",Structural Risk,F5,validation_test:adversarial_near_miss
+GJ-2022-61416,validation_test,en,Latin/English,"I am scared to take my kids there, it just feels unsafe and the authorities are useless",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-62408,validation_test,en,Latin/English,Saw a broken strand sticking out of the main cable near the tower top,Structural Risk,F1,validation_test:clear_failure
+GJ-2022-62884,validation_test,hi,Devanagari,"मुझे उस पुल पर जाने से डर लगता है, बच्चों को कभी नहीं ले जाऊंगा",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-63086,validation_test,hi,Devanagari,"रिवरफ्रंट पर बैठने की बेंचें टूटी हुई हैं, पेंट भी उतरा हुआ",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-63561,validation_test,hi,Devanagari,"टिकट काउंटर पर लाइन बहुत लंबी है, दो खिड़कियां खोलो",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-64944,validation_test,mr,Devanagari,"रस्त्यावर खड्डेच खड्डे, पावसात पाणी साचतं",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-66397,validation_test,mr,Devanagari,माझ्या मुलांना तिकडे पाठवायची भीती वाटते,Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-66501,validation_test,hi,Devanagari,पुल के पास खाने-पीने के ठेलों से बहुत कचरा फैलता है,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-68011,validation_test,hinglish,Latin/Hinglish,"sarkar so rahi hai, jab tak koi marega nahi tab tak kuch nahi hoga",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-70286,validation_test,hi,Devanagari,"पुल के पास वाले मेले के झूले बहुत तेज़ झूलते हैं, बच्चों के लिए खतरनाक",Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-72546,validation_test,hi,Devanagari,"भीड़ एक साथ कदम मिलाकर चले तो पुल लय में ऊपर-नीचे होने लगता है, डर लगता है",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-72971,validation_test,ml,Malayalam,"പാലത്തിന്റെ തൂക്കുകമ്പികളുടെ വെൽഡിംഗ് പൊട്ടിയിരിക്കുന്നു, നടക്കുമ്പോൾ ലോഹത്തിന്റെ കിരുകിരുപ്പ് ശബ്ദം",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-74364,validation_test,hi,Devanagari,"हैंगर वाली छड़ के नट ढीले हैं, हाथ से घूम जाते हैं",Structural Risk,F2,validation_test:clear_failure
+GJ-2022-75535,validation_test,gu,Gujarati,કોઈ મરશે ત્યારે જ જાગશો? શરમ કરો નગરપાલિકા વાળા,Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-75652,validation_test,gu,Gujarati,"રિવરફ્રન્ટ પર કચરાપેટી ભરાઈ ગઈ છે, કોઈ ખાલી કરતું નથી",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-78105,validation_test,mr,Devanagari,"दोरखंडावर काही ठिकाणी रंग फुगून फुटलाय, आतून लालसर पाणी झिरपतंय",Structural Risk,F1,validation_test:adversarial_near_miss
+GJ-2022-79579,validation_test,hi,Devanagari,मणि मंदिर रोड पर नई टाइल्स लगाईं वो उखड़ रही हैं,Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-81555,validation_test,gu,Gujarati,"ટાવર ના નીચે ના ભાગ માં કોંક્રિટ ના પોપડા ખરે છે, સળિયા દેખાય છે",Structural Risk,F5,validation_test:clear_failure
+GJ-2022-82911,validation_test,en,Latin/English,Traffic signal at the bridge junction is blinking yellow all day,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-83689,validation_test,hinglish,Latin/Hinglish,"itna gussa aata hai, koi sunta hi nahi, sab paise khaane me lage hai",Routine / Safe,N0,validation_test:emotional_nonstructural
+GJ-2022-85791,validation_test,mr,Devanagari,संध्याकाळी गर्दी वाढली की पुलावरच्या दिव्यांच्या माळा झुलायला लागतात,Structural Risk,F4,validation_test:adversarial_near_miss
+GJ-2022-86106,validation_test,gu,Gujarati,"રિપેર પછી પુલ ના દોરડા પહેલા કરતા વધારે તંગ દેખાય છે, જાણે ભાર થી ખેંચાઈ ગયા હોય",Structural Risk,F3,validation_test:adversarial_near_miss
+GJ-2022-89700,validation_test,en,Latin/English,"Workers said the new floor is four layers of metal sheet, nobody tested if the old bridge can carry that weight",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-91309,validation_test,gu,Gujarati,નગરપાલિકા બિલ્ડીંગ ના પાયા પાસે ની તિરાડ હવે આંગળી જાય એટલી પહોળી થઈ ગઈ,Structural Risk,F5,validation_test:clear_failure
+GJ-2022-92993,validation_test,gu,Gujarati,નગરપાલિકા ના શૌચાલય માં પાણી નથી અને ગંદકી છે,Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-93071,validation_test,en,Latin/English,"Hundreds of people on the bridge at once, it was swaying so badly I had to hold the side rope",Structural Risk,F4,validation_test:clear_failure
+GJ-2022-93161,validation_test,hinglish,Latin/Hinglish,"road pe gaddhe hi gaddhe, kamar toot gayi",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-94196,validation_test,gu,Gujarati,"પુલ ના મુખ્ય દોરડા માં એક તાર તૂટી ને બહાર નીકળી આવ્યો છે, વાગી જાય એવો છે",Structural Risk,F1,validation_test:clear_failure
+GJ-2022-97910,validation_test,en,Latin/English,"Ticket counter has only one window open, queue goes till the road",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-98228,validation_test,hi,Devanagari,"पुल पर खड़े-खड़े चक्कर सा आता है, जैसे नाव में खड़े हों",Structural Risk,F4,validation_test:adversarial_near_miss
+GJ-2022-98956,validation_test,ta,Tamil,"டிக்கெட் கவுண்டர் அருகே கூட்டம் அதிகம், தள்ளுமுள்ளு",Routine / Safe,N0,validation_test:adversarial_near_miss
+GJ-2022-98990,validation_test,mr,Devanagari,"नदीकाठावर कचऱ्याचे ढीग, दुर्गंधी येते",Routine / Safe,N0,validation_test:clear_noise
+GJ-2022-99038,validation_test,gu,Gujarati,"જૂના લાકડા ના પાટિયા ની જગ્યા એ ભારે ધાતુ ના પતરા નાખ્યા, પુલ પહેલાં કરતા નીચો લાગે છે",Structural Risk,F3,validation_test:clear_failure
+GJ-2022-99608,validation_test,hi,Devanagari,केबल के लोहे के तार भूरे पड़ गए हैं और कुछ जगह से उधड़ रहे हैं,Structural Risk,F1,validation_test:clear_failure
+GJ-2022-99797,validation_test,mr,Devanagari,"दुरुस्तीनंतर पुलाखालून नाव जाताना डोकं वाकवावं लागतं, आधी लागत नव्हतं",Structural Risk,F3,validation_test:adversarial_near_miss
+GJ-2022-10852,portal_export,en,Latin/English,Stray cattle sitting in the middle of Mani Mandir road every evening,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-11022,portal_export,en,Latin/English,Toilets at municipal office are dirty and no water in the taps,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-11762,portal_export,mr,Devanagari,"मणी मंदिर रस्त्यावर मोठे खड्डे पडलेत, दुचाकी घसरते",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-12214,portal_export,hi,Devanagari,"नगरपालिका ऑफिस में पीने के पानी का कूलर खराब है, हफ्ते से",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-14083,portal_export,gu,Gujarati,"નગરપાલિકા ની ઓફિસ માં લિફ્ટ બંધ છે, વૃદ્ધો ને ત્રીજા માળે ચડવું પડે છે",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-15313,portal_export,hinglish,Latin/Hinglish,road pe naya tar wala patch dala tha wo ek hafte me ukhad gaya,Routine / Safe,N0,portal_export:adversarial_near_miss
+GJ-2022-16018,portal_export,hinglish,Latin/Hinglish,"Mani Mandir ke saamne auto wale beech road pe khade rehte hai, traffic jam roz",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-16187,portal_export,gu,Gujarati,"ઓફિસ ની બારી નો કાચ તૂટેલો છે, વરસાદ માં પાણી અંદર આવે",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-17210,portal_export,mr,Devanagari,"नगरपालिका इमारतीच्या मागे गटार तुंबलंय, डास वाढलेत",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-17497,portal_export,gu,Gujarati,"મણિ મંદિર રોડ પર ત્રણ સ્ટ્રીટ લાઈટ બંધ છે, રાતે અંધારું ઘોર",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-17500,portal_export,en,Latin/English,Municipal office website for property tax is down for a week,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-18415,portal_export,gu,Gujarati,"રોડ ની બાજુ ગટર ઉભરાય છે, પાણી રોડ પર આવે છે",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-19591,portal_export,hinglish,Latin/Hinglish,"bridge ke beech me ek joint ka nut bolt dhila hai, haath se ghoom raha hai yaar",Structural Risk,F2,portal_export:clear_failure
+GJ-2022-20189,portal_export,mr,Devanagari,पुलाजवळ नदीकाठी प्लास्टिकच्या बाटल्या आणि कचरा साचलाय,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-20591,portal_export,hi,Devanagari,"नगरपालिका भवन की पिछली दीवार में नींव के पास दरार है, हर हफ्ते चौड़ी होती जा रही है",Structural Risk,F5,portal_export:clear_failure
+GJ-2022-21059,portal_export,ta,Tamil,தொங்கு பாலத்தின் பெரிய கம்பி வடத்தில் துரு பிடித்து சில கம்பிகள் அறுந்து தொங்குகின்றன,Structural Risk,F1,portal_export:clear_failure
+GJ-2022-22985,portal_export,gu,Gujarati,"પુલ ના પ્રવેશ પાસે કચરા ના ઢગલા પડ્યા છે, ગંધ મારે છે, સફાઈ કરાવો",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-23135,portal_export,hinglish,Latin/Hinglish,"pul pe 300-400 log ek saath, pura pul zor zor se jhool raha tha, kuch ladke jaan bujh ke hila rahe the",Structural Risk,F4,portal_export:clear_failure
+GJ-2022-24916,portal_export,kn,Kannada,"ಸೇತುವೆಯ ಕಂಬದ ಬುಡದಲ್ಲಿ ಮಣ್ಣು ಕೊಚ್ಚಿಹೋಗಿದೆ, ಸಿಮೆಂಟ್ ಚೂರುಗಳು ಉದುರುತ್ತಿವೆ",Structural Risk,F5,portal_export:clear_failure
+GJ-2022-25386,portal_export,hi,Devanagari,"मुझे अपने बच्चों को उस पुल पर भेजने में बहुत डर लगता है, कुछ हो गया तो जिम्मेदार कौन?",Routine / Safe,N0,portal_export:emotional_nonstructural
+GJ-2022-26345,portal_export,mr,Devanagari,"पुलावर फोटोग्राफर लोकांकडून जास्त पैसे घेतात, तिकीट वाल्यांचं त्यांच्याशी साटंलोटं आहे",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-27183,portal_export,en,Latin/English,"The bridge railing paint has hairline cracks and looks old, needs a repaint before Diwali photos",Routine / Safe,N0,portal_export:adversarial_near_miss
+GJ-2022-29782,portal_export,gu,Gujarati,"આ પુલ કોઈ નો જીવ લેશે, ખાલી પૈસા કમાવા માટે ઉતાવળે ખોલી દીધો, શરમ આવવી જોઈએ",Routine / Safe,N0,portal_export:emotional_nonstructural
+GJ-2022-31227,portal_export,hi,Devanagari,"पुल की लटकने वाली छड़ें पुरानी जंग लगी छड़ों पर ही वेल्ड कर दी हैं, चलते वक्त चर्र-चर्र आवाज आती है",Structural Risk,F2,portal_export:clear_failure
+GJ-2022-32357,portal_export,mr,Devanagari,"पुलावर प्रचंड गर्दी, सगळे एका तालात चालले की पूल लयीत हेलकावे खातो",Structural Risk,F4,portal_export:clear_failure
+GJ-2022-33885,portal_export,en,Latin/English,"After the rain there were orange drips coming down from the top ropes onto the walkway, stained my shirt",Structural Risk,F1,portal_export:adversarial_near_miss
+GJ-2022-34613,portal_export,gu,Gujarati,નગરપાલિકા બિલ્ડીંગ ની પાછળની દીવાલ માં પાયા પાસે તિરાડ પડી છે અને દર અઠવાડિયે મોટી થાય છે,Structural Risk,F5,portal_export:clear_failure
+GJ-2022-35108,portal_export,mr,Devanagari,"पुलाच्या लटकणाऱ्या सळया जुन्या गंजलेल्या सळयांवरच वेल्डिंग करून जोडल्यात, चालताना करकर आवाज येतो",Structural Risk,F2,portal_export:clear_failure
+GJ-2022-35410,portal_export,mr,Devanagari,"या पुलावर जायला भीती वाटते, कोणी काही ऐकतच नाही, आम्ही कुणाकडे जायचं?",Routine / Safe,N0,portal_export:emotional_nonstructural
+GJ-2022-37134,portal_export,ur,Arabic,پل کے پاس شام کو گاڑیوں کی بہت بھیڑ ہوتی ہے، ٹریفک پولیس نہیں ہوتی,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-37204,portal_export,en,Latin/English,"New metal floor sheets look very heavy, the middle of the span hangs lower than before renovation",Structural Risk,F3,portal_export:clear_failure
+GJ-2022-38182,portal_export,gu,Gujarati,"પુલ ના છેડે થાંભલા પાસે કેબલ ના તાર છૂટા પડી ગયા છે, એક બે તો તૂટેલા લટકે છે",Structural Risk,F1,portal_export:clear_failure
+GJ-2022-38290,portal_export,hinglish,Latin/Hinglish,"gate ke paas paan ki pichkari aur gutka ke packet, bilkul ganda hai",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-38444,portal_export,mr,Devanagari,"पुलाच्या खांबाजवळची नदीकाठची माती वाहून गेली, खांबाचा पाया उघडा पडलाय आणि सिमेंटचे तुकडे पडतायत",Structural Risk,F5,portal_export:clear_failure
+GJ-2022-41721,portal_export,en,Latin/English,"Way too many people let on at once, bridge was swinging side to side so hard people grabbed the ropes",Structural Risk,F4,portal_export:clear_failure
+GJ-2022-44250,portal_export,gu,Gujarati,"પુલ ના ગેટ પર નવું એલ્યુમિનિયમ નું બોર્ડ લગાવ્યું છે એ ત્રાંસુ છે, સીધું કરાવો",Routine / Safe,N0,portal_export:adversarial_near_miss
+GJ-2022-44399,portal_export,hinglish,Latin/Hinglish,"pul ke left side wale cable me 2-3 taar toote hue latak rahe hai, koi dekh nahi raha",Structural Risk,F1,portal_export:clear_failure
+GJ-2022-47342,portal_export,gu,Gujarati,"નગરપાલિકા હોલ ના પંખા બગડેલા છે, મીટિંગ માં ગરમી થી બેહાલ",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-54836,portal_export,ur,Arabic,پل پر چلتے ہوئے ہر کچھ قدم پر نیچے سے ٹک ٹک کی آواز آتی ہے جیسے لوہا لوہے سے ٹکرا رہا ہو,Structural Risk,F2,portal_export:adversarial_near_miss
+GJ-2022-55313,portal_export,gu,Gujarati,"ઝૂલતા પુલના મોટા દોરડા(કેબલ)ના તાર પર કાટ લાગેલો છે ને ઉપરથી ખાલી રંગ મારી દીધો છે, હાથ લગાડો તો કાટ નીચે ખરે છે",Structural Risk,F1,portal_export:clear_failure
+GJ-2022-55355,portal_export,gu,Gujarati,"પુલ ની લટકતી સળિયા જૂના કાટવાળા સળિયા પર જ વેલ્ડ કરી દીધા છે, ચાલીએ ત્યારે કિચૂડ કિચૂડ અવાજ આવે",Structural Risk,F2,portal_export:clear_failure
+GJ-2022-55373,portal_export,hinglish,Latin/Hinglish,"ticket counter wale bhaiya bahut rude hai, chhutte nahi dete",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-56871,portal_export,hi,Devanagari,"नगरपालिका भवन की बाहरी दीवार का पेंट उखड़ रहा है, बहुत गंदा दिखता है",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-56883,portal_export,pa,Gurmukhi,"ਪੁਲ ਉੱਤੇ ਬਹੁਤ ਭੀੜ ਸੀ, ਪੁਲ ਬੁਰੀ ਤਰ੍ਹਾਂ ਝੂਲ ਰਿਹਾ ਸੀ, ਬੱਚੇ ਡਰ ਗਏ",Structural Risk,F4,portal_export:clear_failure
+GJ-2022-57192,portal_export,hinglish,Latin/Hinglish,"bridge ke bahar parking ka koi system nahi, bike wale road block kar dete hai",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-57314,portal_export,ta,Tamil,"மணி மந்திர் சாலையில் பெரிய குழிகள், மழையில் தண்ணீர் தேங்குகிறது",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-59426,portal_export,en,Latin/English,"River bank soil next to the bridge tower on Darbargadh side washed away, base of the pillar is exposed",Structural Risk,F5,portal_export:clear_failure
+GJ-2022-62023,portal_export,hi,Devanagari,"लकड़ी के तख्ते हटाकर भारी एल्युमिनियम की चादरें बिछा दी हैं, पुल बीच में से नीचे झुका हुआ दिखता है",Structural Risk,F3,portal_export:clear_failure
+GJ-2022-62113,portal_export,te,Telugu,"కొత్త నేల మీద నడిస్తే డబ్బా మీద నడిచినట్టు దబదబ శబ్దం, మధ్యలో కొంచెం కిందకు ఉన్నట్టుంది",Structural Risk,F3,portal_export:adversarial_near_miss
+GJ-2022-64335,portal_export,gu,Gujarati,"પુલ પર સો કરતાં ઘણા વધારે લોકો ભેગા થઈ જાય છે, આખો પુલ ડાબે જમણે જોરથી ઝૂલે છે, ટિકિટ આપવાનું બંધ જ નથી કરતા",Structural Risk,F4,portal_export:clear_failure
+GJ-2022-64918,portal_export,en,Latin/English,"No dustbins along the riverfront walkway, people throw wrappers into the river",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-65501,portal_export,gu,Gujarati,"પુલ પાસે બેસવા માટે બાંકડા નથી, વૃદ્ધો ને ઉભા રહેવું પડે",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-65574,portal_export,gu,Gujarati,"લાકડા ના પાટિયા કાઢીને જાડા એલ્યુમિનિયમ ના પતરા ચાર થર માં નાખ્યા છે, પુલ વચ્ચે થી નીચે નમી ગયો લાગે છે",Structural Risk,F3,portal_export:clear_failure
+GJ-2022-66860,portal_export,bn,Bengali,"সেতুর ঝোলানো রডগুলোর জোড়ায় ঝালাই ফেটে গেছে, হাঁটলে ক্যাঁচক্যাঁচ শব্দ হয়",Structural Risk,F2,portal_export:clear_failure
+GJ-2022-67860,portal_export,en,Latin/English,"Speed breaker near Mani Mandir has no white paint, vehicles hit it hard at night",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-68215,portal_export,te,Telugu,"వంతెన దగ్గర చెత్త కుప్పలు, కుక్కలు తిరుగుతున్నాయి",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-73317,portal_export,bn,Bengali,"এই সেতু একদিন মানুষ মারবে, প্রশাসন ঘুমিয়ে আছে",Routine / Safe,N0,portal_export:emotional_nonstructural
+GJ-2022-74270,portal_export,gu,Gujarati,પુલ પર લગાડેલી સજાવટ ની લાઈટો અડધી બંધ છે,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-74889,portal_export,en,Latin/English,"I am furious, nobody in the municipality answers calls, this bridge is a disaster waiting to happen",Routine / Safe,N0,portal_export:emotional_nonstructural
+GJ-2022-75548,portal_export,en,Latin/English,Paint on the entry arch is peeling already and ticket line takes 40 minutes on Sunday,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-75593,portal_export,hi,Devanagari,"टिकट लाइन में इतनी भीड़ और धक्का-मुक्की है कि बुजुर्ग गिर जाते हैं, लाइन के लिए रस्सी लगाओ",Routine / Safe,N0,portal_export:adversarial_near_miss
+GJ-2022-78700,portal_export,gu,Gujarati,"મણિ મંદિર પાસે નો-પાર્કિંગ માં ગાડીઓ ઉભી રહે છે, કોઈ દંડ નથી",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-79195,portal_export,mr,Devanagari,"पुलाच्या मुख्य केबलचे काही तार तुटलेले दिसतात, टोकं बाहेर आलीयत आणि गंज चढलाय",Structural Risk,F1,portal_export:clear_failure
+GJ-2022-79197,portal_export,hi,Devanagari,"पुल के बीच खड़े होकर पैरों के नीचे लगातार झुनझुनी सी होती है, पानी की बोतल रखो तो पानी कांपता है",Structural Risk,F4,portal_export:adversarial_near_miss
+GJ-2022-79262,portal_export,en,Latin/English,"Main cable wires on hanging bridge are rusty under the new paint, brown flakes coming off when you touch it",Structural Risk,F1,portal_export:clear_failure
+GJ-2022-81604,portal_export,en,Latin/English,"Electric wire of streetlight pole near Mani Mandir hanging low, please tie it",Routine / Safe,N0,portal_export:adversarial_near_miss
+GJ-2022-85518,portal_export,hi,Devanagari,"झूलते पुल की मोटी केबल के तारों में जंग लगी है, ऊपर से बस पेंट पोत दिया, छूने पर भूरा भुरभुरा झड़ता है",Structural Risk,F1,portal_export:clear_failure
+GJ-2022-85718,portal_export,hinglish,Latin/Hinglish,nagar palika office ke bahar wala transformer raat ko awaaz karta hai aur light chali jaati hai,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-86885,portal_export,pa,Gurmukhi,"ਪੁਲ ਦੇ ਗੇਟ ਕੋਲ ਕੂੜਾ ਪਿਆ ਹੈ, ਕੋਈ ਸਫਾਈ ਨਹੀਂ ਕਰਦਾ",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-88658,portal_export,hi,Devanagari,"पुल के गेट के पास कचरे का ढेर लगा है, बदबू आती है, सफाई करवाइए",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-90159,portal_export,gu,Gujarati,"ટિકિટ બારી પર ૧૭ રૂપિયા ની જગ્યા એ વધારે પૈસા લે છે, છુટ્ટા પાછા નથી આપતા",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-92026,portal_export,hi,Devanagari,"टिकट खिड़की पर सिर्फ एक आदमी बैठा है, एक और खिड़की खोलो, धूप में खड़े रहना पड़ता है",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-93279,portal_export,hi,Devanagari,"पुल पर रात को लाइट नहीं जलती, मोबाइल की टॉर्च से चलना पड़ता है",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-94624,portal_export,hinglish,Latin/Hinglish,"ye log sirf Diwali ki kamai ke liye pul khol rahe hai, kisi ki jaan jaayegi tab jaagenge kya",Routine / Safe,N0,portal_export:emotional_nonstructural
+GJ-2022-94712,portal_export,hi,Devanagari,"मणि मंदिर रोड की स्ट्रीट लाइट दिन में भी जलती रहती है, बिजली की बर्बादी",Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-97187,portal_export,mr,Devanagari,"नवीन पत्रे खूप जड आहेत, पुलाचा मधला भाग आधीपेक्षा खाली गेलेला दिसतो",Structural Risk,F3,portal_export:clear_failure
+GJ-2022-97471,portal_export,en,Latin/English,"Several bolts at the plank-to-hanger joints are missing and one rivet head is sheared off, metal squeaks loudly",Structural Risk,F2,portal_export:clear_failure
+GJ-2022-98693,portal_export,mr,Devanagari,मणी मंदिर रस्त्यावरचे सिग्नल दोन दिवस बंद आहेत,Routine / Safe,N0,portal_export:clear_noise
+GJ-2022-99652,portal_export,hinglish,Latin/Hinglish,"purane lakdi ke phatte nikal ke heavy aluminium sheet laga di, beech me pul jhuk gaya hai, koi load test hua bhi?",Structural Risk,F3,portal_export:clear_failure
+GJ-2022-99686,portal_export,bn,Bengali,"সেতুর টিকিট কাউন্টারে খুব লম্বা লাইন, ছায়ার কোনো ব্যবস্থা নেই",Routine / Safe,N0,portal_export:clear_noise
