@@ -1,0 +1,133 @@
+{
+  "model_id": "bharatgenai/Param2-Embedding-1.4B",
+  "native_dim": 2048,
+  "embed_dim": 1024,
+  "pooling": "latent-attention pooler + masked mean over text tokens (model.encode, no instruction), L2-normalized",
+  "built_at": "2026-12-16T15:02:08.577125+00:00",
+  "anchors": [
+    {
+      "id": "F1",
+      "category": "Cable Corrosion & Fracture",
+      "type": "Failure",
+      "description": "Main suspension cable rust, frayed steel wires, oxidation, snapping strands, unreplaced load-bearing cables.",
+      "phrases": [
+        "Main suspension cable rust",
+        "frayed steel wires",
+        "oxidation",
+        "snapping strands",
+        "unreplaced load-bearing cables"
+      ]
+    },
+    {
+      "id": "F2",
+      "category": "Joint & Suspender Fatigue",
+      "type": "Failure",
+      "description": "Improper welding of old and new suspenders, loose bolts, creaking metal joints, sheared rivets.",
+      "phrases": [
+        "Improper welding of old and new suspenders",
+        "loose bolts",
+        "creaking metal joints",
+        "sheared rivets"
+      ]
+    },
+    {
+      "id": "F3",
+      "category": "Excessive Dead Load",
+      "type": "Failure",
+      "description": "Heavy metal or aluminium deck sheets replacing light timber, sagging span, unverified structural load.",
+      "phrases": [
+        "Heavy metal or aluminium deck sheets replacing light timber",
+        "sagging span",
+        "unverified structural load"
+      ]
+    },
+    {
+      "id": "F4",
+      "category": "Overloading & Resonance",
+      "type": "Failure",
+      "description": "Severe overcrowding beyond capacity, violent swaying, rhythmic oscillation, uncontrolled pedestrian load.",
+      "phrases": [
+        "Severe overcrowding beyond capacity",
+        "violent swaying",
+        "rhythmic oscillation",
+        "uncontrolled pedestrian load"
+      ]
+    },
+    {
+      "id": "F5",
+      "category": "Foundation & Pier Scour",
+      "type": "Failure",
+      "description": "Eroding riverbank soil, exposed bridge pillar base, concrete spalling, widening foundation cracks.",
+      "phrases": [
+        "Eroding riverbank soil",
+        "exposed bridge pillar base",
+        "concrete spalling",
+        "widening foundation cracks"
+      ]
+    },
+    {
+      "id": "N0",
+      "category": "Routine / Cosmetic Noise",
+      "type": "Hard Negative",
+      "description": "Peeling paint, dirty walkway, ticket queue, broken streetlights, parking issues, garbage near entrance.",
+      "phrases": [
+        "Peeling paint",
+        "dirty walkway",
+        "ticket queue",
+        "broken streetlights",
+        "parking issues",
+        "garbage near entrance"
+      ]
+    }
+  ],
+  "anchor_cosine_matrix": [
+    [
+      1.0,
+      0.916263997554779,
+      0.8548340201377869,
+      0.7849569916725159,
+      0.8012610077857971,
+      0.78432297706604
+    ],
+    [
+      0.916263997554779,
+      1.0,
+      0.8502240180969238,
+      0.7525529861450195,
+      0.8096299767494202,
+      0.7688599824905396
+    ],
+    [
+      0.8548340201377869,
+      0.8502240180969238,
+      1.0,
+      0.7667649984359741,
+      0.8219990134239197,
+      0.7369710206985474
+    ],
+    [
+      0.7849569916725159,
+      0.7525529861450195,
+      0.7667649984359741,
+      1.0,
+      0.7260990142822266,
+      0.7808219790458679
+    ],
+    [
+      0.8012610077857971,
+      0.8096299767494202,
+      0.8219990134239197,
+      0.7260990142822266,
+      1.0,
+      0.7758700251579285
+    ],
+    [
+      0.78432297706604,
+      0.7688599824905396,
+      0.7369710206985474,
+      0.7808219790458679,
+      0.7758700251579285,
+      1.0
+    ]
+  ]
+}

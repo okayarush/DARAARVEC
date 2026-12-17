@@ -1,0 +1,151 @@
+// State-by-state grievance portal registry for the Implementation module.
+// Every portal name / URL below was checked against a source on 2026-12-17 (see `evidence`).
+//   official  — the URL appears on a government (.gov.in / .nic.in) page
+//   secondary — only third-party guides confirm the URL; check before relying on it
+//   unverified— a state programme exists but no URL could be confirmed
+//   cpgrams   — no state portal confirmed; the national CPGRAMS portal is the route
+// `facts` holds ONLY integration facts found in sources. Everything DaraarVec would do is in
+// the "proposed" lane of the page and is never presented as existing access.
+
+export type Verify = "official" | "secondary" | "unverified" | "cpgrams";
+export type StateRec = {
+  code: string; name: string; x: number; y: number; w?: number; ut?: boolean;
+  portal?: string; url?: string; dept?: string; verify: Verify;
+  evidence?: { label: string; href: string }[];
+  facts?: string[];      // verified, sourced statements about existing interfaces
+  note?: string;
+};
+
+export const CPGRAMS = {
+  name: "CPGRAMS — Centralized Public Grievance Redress and Monitoring System",
+  url: "https://pgportal.gov.in",
+  dept: "Department of Administrative Reforms & Public Grievances (DARPG), Government of India",
+  evidence: [
+    { label: "pgportal.gov.in", href: "https://pgportal.gov.in" },
+    { label: "PIB document, Aug 2026", href: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026821966201.pdf" },
+  ],
+  facts: [
+    "PIB (2026): state grievance portals have been integrated with CPGRAMS into a unified ecosystem.",
+    "No public developer API or onboarding documentation for third parties was found.",
+  ],
+};
+
+export const STATES: StateRec[] = [
+  { code: "JK", name: "Jammu & Kashmir", x: 3, y: 0, ut: true, verify: "cpgrams" },
+  { code: "LA", name: "Ladakh", x: 4, y: 0, ut: true, verify: "cpgrams" },
+  { code: "CH", name: "Chandigarh", x: 2, y: 1, ut: true, verify: "cpgrams" },
+  { code: "PB", name: "Punjab", x: 3, y: 1, verify: "official",
+    portal: "PGRS — Connect Punjab", url: "https://connect.punjab.gov.in",
+    dept: "Department of Governance Reforms & Public Grievances",
+    evidence: [{ label: "NeGD directory", href: "https://negd.gov.in/isl/Directory/statedata/9" }, { label: "Amritsar district (nic.in)", href: "https://amritsar.nic.in/service/registration-of-citizen-for-filing-a-grievance/" }],
+    facts: ["Built by PSeGS on the Punjab Enterprise Architecture; integrated into the Connect Punjab portal (NeGD)."] },
+  { code: "HP", name: "Himachal Pradesh", x: 4, y: 1, verify: "secondary",
+    portal: "Mukhya Mantri Seva Sankalp · 1100", url: "https://cmsankalp.hp.gov.in",
+    dept: "Chief Minister’s Office, Himachal Pradesh",
+    evidence: [{ label: "DDTG Himachal (gov)", href: "https://ddtg.hp.gov.in/?p=1137" }, { label: "services.india.gov.in", href: "https://services.india.gov.in/service/detail/mukhyamantri-seva-sankal-helpline-no-1100-himachal-pradesh" }],
+    note: "Helpline 1100 is on a government page; the web address comes from guides." },
+  { code: "HR", name: "Haryana", x: 3, y: 2, verify: "official",
+    portal: "CM Window", url: "http://cmharyanacell.nic.in",
+    dept: "Chief Minister’s Office, Haryana",
+    evidence: [{ label: "haryana.gov.in", href: "https://haryana.gov.in/?p=5223" }, { label: "Panchkula district (nic.in)", href: "https://panchkula.nic.in/cm-window/" }],
+    facts: ["Reported (May 2025): DARPG planned an API pilot in Haryana linking CPGRAMS with the state Right-to-Service portal. Not confirmed live, and not available to third parties."] },
+  { code: "DL", name: "Delhi", x: 4, y: 2, ut: true, verify: "official",
+    portal: "PGMS — Public Grievance Monitoring System", url: "https://pgms.delhi.gov.in",
+    dept: "Administrative Reforms Department, Govt of NCT of Delhi",
+    evidence: [{ label: "pgms.delhi.gov.in", href: "https://pgms.delhi.gov.in/" }, { label: "Health & FW dept PDF", href: "https://hfw.delhi.gov.in/sites/default/files/FW/rti-files/1.4.5_4.5.1_grievance_redressal_mechanism_merged.pdf" }],
+    facts: ["A single portal connected to all GNCTD departments, with role-based access per department."] },
+  { code: "UK", name: "Uttarakhand", x: 5, y: 2, verify: "official",
+    portal: "CM Helpline 1905", url: "https://cmhelpline.uk.gov.in",
+    dept: "Government of Uttarakhand (IT Development Agency)",
+    evidence: [{ label: "cmhelpline.uk.gov.in", href: "https://cmhelpline.uk.gov.in/about-us" }, { label: "it.uk.gov.in", href: "https://it.uk.gov.in/?p=10739" }],
+    facts: ["The portal shows CPGRAMS complaint status alongside its own (linked to CPGRAMS)."] },
+  { code: "AR", name: "Arunachal Pradesh", x: 10, y: 2, verify: "cpgrams" },
+  { code: "RJ", name: "Rajasthan", x: 2, y: 3, w: 2, verify: "official",
+    portal: "Rajasthan Sampark", url: "https://sampark.rajasthan.gov.in",
+    dept: "Department of Administrative Reforms, Govt of Rajasthan",
+    evidence: [{ label: "NeGD directory", href: "https://negd.gov.in/isl/Directory/statedata/550" }, { label: "services.india.gov.in", href: "https://services.india.gov.in/service/detail/rajasthan-sampark-portal-1" }],
+    facts: ["Grievances arrive by web, mobile app, eMitra kiosks and a call centre — one queue, many channels."] },
+  { code: "UP", name: "Uttar Pradesh", x: 4, y: 3, w: 2, verify: "official",
+    portal: "IGRS — Jansunwai-Samadhan", url: "https://jansunwai.up.nic.in",
+    dept: "Chief Minister’s Office, Uttar Pradesh (built by NIC UP)",
+    evidence: [{ label: "Ghaziabad district (nic.in)", href: "https://ghaziabad.nic.in/en/service/jansunwai/" }, { label: "jansunwai.up.nic.in (GO list)", href: "https://www.jansunwai.up.nic.in/resources/pdf/IGRSGO/ViewGOPDF_list_user.pdf" }] },
+  { code: "BR", name: "Bihar", x: 6, y: 3, verify: "official",
+    portal: "Bihar Lok Shikayat (IPGRS)", url: "https://lokshikayat.bihar.gov.in",
+    dept: "Under the Bihar Right to Public Grievance Redressal Act",
+    evidence: [{ label: "lokshikayat.bihar.gov.in", href: "https://lokshikayat.bihar.gov.in/AboutUsEn.aspx" }, { label: "Sahyog portal (2026)", href: "https://sahyog.bihar.gov.in/" }],
+    note: "A newer NIC-built ‘Sahyog’ portal with helpline 1100 also launched in 2026." },
+  { code: "SK", name: "Sikkim", x: 7, y: 3, verify: "cpgrams" },
+  { code: "AS", name: "Assam", x: 9, y: 3, verify: "cpgrams",
+    evidence: [{ label: "assam.gov.in FAQ", href: "https://assam.gov.in/frequently-asked-questions" }],
+    facts: ["The Assam State Portal’s grievance link redirects to CPGRAMS."] },
+  { code: "NL", name: "Nagaland", x: 10, y: 3, verify: "cpgrams" },
+  { code: "GJ", name: "Gujarat", x: 1, y: 4, verify: "official",
+    portal: "SWAGAT Online", url: "https://swagat.gujarat.gov.in",
+    dept: "Chief Minister’s Office, Gujarat",
+    evidence: [{ label: "swagat.gujarat.gov.in", href: "https://swagat.gujarat.gov.in/Home/aboutus.html" }],
+    facts: ["Running since 2003 — State, District, Taluka and Village levels, with OTP-secured online tracking."],
+    note: "Morbi — the 2022 collapse replayed in this app — is in Gujarat." },
+  { code: "MP", name: "Madhya Pradesh", x: 2, y: 4, w: 3, verify: "official",
+    portal: "CM Helpline · 181", url: "https://cmhelpline.mp.gov.in",
+    dept: "Government of Madhya Pradesh",
+    evidence: [{ label: "cmhelpline.mp.gov.in FAQ", href: "https://cmhelpline.mp.gov.in/faq.html" }] },
+  { code: "CG", name: "Chhattisgarh", x: 5, y: 4, verify: "secondary",
+    portal: "Jan Shikayat", url: "https://janshikayat.cg.nic.in",
+    dept: "Public Grievance Redressal, Govt of Chhattisgarh",
+    evidence: [{ label: "services.india.gov.in", href: "https://services.india.gov.in/service/detail/online-public-complaint-registration-form-chhattisgarh" }] },
+  { code: "JH", name: "Jharkhand", x: 6, y: 4, verify: "cpgrams" },
+  { code: "WB", name: "West Bengal", x: 7, y: 4, verify: "official",
+    portal: "CMO Public Grievance Monitoring System", url: "https://cmo.wb.gov.in",
+    dept: "Programme Implementation & Grievance Cell, CMO West Bengal",
+    evidence: [{ label: "cmo.wb.gov.in", href: "https://cmo.wb.gov.in" }] },
+  { code: "ML", name: "Meghalaya", x: 8, y: 4, verify: "cpgrams" },
+  { code: "MZ", name: "Mizoram", x: 9, y: 4, verify: "cpgrams" },
+  { code: "MN", name: "Manipur", x: 10, y: 4, verify: "cpgrams" },
+  { code: "DH", name: "Dadra & Nagar Haveli and Daman & Diu", x: 0, y: 5, ut: true, verify: "cpgrams" },
+  { code: "MH", name: "Maharashtra", x: 1, y: 5, w: 3, verify: "official",
+    portal: "Aaple Sarkar — Grievance Redressal Portal", url: "https://grievances.maharashtra.gov.in",
+    dept: "Directorate of Information Technology (DIT), Govt of Maharashtra",
+    evidence: [{ label: "NeGD directory", href: "https://negd.gov.in/isl/Directory/statedata/443" }, { label: "CAG audit report 1/2023", href: "https://cag.gov.in/uploads/download_audit_report/2023/Report-No.-1-of-2023-PA-on-DPS-English-hyperlimked-0642151c79caa69.45874680.pdf" }],
+    facts: [
+      "Live since January 2015; ‘Aaple Sarkar Grievances Portal 2.0’ files complaints by category.",
+      "Separate from the Aaple Sarkar service-delivery portal (MahaOnline), which issues certificates and services.",
+    ] },
+  { code: "TG", name: "Telangana", x: 4, y: 5, verify: "unverified",
+    portal: "Prajavani", dept: "Government of Telangana (system by Centre for Good Governance)",
+    evidence: [{ label: "CGG project page", href: "https://www.cgg.gov.in/it_project/prajavani-praja-bhavan-effective-grievance-redressal-system-2/" }],
+    note: "A CM Prajavani online application launched in Jan 2024, but no official web address could be confirmed." },
+  { code: "OD", name: "Odisha", x: 5, y: 5, verify: "official",
+    portal: "Jana Sunani (successor to e-Abhijoga)", url: "https://janasunani.odisha.gov.in",
+    dept: "Chief Minister’s Grievance Cell, Odisha",
+    evidence: [{ label: "home.odisha.gov.in", href: "https://home.odisha.gov.in/en/branch/grievance" }] },
+  { code: "TR", name: "Tripura", x: 8, y: 5, verify: "cpgrams" },
+  { code: "GA", name: "Goa", x: 1, y: 6, verify: "cpgrams" },
+  { code: "KA", name: "Karnataka", x: 2, y: 6, w: 2, verify: "official",
+    portal: "Janaspandana — iPGRS", url: "https://ipgrs.karnataka.gov.in",
+    dept: "Government of Karnataka",
+    evidence: [{ label: "NeGD directory", href: "https://negd.gov.in/isl/Directory/statedata/407" }],
+    facts: ["Integrated with CPGRAMS, so grievances filed nationally for Karnataka are routed to iPGRS (NeGD)."] },
+  { code: "AP", name: "Andhra Pradesh", x: 4, y: 6, verify: "official",
+    portal: "PGRS — Public Grievance Redressal System", url: "https://pgrs.ap.gov.in",
+    dept: "Government of Andhra Pradesh",
+    evidence: [{ label: "meekosam.ap.gov.in FAQ", href: "https://meekosam.ap.gov.in/home/Faqs?Length=4" }] },
+  { code: "LD", name: "Lakshadweep", x: 0, y: 7, ut: true, verify: "cpgrams" },
+  { code: "KL", name: "Kerala", x: 2, y: 7, verify: "secondary",
+    portal: "CM’s Public Grievance Redressal Cell · 1076", url: "https://cmo.kerala.gov.in",
+    dept: "Chief Minister’s Office, Kerala",
+    evidence: [{ label: "services.india.gov.in", href: "https://services.india.gov.in/service/detail/lodge-and-track-complaints-online-with-kerala-cms-public-grievance-redressal-cell-1" }],
+    note: "Government pages list more than one address for this portal." },
+  { code: "TN", name: "Tamil Nadu", x: 3, y: 7, verify: "secondary",
+    portal: "CM Helpline — Mudhalvarin Mugavari · 1100", url: "https://cmhelpline.tnega.org",
+    dept: "Mudhalvarin Mugavari Department (portal by TNeGA)",
+    evidence: [{ label: "NeGD directory", href: "https://negd.gov.in/isl/Directory/statedata/586" }] },
+  { code: "PY", name: "Puducherry", x: 4, y: 7, ut: true, verify: "cpgrams" },
+  { code: "AN", name: "Andaman & Nicobar", x: 7, y: 7, ut: true, verify: "cpgrams" },
+];
+
+export const VERIFY_TXT: Record<Verify, { k: string; plain: string }> = {
+  official: { k: "Verified", plain: "Portal address confirmed on a government website." },
+  secondary: { k: "Check source", plain: "Portal exists; the address is confirmed only by third-party guides." },
+  unverified: { k: "Address unconfirmed", plain: "A state grievance programme exists, but no official web address could be confirmed." },
+  cpgrams: { k: "Via CPGRAMS", plain: "No state portal confirmed in this research; the national CPGRAMS portal is the route." },
+};

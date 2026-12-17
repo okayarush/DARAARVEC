@@ -1,0 +1,175 @@
+{
+ "_doc": "Edit decision list for REAL app footage. src* = seconds into footage/<shot>/timing.json; frames = output frames @30fps; crop = page CSS-px box (1920x1080 space) at start/end, h = w*9/16. All frames are unaltered screencast frames of the running app.",
+ "clips": [
+  {
+   "id": "lab_type",
+   "shot": "lab",
+   "srcStart": 3.8,
+   "srcEnd": 7.6,
+   "frames": 45,
+   "crop0": {
+    "x": 240,
+    "y": 300,
+    "w": 960
+   },
+   "crop1": {
+    "x": 270,
+    "y": 320,
+    "w": 860
+   }
+  },
+  {
+   "id": "lab_map",
+   "shot": "lab",
+   "srcStart": 8.0,
+   "srcEnd": 9.6,
+   "frames": 35,
+   "crop0": {
+    "x": 1050,
+    "y": 560,
+    "w": 860
+   },
+   "crop1": {
+    "x": 1300,
+    "y": 640,
+    "w": 640
+   }
+  },
+  {
+   "id": "lab_margin",
+   "shot": "lab",
+   "srcStart": 15.6,
+   "srcEnd": 17.0,
+   "frames": 35,
+   "crop0": {
+    "x": 264,
+    "y": 400,
+    "w": 820
+   },
+   "crop1": {
+    "x": 290,
+    "y": 450,
+    "w": 720
+   }
+  },
+  {
+   "id": "lab_neigh",
+   "shot": "lab",
+   "srcStart": 17.0,
+   "srcEnd": 18.6,
+   "frames": 35,
+   "crop0": {
+    "x": 1040,
+    "y": 590,
+    "w": 870
+   },
+   "crop1": {
+    "x": 1048,
+    "y": 640,
+    "w": 800
+   }
+  },
+  {
+   "id": "genealogy",
+   "shot": "genealogy",
+   "srcStart": 4.0,
+   "srcEnd": 17.5,
+   "frames": 84,
+   "crop0": {
+    "x": 250,
+    "y": 120,
+    "w": 1400
+   },
+   "crop1": {
+    "x": 300,
+    "y": 150,
+    "w": 1300
+   }
+  },
+  {
+   "id": "fingerprint",
+   "shot": "fingerprint",
+   "srcStart": 3.5,
+   "srcEnd": 12.5,
+   "frames": 78,
+   "crop0": {
+    "x": 250,
+    "y": 70,
+    "w": 1660
+   },
+   "crop1": {
+    "x": 260,
+    "y": 90,
+    "w": 1500
+   }
+  },
+  {
+   "id": "inspection",
+   "shot": "inspection",
+   "srcStart": 1.4,
+   "srcEnd": 6.4,
+   "frames": 48,
+   "crop0": {
+    "x": 300,
+    "y": 120,
+    "w": 1500
+   },
+   "crop1": {
+    "x": 330,
+    "y": 140,
+    "w": 1400
+   }
+  },
+  {
+   "id": "eval",
+   "shot": "eval",
+   "srcStart": 2.6,
+   "srcEnd": 5.6,
+   "frames": 90,
+   "crop0": {
+    "x": 1190,
+    "y": 395,
+    "w": 720
+   },
+   "crop1": {
+    "x": 1215,
+    "y": 410,
+    "w": 660
+   }
+  },
+  {
+   "id": "replay",
+   "shot": "replay",
+   "srcStart": 4.3,
+   "srcEnd": 22.1,
+   "frames": 150,
+   "crop0": {
+    "x": 270,
+    "y": 100,
+    "w": 1600
+   },
+   "crop1": {
+    "x": 330,
+    "y": 120,
+    "w": 1450
+   }
+  },
+  {
+   "id": "impl",
+   "shot": "implementation",
+   "srcStart": 5.3,
+   "srcEnd": 8.3,
+   "frames": 90,
+   "crop0": {
+    "x": 250,
+    "y": 140,
+    "w": 1660
+   },
+   "crop1": {
+    "x": 270,
+    "y": 150,
+    "w": 1560
+   }
+  }
+ ]
+}

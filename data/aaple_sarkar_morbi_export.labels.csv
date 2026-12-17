@@ -1,0 +1,81 @@
+token_id,gold_label,gold_failure_mode,language,tier,duplicate_group,split
+GJ-2022-10852,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-11022,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-11762,Routine / Safe,N0,mr,clear_noise,,test
+GJ-2022-12214,Routine / Safe,N0,hi,clear_noise,,test
+GJ-2022-14083,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-15313,Routine / Safe,N0,hinglish,adversarial_near_miss,,test
+GJ-2022-16018,Routine / Safe,N0,hinglish,clear_noise,,test
+GJ-2022-16187,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-17210,Routine / Safe,N0,mr,clear_noise,,test
+GJ-2022-17497,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-17500,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-18415,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-19591,Structural Risk,F2,hinglish,clear_failure,,test
+GJ-2022-20189,Routine / Safe,N0,mr,clear_noise,,test
+GJ-2022-20591,Structural Risk,F5,hi,clear_failure,DG05,test
+GJ-2022-21059,Structural Risk,F1,ta,clear_failure,,test
+GJ-2022-22985,Routine / Safe,N0,gu,clear_noise,DG06,test
+GJ-2022-23135,Structural Risk,F4,hinglish,clear_failure,DG04,test
+GJ-2022-24916,Structural Risk,F5,kn,clear_failure,,test
+GJ-2022-25386,Routine / Safe,N0,hi,emotional_nonstructural,,test
+GJ-2022-26345,Routine / Safe,N0,mr,clear_noise,,test
+GJ-2022-27183,Routine / Safe,N0,en,adversarial_near_miss,,test
+GJ-2022-29782,Routine / Safe,N0,gu,emotional_nonstructural,,test
+GJ-2022-31227,Structural Risk,F2,hi,clear_failure,DG02,test
+GJ-2022-32357,Structural Risk,F4,mr,clear_failure,,test
+GJ-2022-33885,Structural Risk,F1,en,adversarial_near_miss,,test
+GJ-2022-34613,Structural Risk,F5,gu,clear_failure,DG05,test
+GJ-2022-35108,Structural Risk,F2,mr,clear_failure,DG02,test
+GJ-2022-35410,Routine / Safe,N0,mr,emotional_nonstructural,,test
+GJ-2022-37134,Routine / Safe,N0,ur,clear_noise,,test
+GJ-2022-37204,Structural Risk,F3,en,clear_failure,,test
+GJ-2022-38182,Structural Risk,F1,gu,clear_failure,,test
+GJ-2022-38290,Routine / Safe,N0,hinglish,clear_noise,,test
+GJ-2022-38444,Structural Risk,F5,mr,clear_failure,,test
+GJ-2022-41721,Structural Risk,F4,en,clear_failure,DG04,test
+GJ-2022-44250,Routine / Safe,N0,gu,adversarial_near_miss,,test
+GJ-2022-44399,Structural Risk,F1,hinglish,clear_failure,,test
+GJ-2022-47342,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-54836,Structural Risk,F2,ur,adversarial_near_miss,,test
+GJ-2022-55313,Structural Risk,F1,gu,clear_failure,DG01,test
+GJ-2022-55355,Structural Risk,F2,gu,clear_failure,DG02,test
+GJ-2022-55373,Routine / Safe,N0,hinglish,clear_noise,,test
+GJ-2022-56871,Routine / Safe,N0,hi,clear_noise,,test
+GJ-2022-56883,Structural Risk,F4,pa,clear_failure,,test
+GJ-2022-57192,Routine / Safe,N0,hinglish,clear_noise,,test
+GJ-2022-57314,Routine / Safe,N0,ta,clear_noise,,test
+GJ-2022-59426,Structural Risk,F5,en,clear_failure,,test
+GJ-2022-62023,Structural Risk,F3,hi,clear_failure,DG03,test
+GJ-2022-62113,Structural Risk,F3,te,adversarial_near_miss,,test
+GJ-2022-64335,Structural Risk,F4,gu,clear_failure,DG04,test
+GJ-2022-64918,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-65501,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-65574,Structural Risk,F3,gu,clear_failure,DG03,test
+GJ-2022-66860,Structural Risk,F2,bn,clear_failure,,test
+GJ-2022-67860,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-68215,Routine / Safe,N0,te,clear_noise,,test
+GJ-2022-73317,Routine / Safe,N0,bn,emotional_nonstructural,,test
+GJ-2022-74270,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-74889,Routine / Safe,N0,en,emotional_nonstructural,,test
+GJ-2022-75548,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-75593,Routine / Safe,N0,hi,adversarial_near_miss,,test
+GJ-2022-78700,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-79195,Structural Risk,F1,mr,clear_failure,,test
+GJ-2022-79197,Structural Risk,F4,hi,adversarial_near_miss,,test
+GJ-2022-79262,Structural Risk,F1,en,clear_failure,DG01,test
+GJ-2022-81604,Routine / Safe,N0,en,adversarial_near_miss,,test
+GJ-2022-85518,Structural Risk,F1,hi,clear_failure,DG01,test
+GJ-2022-85718,Routine / Safe,N0,hinglish,clear_noise,,test
+GJ-2022-86885,Routine / Safe,N0,pa,clear_noise,,test
+GJ-2022-88658,Routine / Safe,N0,hi,clear_noise,DG06,test
+GJ-2022-90159,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-92026,Routine / Safe,N0,hi,clear_noise,,test
+GJ-2022-93279,Routine / Safe,N0,hi,clear_noise,,test
+GJ-2022-94624,Routine / Safe,N0,hinglish,emotional_nonstructural,,test
+GJ-2022-94712,Routine / Safe,N0,hi,clear_noise,,test
+GJ-2022-97187,Structural Risk,F3,mr,clear_failure,,test
+GJ-2022-97471,Structural Risk,F2,en,clear_failure,,test
+GJ-2022-98693,Routine / Safe,N0,mr,clear_noise,,test
+GJ-2022-99652,Structural Risk,F3,hinglish,clear_failure,DG03,test
+GJ-2022-99686,Routine / Safe,N0,bn,clear_noise,,test

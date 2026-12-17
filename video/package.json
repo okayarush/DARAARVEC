@@ -1,0 +1,31 @@
+{
+  "name": "daraarvec-film",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio compositions/index.ts",
+    "render": "remotion render compositions/index.ts Film renders/daraarvec_film_final.mp4 --codec=h264 --crf=16 --audio-codec=aac --audio-bitrate=320k",
+    "capture": "node scripts/capture.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/noto-naskh-arabic": "^5.3.1",
+    "@fontsource/noto-sans-bengali": "^5.3.1",
+    "@fontsource/noto-sans-devanagari": "^5.3.2",
+    "@fontsource/noto-sans-gujarati": "^5.3.1",
+    "@fontsource/noto-sans-gurmukhi": "^5.3.1",
+    "@fontsource/noto-sans-tamil": "^5.3.1",
+    "@remotion/cli": "^4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "playwright": "^1.56.1",
+    "typescript": "^7.0.2"
+  }
+}

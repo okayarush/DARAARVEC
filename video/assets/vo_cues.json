@@ -1,0 +1,3 @@
+{ "_doc": "Start times (seconds) of each VO line (film is 2330 frames = 77.67 s). A real recording can be dropped in as audio/vo_lines/vo1..9.wav (any length that fits before the next cue) or as one full-length audio/vo.wav (then set full_track=true).",
+  "full_track": false,
+  "cues": [0.7, 9.9, 18.4, 25.2, 30.1, 34.5, 43.1, 54.3, 64.4] }

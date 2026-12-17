@@ -1,0 +1,22 @@
+import { createRoot } from "react-dom/client";
+import "@fontsource/anton/400.css";
+import "@fontsource-variable/archivo/wdth.css";
+import "@fontsource/archivo/400.css";
+import "@fontsource/archivo/500.css";
+import "@fontsource/archivo/600.css";
+import "@fontsource/archivo/700.css";
+import "@fontsource/jetbrains-mono/400.css";
+import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/jetbrains-mono/700.css";
+import "@fontsource/noto-sans-devanagari/400.css";
+import "@fontsource/noto-sans-gujarati/400.css";
+import "@fontsource/noto-sans-bengali/400.css";
+import "@fontsource/noto-sans-gurmukhi/400.css";
+import "@fontsource/noto-sans-tamil/400.css";
+import "@fontsource/noto-sans-telugu/400.css";
+import "@fontsource/noto-naskh-arabic/400.css";
+import "./styles.css";
+import "./help.css";
+import App from "./App";
+
+createRoot(document.getElementById("root")!).render(<App />);

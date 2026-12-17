@@ -1,0 +1,529 @@
+[
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_01",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-19591"
+    ],
+    "first_seen": "2022-10-26T07:37:00+05:30",
+    "last_seen": "2022-10-26T07:37:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F2"
+    ],
+    "medoid_token_id": "GJ-2022-19591",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_02",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-21059"
+    ],
+    "first_seen": "2022-10-26T10:04:00+05:30",
+    "last_seen": "2022-10-26T10:04:00+05:30",
+    "scripts": [
+      "Tamil"
+    ],
+    "failure_modes": [
+      "F1"
+    ],
+    "medoid_token_id": "GJ-2022-21059",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_03",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-24916",
+      "GJ-2022-38444"
+    ],
+    "first_seen": "2022-10-26T13:51:00+05:30",
+    "last_seen": "2022-10-27T13:41:00+05:30",
+    "scripts": [
+      "Devanagari",
+      "Kannada"
+    ],
+    "failure_modes": [
+      "F5"
+    ],
+    "medoid_token_id": "GJ-2022-24916",
+    "mean_intra_cos": 0.6779662553342019,
+    "size": 2,
+    "recurrence_count": 3,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_04",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-31227",
+      "GJ-2022-35108",
+      "GJ-2022-55355"
+    ],
+    "first_seen": "2022-10-26T17:58:00+05:30",
+    "last_seen": "2022-10-28T12:59:00+05:30",
+    "scripts": [
+      "Devanagari",
+      "Gujarati"
+    ],
+    "failure_modes": [
+      "F2"
+    ],
+    "medoid_token_id": "GJ-2022-31227",
+    "mean_intra_cos": 0.7783500617842208,
+    "size": 3,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_05",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-32357"
+    ],
+    "first_seen": "2022-10-26T18:15:00+05:30",
+    "last_seen": "2022-10-26T18:15:00+05:30",
+    "scripts": [
+      "Devanagari"
+    ],
+    "failure_modes": [
+      "F4"
+    ],
+    "medoid_token_id": "GJ-2022-32357",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 3,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_06",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-37204"
+    ],
+    "first_seen": "2022-10-27T08:56:00+05:30",
+    "last_seen": "2022-10-27T08:56:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F3"
+    ],
+    "medoid_token_id": "GJ-2022-37204",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_07",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-38182",
+      "GJ-2022-79195"
+    ],
+    "first_seen": "2022-10-27T09:03:00+05:30",
+    "last_seen": "2022-10-29T19:56:00+05:30",
+    "scripts": [
+      "Devanagari",
+      "Gujarati"
+    ],
+    "failure_modes": [
+      "F1"
+    ],
+    "medoid_token_id": "GJ-2022-79195",
+    "mean_intra_cos": 0.735867007519667,
+    "size": 2,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_08",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-41721"
+    ],
+    "first_seen": "2022-10-27T14:31:00+05:30",
+    "last_seen": "2022-10-27T14:31:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F4"
+    ],
+    "medoid_token_id": "GJ-2022-41721",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 3,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_09",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-44250",
+      "GJ-2022-62023"
+    ],
+    "first_seen": "2022-10-27T15:21:00+05:30",
+    "last_seen": "2022-10-28T19:42:00+05:30",
+    "scripts": [
+      "Devanagari",
+      "Gujarati"
+    ],
+    "failure_modes": [
+      "F3"
+    ],
+    "medoid_token_id": "GJ-2022-44250",
+    "mean_intra_cos": 0.6227887952954634,
+    "size": 2,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_10",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-44399"
+    ],
+    "first_seen": "2022-10-27T16:51:00+05:30",
+    "last_seen": "2022-10-27T16:51:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F1"
+    ],
+    "medoid_token_id": "GJ-2022-44399",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_11",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-55313"
+    ],
+    "first_seen": "2022-10-28T12:27:00+05:30",
+    "last_seen": "2022-10-28T12:27:00+05:30",
+    "scripts": [
+      "Gujarati"
+    ],
+    "failure_modes": [
+      "F1"
+    ],
+    "medoid_token_id": "GJ-2022-55313",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_12",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-56883"
+    ],
+    "first_seen": "2022-10-28T18:31:00+05:30",
+    "last_seen": "2022-10-28T18:31:00+05:30",
+    "scripts": [
+      "Gurmukhi"
+    ],
+    "failure_modes": [
+      "F4"
+    ],
+    "medoid_token_id": "GJ-2022-56883",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 3,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_13",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-59426"
+    ],
+    "first_seen": "2022-10-28T19:28:00+05:30",
+    "last_seen": "2022-10-28T19:28:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F5"
+    ],
+    "medoid_token_id": "GJ-2022-59426",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 3,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_14",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-64335"
+    ],
+    "first_seen": "2022-10-28T20:42:00+05:30",
+    "last_seen": "2022-10-28T20:42:00+05:30",
+    "scripts": [
+      "Gujarati"
+    ],
+    "failure_modes": [
+      "F4"
+    ],
+    "medoid_token_id": "GJ-2022-64335",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 3,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_15",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-65574"
+    ],
+    "first_seen": "2022-10-29T10:18:00+05:30",
+    "last_seen": "2022-10-29T10:18:00+05:30",
+    "scripts": [
+      "Gujarati"
+    ],
+    "failure_modes": [
+      "F3"
+    ],
+    "medoid_token_id": "GJ-2022-65574",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_16",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-66860"
+    ],
+    "first_seen": "2022-10-29T13:02:00+05:30",
+    "last_seen": "2022-10-29T13:02:00+05:30",
+    "scripts": [
+      "Bengali"
+    ],
+    "failure_modes": [
+      "F2"
+    ],
+    "medoid_token_id": "GJ-2022-66860",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_17",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-79262"
+    ],
+    "first_seen": "2022-10-29T20:58:00+05:30",
+    "last_seen": "2022-10-29T20:58:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F1"
+    ],
+    "medoid_token_id": "GJ-2022-79262",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_18",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-97187"
+    ],
+    "first_seen": "2022-10-30T13:49:00+05:30",
+    "last_seen": "2022-10-30T13:49:00+05:30",
+    "scripts": [
+      "Devanagari"
+    ],
+    "failure_modes": [
+      "F3"
+    ],
+    "medoid_token_id": "GJ-2022-97187",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_19",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-97471"
+    ],
+    "first_seen": "2022-10-30T14:30:00+05:30",
+    "last_seen": "2022-10-30T14:30:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F2"
+    ],
+    "medoid_token_id": "GJ-2022-97471",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-26",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_JHULTO_PUL_CLUSTER_20",
+    "asset_id": "MORBI_JHULTO_PUL",
+    "token_ids": [
+      "GJ-2022-99652"
+    ],
+    "first_seen": "2022-10-30T17:49:00+05:30",
+    "last_seen": "2022-10-30T17:49:00+05:30",
+    "scripts": [
+      "Latin"
+    ],
+    "failure_modes": [
+      "F3"
+    ],
+    "medoid_token_id": "GJ-2022-99652",
+    "mean_intra_cos": 1.0,
+    "size": 1,
+    "recurrence_count": 4,
+    "recurrence_days": [
+      "2022-10-27",
+      "2022-10-28",
+      "2022-10-29",
+      "2022-10-30"
+    ]
+  },
+  {
+    "cluster_id": "MORBI_NAGAR_PALIKA_BLDG_CLUSTER_01",
+    "asset_id": "MORBI_NAGAR_PALIKA_BLDG",
+    "token_ids": [
+      "GJ-2022-20591",
+      "GJ-2022-34613"
+    ],
+    "first_seen": "2022-10-26T09:38:00+05:30",
+    "last_seen": "2022-10-26T19:06:00+05:30",
+    "scripts": [
+      "Devanagari",
+      "Gujarati"
+    ],
+    "failure_modes": [
+      "F5"
+    ],
+    "medoid_token_id": "GJ-2022-20591",
+    "mean_intra_cos": 0.8428684920488414,
+    "size": 2,
+    "recurrence_count": 1,
+    "recurrence_days": [
+      "2022-10-26"
+    ]
+  }
+]

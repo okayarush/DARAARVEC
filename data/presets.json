@@ -1,0 +1,135 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "description": "SYNTHETIC demo presets for the Live Multilingual Citizen Report Simulator (PRD Module 2). Hand-authored, fictional; PRD example sentences included verbatim. Not real citizen reports.",
+    "gold_notes": {
+      "Rusted & snapped cable wires (PRD)": "PRD Module 2 verbatim.",
+      "Welded joints moving (PRD §7.1)": "PRD §7.1 verbatim example.",
+      "Crack in the wall (PRD §2.3)": "PRD §2.3 verbatim; wall crack mapped to foundation/crack mode F5.",
+      "Peeling paint & ticket queue (PRD)": "PRD Module 2 verbatim hard-negative trap.",
+      "Warmer underfoot (PRD)": "PRD Module 2 verbatim. Gold Structural F4: PRD frames it as an early resonance/metal-fatigue signal of a deck in sustained motion, easy to dismiss as weather.",
+      "Fewer people on river shortcut (PRD)": "PRD Module 2 verbatim. Gold Structural F4 (not F5): the shortcut is the bridge crossing; locals quietly avoiding it during the post-reopening crowds reflects perceived sway/overload risk. F5 was considered (bank path erosion) but nothing in the text points at the ground.",
+      "Fear without observation (PRD §5.3)": "PRD §5.3 verbatim emotional complaint. Gold Routine: fear/anger with no physical observation.",
+      "Cracked ticket-window glass": "Says 'crack' but on window glass, not a load-bearing element. Gold Routine.",
+      "Brown water from ropes": "No rust/corrosion word; brown water seeping from the ropes indicates corroding cable. Gold Structural F1."
+    }
+  },
+  "clear_failure": [
+    {
+      "label": "Rusted & snapped cable wires (PRD)",
+      "language": "en",
+      "raw_text": "cable wires visibly rusted and two have snapped.",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F1"
+    },
+    {
+      "label": "Welded joints moving (PRD §7.1)",
+      "language": "mr",
+      "raw_text": "पुलाचे जॉईंट्स वेल्डिंग केलेल्या जागी हलत आहेत आणि विचित्र आवाज येतोय",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F2"
+    },
+    {
+      "label": "Heavy aluminium deck sagging",
+      "language": "gu",
+      "raw_text": "પુલ પર લાકડા ને બદલે ભારે એલ્યુમિનિયમ ના પતરા, પુલ વચ્ચે થી ઝૂકી ગયો છે",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F3"
+    },
+    {
+      "label": "Overcrowded bridge swaying",
+      "language": "hi",
+      "raw_text": "पुल पर सैकड़ों लोग, पूरा पुल ज़ोर से झूल रहा है",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F4"
+    },
+    {
+      "label": "Pillar base washed out",
+      "language": "hinglish",
+      "raw_text": "pillar ke neeche ki mitti nadi me beh gayi, neev dikh rahi hai",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F5"
+    },
+    {
+      "label": "Crack in the wall (PRD §2.3)",
+      "language": "bn",
+      "raw_text": "দেয়ালে ফাটল",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F5"
+    }
+  ],
+  "clear_noise": [
+    {
+      "label": "Peeling paint & ticket queue (PRD)",
+      "language": "en",
+      "raw_text": "the new paint on the bridge is peeling and the ticket queue is too long.",
+      "gold_label": "Routine / Safe",
+      "gold_failure_mode": "N0"
+    },
+    {
+      "label": "Garbage & dead streetlight",
+      "language": "gu",
+      "raw_text": "પુલ ના ગેટ પાસે કચરો અને સ્ટ્રીટ લાઈટ બંધ",
+      "gold_label": "Routine / Safe",
+      "gold_failure_mode": "N0"
+    },
+    {
+      "label": "No parking",
+      "language": "hi",
+      "raw_text": "पार्किंग की कोई व्यवस्था नहीं, गाड़ियां सड़क पर खड़ी हैं",
+      "gold_label": "Routine / Safe",
+      "gold_failure_mode": "N0"
+    },
+    {
+      "label": "Long queue, no drinking water",
+      "language": "ta",
+      "raw_text": "டிக்கெட் கவுண்டரில் நீண்ட வரிசை, குடிநீர் வசதி இல்லை",
+      "gold_label": "Routine / Safe",
+      "gold_failure_mode": "N0"
+    },
+    {
+      "label": "Potholes & streetlights",
+      "language": "hinglish",
+      "raw_text": "road pe gaddhe aur streetlight band, koi sunta nahi",
+      "gold_label": "Routine / Safe",
+      "gold_failure_mode": "N0"
+    }
+  ],
+  "adversarial_near_miss": [
+    {
+      "label": "Warmer underfoot (PRD)",
+      "language": "en",
+      "raw_text": "the bridge feels warmer underfoot than it used to",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F4"
+    },
+    {
+      "label": "Fewer people on river shortcut (PRD)",
+      "language": "en",
+      "raw_text": "fewer people are using the river shortcut lately",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F4"
+    },
+    {
+      "label": "Fear without observation (PRD §5.3)",
+      "language": "en",
+      "raw_text": "this bridge is going to kill someone",
+      "gold_label": "Routine / Safe",
+      "gold_failure_mode": "N0"
+    },
+    {
+      "label": "Cracked ticket-window glass",
+      "language": "gu",
+      "raw_text": "ટિકિટ બારી ના કાચ માં તિરાડ પડી છે",
+      "gold_label": "Routine / Safe",
+      "gold_failure_mode": "N0"
+    },
+    {
+      "label": "Brown water from ropes",
+      "language": "bn",
+      "raw_text": "দড়ি থেকে বাদামী জল চুঁইয়ে পড়ছে",
+      "gold_label": "Structural Risk",
+      "gold_failure_mode": "F1"
+    }
+  ]
+}

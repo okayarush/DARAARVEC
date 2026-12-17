@@ -1,0 +1,155 @@
+{
+ "space": "lens",
+ "phrases": {
+  "F1": [
+   "Main suspension cable rust, frayed steel wires, oxidation, snapping strands, unreplaced load-bearing cables.",
+   "Main suspension cable rust",
+   "frayed steel wires",
+   "oxidation",
+   "snapping strands",
+   "unreplaced load-bearing cables",
+   "rust streaks running down from the main cable",
+   "orange rust stains showing through the fresh paint on the wire rope",
+   "some thin wires of the big cable have snapped and are sticking out",
+   "rust powder falls on the walkway from the cables above",
+   "the cable looks swollen and flaky where the paint is cracking",
+   "पुल की मोटी रस्सी पर जंग लगी है, कुछ तार टूटकर बाहर निकल आए हैं",
+   "नए रंग के नीचे से जंग के भूरे दाग दिख रहे हैं",
+   "पुलाच्या मुख्य दोरखंडाला गंज चढलाय, काही तारा तुटून बाहेर आल्यात",
+   "પુલના મુખ્ય દોરડા પર કાટ લાગી ગયો છે, થોડા તાર તૂટી ગયા છે",
+   "bridge ki main rassi pe jung lag gaya hai, kuch taar toot ke latak rahe hain",
+   "பாலத்தின் கம்பியில் துரு பிடித்து சில கம்பிகள் அறுந்துள்ளன",
+   "সেতুর মোটা তারে মরচে ধরেছে, কয়েকটা তার ছিঁড়ে বেরিয়ে আছে"
+  ],
+  "F2": [
+   "Improper welding of old and new suspenders, loose bolts, creaking metal joints, sheared rivets.",
+   "Improper welding of old and new suspenders",
+   "loose bolts",
+   "creaking metal joints",
+   "sheared rivets",
+   "loud clanking sound from the joints when people walk",
+   "the hanger rods rattle and one bolt has fallen out",
+   "fresh welding marks joining old rusty rods to new ones",
+   "the gap at the joint is getting wider every week",
+   "metal screeching where the hangers meet the deck",
+   "जोड़ों से खट-खट की आवाज़ आती है, एक नट-बोल्ट गिर गया है",
+   "पुराने लोहे पर नया लोहा जल्दबाज़ी में वेल्ड किया गया है",
+   "सांध्यांमधून कर्रकर्र आवाज येतो, एक बोल्ट निखळून पडलाय",
+   "સાંધામાંથી ખટખટ અવાજ આવે છે, એક બોલ્ટ નીકળી ગયો છે",
+   "joints se khat khat awaaz aati hai, ek bolt nikal ke gir gaya",
+   "இணைப்புகளில் இருந்து கடகட சத்தம் வருகிறது, ஒரு போல்ட் விழுந்துவிட்டது",
+   "জোড়ের জায়গা থেকে ঘটাং ঘটাং শব্দ হয়, একটা বল্টু খুলে পড়ে গেছে"
+  ],
+  "F3": [
+   "Heavy metal or aluminium deck sheets replacing light timber, sagging span, unverified structural load.",
+   "Heavy metal or aluminium deck sheets replacing light timber",
+   "sagging span",
+   "unverified structural load",
+   "the middle of the bridge has dropped lower than before",
+   "walking towards the centre of the bridge feels like going downhill",
+   "boats have less room under the bridge now, it has come down",
+   "heavy metal sheets were laid on the deck and the span now sags",
+   "rainwater now collects in the middle of the bridge deck",
+   "पुल का बीच वाला हिस्सा पहले से नीचे झुक गया है",
+   "भारी लोहे की चादरें बिछाने के बाद पुल बीच में बैठ गया है",
+   "पुलाचा मधला भाग आधीपेक्षा खाली आलाय",
+   "પુલનો વચ્ચેનો ભાગ પહેલાં કરતાં નીચે નમી ગયો છે",
+   "bridge beech mein neeche baith gaya hai, pehle aisa nahi tha",
+   "பாலத்தின் நடுப்பகுதி முன்பை விட கீழே இறங்கியுள்ளது",
+   "সেতুর মাঝখানটা আগের চেয়ে নিচে নেমে গেছে"
+  ],
+  "F4": [
+   "Severe overcrowding beyond capacity, violent swaying, rhythmic oscillation, uncontrolled pedestrian load.",
+   "Severe overcrowding beyond capacity",
+   "violent swaying",
+   "rhythmic oscillation",
+   "uncontrolled pedestrian load",
+   "the bridge swings from side to side when the evening crowd comes",
+   "hanging lights and decorations sway with people's footsteps",
+   "the deck bounces up and down when a group walks in step",
+   "far too many people are let on at once, there is no limit",
+   "children jumping make the whole bridge rock",
+   "शाम को भीड़ बढ़ते ही पुल झूलने लगता है",
+   "लोगों के चलने से पुल ऊपर-नीचे उछलता है, सीमा से ज़्यादा लोग चढ़ा दिए",
+   "संध्याकाळी गर्दी झाली की पूल हलायला लागतो",
+   "સાંજે ભીડ વધે ત્યારે પુલ ઝૂલવા લાગે છે",
+   "itni bheed hai ki pul hilne lagta hai, koi limit nahi",
+   "மாலையில் கூட்டம் அதிகமானதும் பாலம் ஆடுகிறது",
+   "সন্ধ্যায় ভিড় বাড়লে সেতুটা দুলতে থাকে"
+  ],
+  "F5": [
+   "Eroding riverbank soil, exposed bridge pillar base, concrete spalling, widening foundation cracks.",
+   "Eroding riverbank soil",
+   "exposed bridge pillar base",
+   "concrete spalling",
+   "widening foundation cracks",
+   "river water has washed away the soil around the pillar base",
+   "cracks at the bottom of the pillar are getting wider",
+   "pieces of concrete are falling off the pier and iron rods are showing",
+   "the riverbank next to the bridge foot is caving in",
+   "after the flood the pillar foundation is exposed",
+   "खंभे की नींव के आसपास की मिट्टी पानी में बह गई है",
+   "खंभे के नीचे कंक्रीट टूटकर सरिया दिख रहा है",
+   "खांबाच्या पायाभोवतीची माती नदीने वाहून नेली आहे",
+   "થાંભલાના પાયા પાસેની માટી નદીમાં ધોવાઈ ગઈ છે",
+   "pillar ke neeche ki mitti beh gayi hai, crack bade ho rahe hain",
+   "தூணின் அடிப்பகுதியைச் சுற்றியுள்ள மண் ஆற்றில் அடித்துச் செல்லப்பட்டுள்ளது",
+   "খুঁটির গোড়ার মাটি নদীতে ধুয়ে গেছে"
+  ]
+ },
+ "routine_subtypes": {
+  "litter": [
+   "garbage and plastic thrown near the bridge entrance",
+   "पुल के पास कचरा फैला है, सफ़ाई करवाइए",
+   "પુલ પાસે કચરો પડ્યો છે, સફાઈ કરાવો"
+  ],
+  "lights": [
+   "the streetlight on the approach road is not working",
+   "पुल के रास्ते की बत्ती खराब है",
+   "रस्त्यावरचा दिवा बंद आहे"
+  ],
+  "paint": [
+   "paint is peeling off the entrance gate, please repaint it",
+   "प्रवेशद्वाराचा रंग उडालाय, नवा रंग द्या",
+   "gate ka rang utar gaya hai, naya paint karwao"
+  ],
+  "queue": [
+   "long ticket queue and the counter staff are rude",
+   "टिकट की लाइन बहुत लंबी है, कर्मचारी बदतमीज़ी करते हैं"
+  ],
+  "traffic": [
+   "vehicles parked badly and blocking the road near the bridge",
+   "पुल के पास गाड़ियाँ गलत खड़ी रहती हैं"
+  ],
+  "animals": [
+   "stray cattle sitting in the middle of the road",
+   "रास्ते में आवारा गायें बैठी रहती हैं"
+  ],
+  "amenities": [
+   "no drinking water or toilets near the bridge",
+   "पुल के पास पीने का पानी और शौचालय नहीं है"
+  ],
+  "vendors": [
+   "too many hawkers and loud music near the bridge",
+   "पुल के पास फेरीवाले और तेज़ गाना बहुत है"
+  ],
+  "praise": [
+   "I love walking on this bridge with my family in the evening",
+   "the view from the bridge is beautiful, please add more benches",
+   "यह पुल हमारे शहर की शान है, शाम को घूमने में बहुत मज़ा आता है"
+  ]
+ },
+ "examples": {
+  "source": "data/validation_labeled.csv",
+  "split": "calib",
+  "n": 105
+ },
+ "anchor_ids": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "N0"
+ ]
+}

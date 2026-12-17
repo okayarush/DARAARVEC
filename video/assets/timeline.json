@@ -1,0 +1,128 @@
+{
+ "_doc": "Single source of timing (frames @30fps). Read by compositions/*.tsx and scripts/build_score.py so picture and sound stay locked.",
+ "fps": 30,
+ "total": 2330,
+ "acts": {
+  "tragedy": [
+   0,
+   270
+  ],
+  "reported": [
+   270,
+   870
+  ],
+  "reveal": [
+   870,
+   1250
+  ],
+  "product": [
+   1250,
+   1610
+  ],
+  "proof": [
+   1610,
+   1910
+  ],
+  "retro": [
+   1910,
+   2150
+  ],
+  "manifesto": [
+   2150,
+   2330
+  ]
+ },
+ "reveal": {
+  "lineStart": 874,
+  "lineEnd": 914,
+  "finalLine": 920,
+  "finalLine2": 946,
+  "silenceFrom": 1020,
+  "impact": 1026,
+  "tagline": 1070,
+  "platforms": 1128
+ },
+ "tragedy": {
+  "date": 40,
+  "place": 75,
+  "lost": 200,
+  "fracture": 160
+ },
+ "product": [
+  [
+   "lab_type",
+   1250
+  ],
+  [
+   "lab_map",
+   1295
+  ],
+  [
+   "lab_margin",
+   1330
+  ],
+  [
+   "lab_neigh",
+   1365
+  ],
+  [
+   "genealogy",
+   1400
+  ],
+  [
+   "fingerprint",
+   1484
+  ],
+  [
+   "inspection",
+   1562
+  ]
+ ],
+ "proof": {
+  "title": 1610,
+  "counters": [
+   1650,
+   1665,
+   1680,
+   1695
+  ],
+  "matrix": 1730,
+  "langs": 1745,
+  "insert": 1820
+ },
+ "retro": {
+  "replay": 1910,
+  "impl": 2060
+ },
+ "manifesto": {
+  "line1": 2156,
+  "line2": 2182,
+  "wordmark": 2230,
+  "tagline": 2258,
+  "black": 2320
+ },
+ "reported": {
+  "shot1": 270,
+  "token": 306,
+  "say1": 330,
+  "shot2": 390,
+  "acks": [
+   402,
+   414,
+   426
+  ],
+  "split": 468,
+  "say2": 456,
+  "shot3": 540,
+  "dayStart": 566,
+  "dayEnd": 672,
+  "say3a": 584,
+  "say3b": 626,
+  "shot4": 720,
+  "fragsIn": 834,
+  "say4a": 758,
+  "say4b": 780,
+  "sameAsset": 796,
+  "fade": 828
+ }
+}

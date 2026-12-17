@@ -1,0 +1,34 @@
+.drop {
+  position: relative; display: grid; place-items: center; align-content: center; min-height: 360px; cursor: pointer;
+  border: 1.5px dashed var(--paper-ink); background:
+    repeating-linear-gradient(-45deg, transparent 0 14px, rgba(26,24,22,.035) 14px 15px);
+  transition: all .25s var(--ease-out); text-align: center;
+}
+.drop:hover, .drop.over { border-color: var(--alert); background-color: rgba(255,75,0,.05); }
+.drop.over .display { color: var(--alert); }
+.drop-crosshair::before, .drop-crosshair::after { content: ""; position: absolute; background: var(--paper-ink); opacity: .25; }
+.drop-crosshair::before { left: 50%; top: 18px; bottom: 18px; width: 1px; }
+.drop-crosshair::after { top: 50%; left: 18px; right: 18px; height: 1px; }
+.drop > * { position: relative; z-index: 1; background: var(--concrete); padding: 0 14px; }
+
+.statusbar { display: flex; }
+.statusbar button { background: none; border: 0; border-right: 1px solid var(--line); color: var(--text); padding: 12px 14px; text-align: left; display: flex; flex-direction: column; gap: 2px; min-width: 110px; transition: background .2s; }
+.statusbar button:hover, .statusbar button.on { background: var(--graphite-2); }
+
+.sorter { position: relative; height: 640px; overflow: hidden; }
+.sorter .bar { position: absolute; left: 0; top: 34px; width: 340px; height: 4px; transform-origin: left center; transition: transform 1.6s cubic-bezier(.65,0,.25,1), background .6s, opacity 1s; }
+.sorter .lanes span { position: absolute; font-size: 10px; letter-spacing: .16em; color: var(--text-2); margin-top: 34px; }
+.sorter .scanline { position: absolute; left: 0; right: 0; height: 60px; top: 34px; background: linear-gradient(transparent, rgba(255,75,0,.18), transparent); animation: scanY 1.6s linear infinite; }
+@keyframes scanY { from { transform: translateY(0); } to { transform: translateY(440px); } }
+
+.assetstrip { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+.acard { background: var(--graphite); color: var(--text); padding: 14px; border-top: 3px solid var(--ok); position: relative; animation: pageIn .6s var(--ease-expo) both; }
+.acard.RED { border-top-color: var(--alert); background: linear-gradient(180deg, rgba(255,75,0,.10), transparent 60%), var(--graphite); }
+.acard.AMBER { border-top-color: var(--signal); }
+.acard .btn { padding: 6px 10px; font-size: 10px; }
+
+.tabs { display: flex; border-bottom: 1px solid var(--line); }
+.tabs button { background: none; border: 0; border-right: 1px solid var(--line); color: var(--text-2); padding: 11px 16px; font: 500 11px var(--mono); letter-spacing: .12em; text-transform: uppercase; display: flex; gap: 8px; align-items: center; }
+.tabs button span { color: var(--text-3); }
+.tabs button.on { color: var(--text); background: var(--graphite-2); box-shadow: inset 0 -2px 0 var(--alert); }
+.tabs button.on span { color: var(--alert); }

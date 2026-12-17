@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "description": "Static, hand-written inspection templates per failure mode. Written from general bridge-inspection practice (cf. IRC:SP:35, Guidelines for Inspection and Maintenance of Bridges). Not generated, and not a substitute for a structural engineer's inspection plan.",
+    "version": "1.0"
+  },
+  "F1": {
+    "title": "Main cable & wire condition",
+    "items": [
+      {"action": "Restrict access to the span until the main cables have been visually checked", "why": "Citizen evidence describes cable deterioration; corrosion under fresh paint is not visible from the deck."},
+      {"action": "Strip test patches of paint at cable bands and saddles; record section loss and pitting", "why": "Reports of rust bleeding through paint or orange run-off point to corrosion hidden under coating."},
+      {"action": "Count broken or kinked wires per strand at anchorages and the lowest cable points", "why": "Wire breaks concentrate where water collects; one broken wire per strand changes the remaining capacity."},
+      {"action": "Inspect anchorage chambers for water ingress and wire corrosion", "why": "Anchorages are the hidden end of the load path and the usual place for undetected section loss."}
+    ]
+  },
+  "F2": {
+    "title": "Suspenders, joints & connections",
+    "items": [
+      {"action": "Inspect each suspender-to-cable and suspender-to-deck connection; flag any old-to-new welded splices", "why": "Reports describe new metal joined to old or joints moving; welds on corroded stock are a known weak detail."},
+      {"action": "Check bolts and rivets for looseness, missing fasteners and shear marks; record locations", "why": "Ticking or knocking under load and fasteners falling into the river indicate slip at connections."},
+      {"action": "Compare hanger tension by tap or deflection test; note any hanger visibly slack or moving alone", "why": "A single hanger moving while others hold indicates a failed connection carrying no load."},
+      {"action": "Request dye-penetrant or MPI testing on suspect welds", "why": "Visual inspection cannot reveal fatigue cracking at weld toes."}
+    ]
+  },
+  "F3": {
+    "title": "Deck dead load & sag",
+    "items": [
+      {"action": "Obtain the renovation record: deck material, unit weight and whether the cable design was rechecked", "why": "Reports describe heavy new decking; any added dead load uses up the cable's reserve capacity."},
+      {"action": "Survey the deck profile (levels at the ends, quarter points and mid-span) and compare with the design camber", "why": "Reports of a downhill feel toward mid-span or a lower clearance for boats suggest sag."},
+      {"action": "Do not reopen until a load test or a desk check of dead plus live load has been signed off", "why": "Dead-load increases are invisible to users until the cable is near capacity."}
+    ]
+  },
+  "F4": {
+    "title": "Crowd loading & dynamic response",
+    "items": [
+      {"action": "Impose and enforce a headcount limit at the gate based on the design live load", "why": "Reports describe unlimited ticketing and crowds well beyond typical use."},
+      {"action": "Measure deck acceleration under controlled pedestrian loading (a phone accelerometer is enough for screening)", "why": "Reports of swaying, bouncing, shaking video or dizziness indicate a lively deck."},
+      {"action": "Prevent synchronised crowd movement (stopping, jumping, walking in step) through marshalling", "why": "Lock-in of lateral sway grows with crowd density; managing the crowd is the immediate control."},
+      {"action": "Review the gate CCTV or ticket counts against the times of the reports", "why": "Ties the citizen observations to actual load levels."}
+    ]
+  },
+  "F5": {
+    "title": "Foundation, pier & bank scour",
+    "items": [
+      {"action": "Inspect pier and tower bases at low water; record exposed footing, undermining and missing masonry", "why": "Reports describe fragments in the river, erosion near the tower, or the ground sinking."},
+      {"action": "Survey bank levels and slope movement near the abutments; set up crack and tilt monitoring", "why": "Leaning trees, a sinking footpath or doors that now jam indicate ground movement or settlement."},
+      {"action": "Commission an underwater or sounding survey for scour depth around piers", "why": "Scour is hidden below the waterline and grows during floods."}
+    ]
+  }
+}

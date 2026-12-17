@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/pages/command.css"
+        ],
+        "createdAt": "2026-12-17T04:57:39.142Z",
+        "reason": "agent triage: L51 is a 1px neutral divider between KPI cells (cc-kpi + cc-kpi::before), copied from the user's reference comp, not a coloured accent tab"
+      }
+    ]
+  }
+}

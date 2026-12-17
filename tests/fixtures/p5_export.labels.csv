@@ -1,0 +1,21 @@
+token_id,gold_label,gold_failure_mode,language,tier,duplicate_group,split
+GJ-2022-10852,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-11022,Routine / Safe,N0,en,clear_noise,,test
+GJ-2022-11762,Routine / Safe,N0,mr,clear_noise,,test
+GJ-2022-12214,Routine / Safe,N0,hi,clear_noise,,test
+GJ-2022-14083,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-15313,Routine / Safe,N0,hinglish,adversarial_near_miss,,test
+GJ-2022-16018,Routine / Safe,N0,hinglish,clear_noise,,test
+GJ-2022-16187,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-17210,Routine / Safe,N0,mr,clear_noise,,test
+GJ-2022-17497,Routine / Safe,N0,gu,clear_noise,,test
+GJ-2022-20591,Structural Risk,F5,hi,clear_failure,DG05,test
+GJ-2022-22985,Routine / Safe,N0,gu,clear_noise,DG06,test
+GJ-2022-23135,Structural Risk,F4,hinglish,clear_failure,DG04,test
+GJ-2022-31227,Structural Risk,F2,hi,clear_failure,DG02,test
+GJ-2022-34613,Structural Risk,F5,gu,clear_failure,DG05,test
+GJ-2022-35108,Structural Risk,F2,mr,clear_failure,DG02,test
+GJ-2022-41721,Structural Risk,F4,en,clear_failure,DG04,test
+GJ-2022-55355,Structural Risk,F2,gu,clear_failure,DG02,test
+GJ-2022-64335,Structural Risk,F4,gu,clear_failure,DG04,test
+GJ-2022-88658,Routine / Safe,N0,hi,clear_noise,DG06,test

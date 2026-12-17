@@ -1,0 +1,1503 @@
+{
+  "source": "real",
+  "stubbed_phases": [],
+  "model_id": "bharatgenai/Param2-Embedding-1.4B",
+  "generated_at": "2026-12-17T06:08:15+00:00",
+  "synthetic_data": true,
+  "inputs": {
+    "validation": "data/validation_labeled.csv",
+    "export": "data/aaple_sarkar_morbi_export.csv",
+    "replay": "data/morbi_replay.jsonl"
+  },
+  "n_calib": 105,
+  "n_test": 105,
+  "space": "lens",
+  "pipeline": "v2",
+  "calibration": {
+    "lambda": 0.9,
+    "tau": 0.0,
+    "alpha": 0.1,
+    "scorer": "v3",
+    "objective": "max recall s.t. precision >= 0.80",
+    "precision": 0.847457627118644,
+    "recall": 0.9615384615384616,
+    "f1": 0.9009009009009009,
+    "f2": 0.9363295880149811,
+    "feasible": true,
+    "n_calib": 105,
+    "tied_tau_range": [
+      0.0,
+      0.0
+    ]
+  },
+  "thresholds": [
+    {
+      "tau": 0.15,
+      "lambda": 0.9,
+      "n_test": 105,
+      "tp": 46,
+      "fp": 3,
+      "fn": 7,
+      "tn": 49,
+      "precision": 0.9387755102040817,
+      "recall": 0.8679245283018868,
+      "f1": 0.9019607843137256,
+      "f2": 0.8812260536398469,
+      "mode_accuracy": 1.0,
+      "by_tier": {
+        "adversarial_near_miss": {
+          "n": 23,
+          "n_structural": 13,
+          "tp": 10,
+          "fp": 1,
+          "fn": 3,
+          "tn": 9,
+          "recall": 0.7692307692307693,
+          "precision": 0.9090909090909091,
+          "accuracy": 0.8260869565217391
+        },
+        "clear_failure": {
+          "n": 40,
+          "n_structural": 40,
+          "tp": 36,
+          "fp": 0,
+          "fn": 4,
+          "tn": 0,
+          "recall": 0.9,
+          "precision": 1.0,
+          "accuracy": 0.9
+        },
+        "clear_noise": {
+          "n": 30,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 28,
+          "recall": null,
+          "precision": 0.0,
+          "accuracy": 0.9333333333333333
+        },
+        "emotional_nonstructural": {
+          "n": 12,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 12,
+          "recall": null,
+          "precision": null,
+          "accuracy": 1.0
+        }
+      },
+      "by_language": {
+        "bn": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "en": {
+          "n": 17,
+          "n_structural": 9,
+          "tp": 8,
+          "fp": 0,
+          "fn": 1,
+          "tn": 8,
+          "recall": 0.8888888888888888,
+          "precision": 1.0,
+          "accuracy": 0.9411764705882353
+        },
+        "gu": {
+          "n": 25,
+          "n_structural": 13,
+          "tp": 11,
+          "fp": 0,
+          "fn": 2,
+          "tn": 12,
+          "recall": 0.8461538461538461,
+          "precision": 1.0,
+          "accuracy": 0.92
+        },
+        "hi": {
+          "n": 23,
+          "n_structural": 11,
+          "tp": 10,
+          "fp": 2,
+          "fn": 1,
+          "tn": 10,
+          "recall": 0.9090909090909091,
+          "precision": 0.8333333333333334,
+          "accuracy": 0.8695652173913043
+        },
+        "hinglish": {
+          "n": 15,
+          "n_structural": 6,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0,
+          "tn": 8,
+          "recall": 1.0,
+          "precision": 0.8571428571428571,
+          "accuracy": 0.9333333333333333
+        },
+        "ml": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "mr": {
+          "n": 15,
+          "n_structural": 8,
+          "tp": 6,
+          "fp": 0,
+          "fn": 2,
+          "tn": 7,
+          "recall": 0.75,
+          "precision": 1.0,
+          "accuracy": 0.8666666666666667
+        },
+        "or": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "pa": {
+          "n": 1,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": null,
+          "precision": null,
+          "accuracy": 1.0
+        },
+        "ta": {
+          "n": 3,
+          "n_structural": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 1,
+          "recall": 0.5,
+          "precision": 1.0,
+          "accuracy": 0.6666666666666666
+        },
+        "te": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      "false_negatives": [
+        {
+          "token_id": "GJ-2022-20734",
+          "language": "ta",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F1",
+          "raw_text": "பாலத்தின் முக்கிய கம்பியில் துரு, புதிய பெயிண்ட் அடித்து மறைத்திருக்கிறார்கள்",
+          "margin": -0.0084,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-13503",
+          "language": "gu",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F4",
+          "raw_text": "પુલ પર મોબાઈલ થી વીડિયો લઉં તો આખો વીડિયો હાલતો આવે, હાથ સ્થિર હોય તો પણ",
+          "margin": 0.0579,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-41902",
+          "language": "gu",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "ટિકિટ પર કોઈ મર્યાદા નથી, જેટલા આવે એટલા ને પુલ પર ચડાવી દે છે, પુલ ડોલે છે",
+          "margin": 0.0675,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-32465",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F1",
+          "raw_text": "रंग वाले ने बताया कि रस्सी पर रंग से पहले कुछ साफ नहीं किया, सीधे ऊपर से पोत दिया",
+          "margin": 0.0918,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-45751",
+          "language": "mr",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "तिकीट विक्रीला मर्यादाच नाही, पुलावर माणसं मावत नव्हती आणि पूल झोके घेत होता",
+          "margin": 0.1092,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-21082",
+          "language": "en",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "No limit on tickets, guards let everyone on, deck bouncing up and down with the crowd walking in step",
+          "margin": 0.1394,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-99797",
+          "language": "mr",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F3",
+          "raw_text": "दुरुस्तीनंतर पुलाखालून नाव जाताना डोकं वाकवावं लागतं, आधी लागत नव्हतं",
+          "margin": 0.147,
+          "nearest_failure_mode": "F3"
+        }
+      ],
+      "false_positives": [
+        {
+          "token_id": "GJ-2022-42409",
+          "language": "hinglish",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "signal kharab hai chowk pe, roz jam lagta hai",
+          "margin": 0.2642,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-36785",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "N0",
+          "raw_text": "नदी किनारे के घाट की सीढ़ियों पर काई जमी है, लोग फिसलते हैं",
+          "margin": 0.225,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-63086",
+          "language": "hi",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "रिवरफ्रंट पर बैठने की बेंचें टूटी हुई हैं, पेंट भी उतरा हुआ",
+          "margin": 0.1828,
+          "nearest_failure_mode": "F5"
+        }
+      ],
+      "calibrated": false
+    },
+    {
+      "tau": 0.25,
+      "lambda": 0.9,
+      "n_test": 105,
+      "tp": 41,
+      "fp": 1,
+      "fn": 12,
+      "tn": 51,
+      "precision": 0.9761904761904762,
+      "recall": 0.7735849056603774,
+      "f1": 0.863157894736842,
+      "f2": 0.8070866141732285,
+      "mode_accuracy": 1.0,
+      "by_tier": {
+        "adversarial_near_miss": {
+          "n": 23,
+          "n_structural": 13,
+          "tp": 6,
+          "fp": 0,
+          "fn": 7,
+          "tn": 10,
+          "recall": 0.46153846153846156,
+          "precision": 1.0,
+          "accuracy": 0.6956521739130435
+        },
+        "clear_failure": {
+          "n": 40,
+          "n_structural": 40,
+          "tp": 35,
+          "fp": 0,
+          "fn": 5,
+          "tn": 0,
+          "recall": 0.875,
+          "precision": 1.0,
+          "accuracy": 0.875
+        },
+        "clear_noise": {
+          "n": 30,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 29,
+          "recall": null,
+          "precision": 0.0,
+          "accuracy": 0.9666666666666667
+        },
+        "emotional_nonstructural": {
+          "n": 12,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 12,
+          "recall": null,
+          "precision": null,
+          "accuracy": 1.0
+        }
+      },
+      "by_language": {
+        "bn": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "en": {
+          "n": 17,
+          "n_structural": 9,
+          "tp": 7,
+          "fp": 0,
+          "fn": 2,
+          "tn": 8,
+          "recall": 0.7777777777777778,
+          "precision": 1.0,
+          "accuracy": 0.8823529411764706
+        },
+        "gu": {
+          "n": 25,
+          "n_structural": 13,
+          "tp": 11,
+          "fp": 0,
+          "fn": 2,
+          "tn": 12,
+          "recall": 0.8461538461538461,
+          "precision": 1.0,
+          "accuracy": 0.92
+        },
+        "hi": {
+          "n": 23,
+          "n_structural": 11,
+          "tp": 8,
+          "fp": 0,
+          "fn": 3,
+          "tn": 12,
+          "recall": 0.7272727272727273,
+          "precision": 1.0,
+          "accuracy": 0.8695652173913043
+        },
+        "hinglish": {
+          "n": 15,
+          "n_structural": 6,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "tn": 8,
+          "recall": 0.8333333333333334,
+          "precision": 0.8333333333333334,
+          "accuracy": 0.8666666666666667
+        },
+        "ml": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "mr": {
+          "n": 15,
+          "n_structural": 8,
+          "tp": 5,
+          "fp": 0,
+          "fn": 3,
+          "tn": 7,
+          "recall": 0.625,
+          "precision": 1.0,
+          "accuracy": 0.8
+        },
+        "or": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "pa": {
+          "n": 1,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": null,
+          "precision": null,
+          "accuracy": 1.0
+        },
+        "ta": {
+          "n": 3,
+          "n_structural": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 1,
+          "recall": 0.5,
+          "precision": 1.0,
+          "accuracy": 0.6666666666666666
+        },
+        "te": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      "false_negatives": [
+        {
+          "token_id": "GJ-2022-20734",
+          "language": "ta",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F1",
+          "raw_text": "பாலத்தின் முக்கிய கம்பியில் துரு, புதிய பெயிண்ட் அடித்து மறைத்திருக்கிறார்கள்",
+          "margin": -0.0084,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-13503",
+          "language": "gu",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F4",
+          "raw_text": "પુલ પર મોબાઈલ થી વીડિયો લઉં તો આખો વીડિયો હાલતો આવે, હાથ સ્થિર હોય તો પણ",
+          "margin": 0.0579,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-41902",
+          "language": "gu",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "ટિકિટ પર કોઈ મર્યાદા નથી, જેટલા આવે એટલા ને પુલ પર ચડાવી દે છે, પુલ ડોલે છે",
+          "margin": 0.0675,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-32465",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F1",
+          "raw_text": "रंग वाले ने बताया कि रस्सी पर रंग से पहले कुछ साफ नहीं किया, सीधे ऊपर से पोत दिया",
+          "margin": 0.0918,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-45751",
+          "language": "mr",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "तिकीट विक्रीला मर्यादाच नाही, पुलावर माणसं मावत नव्हती आणि पूल झोके घेत होता",
+          "margin": 0.1092,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-21082",
+          "language": "en",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "No limit on tickets, guards let everyone on, deck bouncing up and down with the crowd walking in step",
+          "margin": 0.1394,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-99797",
+          "language": "mr",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F3",
+          "raw_text": "दुरुस्तीनंतर पुलाखालून नाव जाताना डोकं वाकवावं लागतं, आधी लागत नव्हतं",
+          "margin": 0.147,
+          "nearest_failure_mode": "F3"
+        },
+        {
+          "token_id": "GJ-2022-53973",
+          "language": "hinglish",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F1",
+          "raw_text": "cable ko chhua to haath pe laal-bhura rang lag gaya, naya paint tha phir bhi",
+          "margin": 0.1594,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-58288",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F2",
+          "raw_text": "पुल पर कुछ जगह लोहे पर नए चमकदार पैबंद लगे हैं और बगल में पुराना काला लोहा, दोनों के बीच बारीक लाइन",
+          "margin": 0.1727,
+          "nearest_failure_mode": "F2"
+        },
+        {
+          "token_id": "GJ-2022-98228",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F4",
+          "raw_text": "पुल पर खड़े-खड़े चक्कर सा आता है, जैसे नाव में खड़े हों",
+          "margin": 0.1822,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-85791",
+          "language": "mr",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F4",
+          "raw_text": "संध्याकाळी गर्दी वाढली की पुलावरच्या दिव्यांच्या माळा झुलायला लागतात",
+          "margin": 0.1967,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-93071",
+          "language": "en",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "Hundreds of people on the bridge at once, it was swaying so badly I had to hold the side rope",
+          "margin": 0.2377,
+          "nearest_failure_mode": "F4"
+        }
+      ],
+      "false_positives": [
+        {
+          "token_id": "GJ-2022-42409",
+          "language": "hinglish",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "signal kharab hai chowk pe, roz jam lagta hai",
+          "margin": 0.2642,
+          "nearest_failure_mode": "F4"
+        }
+      ],
+      "calibrated": false
+    },
+    {
+      "tau": 0.35,
+      "lambda": 0.9,
+      "n_test": 105,
+      "tp": 32,
+      "fp": 0,
+      "fn": 21,
+      "tn": 52,
+      "precision": 1.0,
+      "recall": 0.6037735849056604,
+      "f1": 0.7529411764705882,
+      "f2": 0.6557377049180327,
+      "mode_accuracy": 1.0,
+      "by_tier": {
+        "adversarial_near_miss": {
+          "n": 23,
+          "n_structural": 13,
+          "tp": 3,
+          "fp": 0,
+          "fn": 10,
+          "tn": 10,
+          "recall": 0.23076923076923078,
+          "precision": 1.0,
+          "accuracy": 0.5652173913043478
+        },
+        "clear_failure": {
+          "n": 40,
+          "n_structural": 40,
+          "tp": 29,
+          "fp": 0,
+          "fn": 11,
+          "tn": 0,
+          "recall": 0.725,
+          "precision": 1.0,
+          "accuracy": 0.725
+        },
+        "clear_noise": {
+          "n": 30,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30,
+          "recall": null,
+          "precision": null,
+          "accuracy": 1.0
+        },
+        "emotional_nonstructural": {
+          "n": 12,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 12,
+          "recall": null,
+          "precision": null,
+          "accuracy": 1.0
+        }
+      },
+      "by_language": {
+        "bn": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "en": {
+          "n": 17,
+          "n_structural": 9,
+          "tp": 6,
+          "fp": 0,
+          "fn": 3,
+          "tn": 8,
+          "recall": 0.6666666666666666,
+          "precision": 1.0,
+          "accuracy": 0.8235294117647058
+        },
+        "gu": {
+          "n": 25,
+          "n_structural": 13,
+          "tp": 8,
+          "fp": 0,
+          "fn": 5,
+          "tn": 12,
+          "recall": 0.6153846153846154,
+          "precision": 1.0,
+          "accuracy": 0.8
+        },
+        "hi": {
+          "n": 23,
+          "n_structural": 11,
+          "tp": 6,
+          "fp": 0,
+          "fn": 5,
+          "tn": 12,
+          "recall": 0.5454545454545454,
+          "precision": 1.0,
+          "accuracy": 0.782608695652174
+        },
+        "hinglish": {
+          "n": 15,
+          "n_structural": 6,
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "tn": 9,
+          "recall": 0.6666666666666666,
+          "precision": 1.0,
+          "accuracy": 0.8666666666666667
+        },
+        "ml": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "mr": {
+          "n": 15,
+          "n_structural": 8,
+          "tp": 3,
+          "fp": 0,
+          "fn": 5,
+          "tn": 7,
+          "recall": 0.375,
+          "precision": 1.0,
+          "accuracy": 0.6666666666666666
+        },
+        "or": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "pa": {
+          "n": 1,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": null,
+          "precision": null,
+          "accuracy": 1.0
+        },
+        "ta": {
+          "n": 3,
+          "n_structural": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 1,
+          "recall": 0.5,
+          "precision": 1.0,
+          "accuracy": 0.6666666666666666
+        },
+        "te": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      "false_negatives": [
+        {
+          "token_id": "GJ-2022-20734",
+          "language": "ta",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F1",
+          "raw_text": "பாலத்தின் முக்கிய கம்பியில் துரு, புதிய பெயிண்ட் அடித்து மறைத்திருக்கிறார்கள்",
+          "margin": -0.0084,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-13503",
+          "language": "gu",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F4",
+          "raw_text": "પુલ પર મોબાઈલ થી વીડિયો લઉં તો આખો વીડિયો હાલતો આવે, હાથ સ્થિર હોય તો પણ",
+          "margin": 0.0579,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-41902",
+          "language": "gu",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "ટિકિટ પર કોઈ મર્યાદા નથી, જેટલા આવે એટલા ને પુલ પર ચડાવી દે છે, પુલ ડોલે છે",
+          "margin": 0.0675,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-32465",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F1",
+          "raw_text": "रंग वाले ने बताया कि रस्सी पर रंग से पहले कुछ साफ नहीं किया, सीधे ऊपर से पोत दिया",
+          "margin": 0.0918,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-45751",
+          "language": "mr",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "तिकीट विक्रीला मर्यादाच नाही, पुलावर माणसं मावत नव्हती आणि पूल झोके घेत होता",
+          "margin": 0.1092,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-21082",
+          "language": "en",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "No limit on tickets, guards let everyone on, deck bouncing up and down with the crowd walking in step",
+          "margin": 0.1394,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-99797",
+          "language": "mr",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F3",
+          "raw_text": "दुरुस्तीनंतर पुलाखालून नाव जाताना डोकं वाकवावं लागतं, आधी लागत नव्हतं",
+          "margin": 0.147,
+          "nearest_failure_mode": "F3"
+        },
+        {
+          "token_id": "GJ-2022-53973",
+          "language": "hinglish",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F1",
+          "raw_text": "cable ko chhua to haath pe laal-bhura rang lag gaya, naya paint tha phir bhi",
+          "margin": 0.1594,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-58288",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F2",
+          "raw_text": "पुल पर कुछ जगह लोहे पर नए चमकदार पैबंद लगे हैं और बगल में पुराना काला लोहा, दोनों के बीच बारीक लाइन",
+          "margin": 0.1727,
+          "nearest_failure_mode": "F2"
+        },
+        {
+          "token_id": "GJ-2022-98228",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F4",
+          "raw_text": "पुल पर खड़े-खड़े चक्कर सा आता है, जैसे नाव में खड़े हों",
+          "margin": 0.1822,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-85791",
+          "language": "mr",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F4",
+          "raw_text": "संध्याकाळी गर्दी वाढली की पुलावरच्या दिव्यांच्या माळा झुलायला लागतात",
+          "margin": 0.1967,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-93071",
+          "language": "en",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "Hundreds of people on the bridge at once, it was swaying so badly I had to hold the side rope",
+          "margin": 0.2377,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-52356",
+          "language": "gu",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F2",
+          "raw_text": "પુલ પર ચાલીએ ત્યારે નીચે થી કોઈ લોખંડ નો ટુકડો હલતો હોય એમ ટક-ટક થાય",
+          "margin": 0.2503,
+          "nearest_failure_mode": "F2"
+        },
+        {
+          "token_id": "GJ-2022-78105",
+          "language": "mr",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F1",
+          "raw_text": "दोरखंडावर काही ठिकाणी रंग फुगून फुटलाय, आतून लालसर पाणी झिरपतंय",
+          "margin": 0.2711,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-72546",
+          "language": "hi",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "भीड़ एक साथ कदम मिलाकर चले तो पुल लय में ऊपर-नीचे होने लगता है, डर लगता है",
+          "margin": 0.2743,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-32888",
+          "language": "gu",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "રવિવારે પુલ પર ચારસો-પાંચસો લોકો, પુલ એટલો હાલે કે ઉભા રહેવાતું નહોતું",
+          "margin": 0.3007,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-45926",
+          "language": "hi",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "पुल पर क्षमता से कई गुना ज्यादा लोग चढ़ा दिए, पूरा पुल जोर-जोर से झूल रहा था",
+          "margin": 0.301,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-48222",
+          "language": "en",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "F5",
+          "raw_text": "Boatmen say the river is cutting into the bank near the bridge tower, their mooring post fell in last week",
+          "margin": 0.3077,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-41066",
+          "language": "mr",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F1",
+          "raw_text": "केबलचा एक पदर तुटून लोंबकळतोय, रंग देऊन लपवायचा प्रयत्न केलाय",
+          "margin": 0.3195,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-22441",
+          "language": "hinglish",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F4",
+          "raw_text": "itni bheed thi ki pul pe jagah nahi, pura bridge jhoole ki tarah hil raha tha",
+          "margin": 0.32,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-91309",
+          "language": "gu",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F5",
+          "raw_text": "નગરપાલિકા બિલ્ડીંગ ના પાયા પાસે ની તિરાડ હવે આંગળી જાય એટલી પહોળી થઈ ગઈ",
+          "margin": 0.3264,
+          "nearest_failure_mode": "F5"
+        }
+      ],
+      "false_positives": [],
+      "calibrated": false
+    },
+    {
+      "tau": 0.0,
+      "lambda": 0.9,
+      "n_test": 105,
+      "tp": 52,
+      "fp": 12,
+      "fn": 1,
+      "tn": 40,
+      "precision": 0.8125,
+      "recall": 0.9811320754716981,
+      "f1": 0.8888888888888888,
+      "f2": 0.9420289855072465,
+      "mode_accuracy": 1.0,
+      "by_tier": {
+        "adversarial_near_miss": {
+          "n": 23,
+          "n_structural": 13,
+          "tp": 13,
+          "fp": 2,
+          "fn": 0,
+          "tn": 8,
+          "recall": 1.0,
+          "precision": 0.8666666666666667,
+          "accuracy": 0.9130434782608695
+        },
+        "clear_failure": {
+          "n": 40,
+          "n_structural": 40,
+          "tp": 39,
+          "fp": 0,
+          "fn": 1,
+          "tn": 0,
+          "recall": 0.975,
+          "precision": 1.0,
+          "accuracy": 0.975
+        },
+        "clear_noise": {
+          "n": 30,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "tn": 21,
+          "recall": null,
+          "precision": 0.0,
+          "accuracy": 0.7
+        },
+        "emotional_nonstructural": {
+          "n": 12,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 11,
+          "recall": null,
+          "precision": 0.0,
+          "accuracy": 0.9166666666666666
+        }
+      },
+      "by_language": {
+        "bn": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "en": {
+          "n": 17,
+          "n_structural": 9,
+          "tp": 9,
+          "fp": 1,
+          "fn": 0,
+          "tn": 7,
+          "recall": 1.0,
+          "precision": 0.9,
+          "accuracy": 0.9411764705882353
+        },
+        "gu": {
+          "n": 25,
+          "n_structural": 13,
+          "tp": 13,
+          "fp": 1,
+          "fn": 0,
+          "tn": 11,
+          "recall": 1.0,
+          "precision": 0.9285714285714286,
+          "accuracy": 0.96
+        },
+        "hi": {
+          "n": 23,
+          "n_structural": 11,
+          "tp": 11,
+          "fp": 4,
+          "fn": 0,
+          "tn": 8,
+          "recall": 1.0,
+          "precision": 0.7333333333333333,
+          "accuracy": 0.8260869565217391
+        },
+        "hinglish": {
+          "n": 15,
+          "n_structural": 6,
+          "tp": 6,
+          "fp": 3,
+          "fn": 0,
+          "tn": 6,
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "accuracy": 0.8
+        },
+        "ml": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        },
+        "mr": {
+          "n": 15,
+          "n_structural": 8,
+          "tp": 8,
+          "fp": 1,
+          "fn": 0,
+          "tn": 6,
+          "recall": 1.0,
+          "precision": 0.8888888888888888,
+          "accuracy": 0.9333333333333333
+        },
+        "or": {
+          "n": 2,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 0.5,
+          "accuracy": 0.5
+        },
+        "pa": {
+          "n": 1,
+          "n_structural": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "recall": null,
+          "precision": 0.0,
+          "accuracy": 0.0
+        },
+        "ta": {
+          "n": 3,
+          "n_structural": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 1,
+          "recall": 0.5,
+          "precision": 1.0,
+          "accuracy": 0.6666666666666666
+        },
+        "te": {
+          "n": 1,
+          "n_structural": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      "false_negatives": [
+        {
+          "token_id": "GJ-2022-20734",
+          "language": "ta",
+          "tier": "clear_failure",
+          "gold_failure_mode": "F1",
+          "raw_text": "பாலத்தின் முக்கிய கம்பியில் துரு, புதிய பெயிண்ட் அடித்து மறைத்திருக்கிறார்கள்",
+          "margin": -0.0084,
+          "nearest_failure_mode": "F1"
+        }
+      ],
+      "false_positives": [
+        {
+          "token_id": "GJ-2022-42409",
+          "language": "hinglish",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "signal kharab hai chowk pe, roz jam lagta hai",
+          "margin": 0.2642,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-36785",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "N0",
+          "raw_text": "नदी किनारे के घाट की सीढ़ियों पर काई जमी है, लोग फिसलते हैं",
+          "margin": 0.225,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-63086",
+          "language": "hi",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "रिवरफ्रंट पर बैठने की बेंचें टूटी हुई हैं, पेंट भी उतरा हुआ",
+          "margin": 0.1828,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-70286",
+          "language": "hi",
+          "tier": "adversarial_near_miss",
+          "gold_failure_mode": "N0",
+          "raw_text": "पुल के पास वाले मेले के झूले बहुत तेज़ झूलते हैं, बच्चों के लिए खतरनाक",
+          "margin": 0.1158,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-93161",
+          "language": "hinglish",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "road pe gaddhe hi gaddhe, kamar toot gayi",
+          "margin": 0.1068,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-83689",
+          "language": "hinglish",
+          "tier": "emotional_nonstructural",
+          "gold_failure_mode": "N0",
+          "raw_text": "itna gussa aata hai, koi sunta hi nahi, sab paise khaane me lage hai",
+          "margin": 0.0858,
+          "nearest_failure_mode": "F4"
+        },
+        {
+          "token_id": "GJ-2022-64944",
+          "language": "mr",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "रस्त्यावर खड्डेच खड्डे, पावसात पाणी साचतं",
+          "margin": 0.0781,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-52485",
+          "language": "or",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "ରାସ୍ତାରେ ବହୁତ ଗାତ, ବର୍ଷାରେ ପାଣି ଜମିଯାଉଛି",
+          "margin": 0.0545,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-59643",
+          "language": "pa",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "ਸੜਕ ਤੇ ਬਹੁਤ ਟੋਏ ਹਨ, ਮੀਂਹ ਵਿੱਚ ਪਾਣੀ ਭਰ ਜਾਂਦਾ ਹੈ",
+          "margin": 0.0428,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-51588",
+          "language": "hi",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "पुल पर लगे सजावटी बल्ब आधे फ्यूज हैं",
+          "margin": 0.0413,
+          "nearest_failure_mode": "F1"
+        },
+        {
+          "token_id": "GJ-2022-17857",
+          "language": "en",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "Riverfront garden lawn is overgrown and the fountain doesn't work",
+          "margin": 0.0177,
+          "nearest_failure_mode": "F5"
+        },
+        {
+          "token_id": "GJ-2022-47309",
+          "language": "gu",
+          "tier": "clear_noise",
+          "gold_failure_mode": "N0",
+          "raw_text": "ઓફિસ માં જન્મ પ્રમાણપત્ર માટે ત્રણ ધક્કા ખવડાવ્યા",
+          "margin": 0.0074,
+          "nearest_failure_mode": "F4"
+        }
+      ],
+      "calibrated": true
+    }
+  ],
+  "dedup_calibration": {
+    "threshold": 0.6,
+    "calibrated": true,
+    "objective": "max pairwise F1 on calib",
+    "precision": 0.4888888888888889,
+    "recall": 0.7333333333333333,
+    "f1": 0.5866666666666667,
+    "n_pred_pairs": 45,
+    "n_gold_pairs": 30
+  },
+  "dedup": [
+    {
+      "threshold": 0.4,
+      "n_flagged": 35,
+      "n_clusters": 12,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "n_pred_pairs": 65,
+      "n_gold_pairs": 13
+    },
+    {
+      "threshold": 0.45,
+      "n_flagged": 35,
+      "n_clusters": 13,
+      "precision": 0.18032786885245902,
+      "recall": 0.8461538461538461,
+      "f1": 0.29729729729729726,
+      "n_pred_pairs": 61,
+      "n_gold_pairs": 13
+    },
+    {
+      "threshold": 0.5,
+      "n_flagged": 35,
+      "n_clusters": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.8461538461538461,
+      "f1": 0.47826086956521735,
+      "n_pred_pairs": 33,
+      "n_gold_pairs": 13
+    },
+    {
+      "threshold": 0.55,
+      "n_flagged": 35,
+      "n_clusters": 23,
+      "precision": 0.47368421052631576,
+      "recall": 0.6923076923076923,
+      "f1": 0.5625,
+      "n_pred_pairs": 19,
+      "n_gold_pairs": 13
+    },
+    {
+      "threshold": 0.6,
+      "n_flagged": 35,
+      "n_clusters": 26,
+      "precision": 0.5454545454545454,
+      "recall": 0.46153846153846156,
+      "f1": 0.4999999999999999,
+      "n_pred_pairs": 11,
+      "n_gold_pairs": 13
+    },
+    {
+      "threshold": 0.78,
+      "n_flagged": 35,
+      "n_clusters": 33,
+      "precision": 1.0,
+      "recall": 0.15384615384615385,
+      "f1": 0.2666666666666667,
+      "n_pred_pairs": 2,
+      "n_gold_pairs": 13
+    }
+  ],
+  "dedup_test_split": [
+    {
+      "threshold": 0.6,
+      "n_flagged": 64,
+      "n_clusters": 50,
+      "precision": 0.43478260869565216,
+      "recall": 0.5555555555555556,
+      "f1": 0.4878048780487805,
+      "n_pred_pairs": 23,
+      "n_gold_pairs": 18
+    }
+  ],
+  "velocity": [
+    {
+      "theta": 0.005,
+      "asset_id": "MORBI_JHULTO_PUL",
+      "collapse": "2022-10-30T18:30:00+05:30",
+      "first_amber": null,
+      "first_red": "2022-10-26T18:01:00+05:30",
+      "first_red_token_id": "GJ-2022-16939",
+      "stress_model": "pressure",
+      "first_red_trigger": "velocity",
+      "first_red_modes": [
+        "F1",
+        "F4"
+      ],
+      "n_structural_before_first_red": 3,
+      "hours_before_collapse_amber": null,
+      "hours_before_collapse_red": 96.48,
+      "n_reports": 72,
+      "n_structural": 53,
+      "n_red_points": 51
+    },
+    {
+      "theta": 0.01,
+      "asset_id": "MORBI_JHULTO_PUL",
+      "collapse": "2022-10-30T18:30:00+05:30",
+      "first_amber": null,
+      "first_red": "2022-10-26T18:01:00+05:30",
+      "first_red_token_id": "GJ-2022-16939",
+      "stress_model": "pressure",
+      "first_red_trigger": "velocity",
+      "first_red_modes": [
+        "F1",
+        "F4"
+      ],
+      "n_structural_before_first_red": 3,
+      "hours_before_collapse_amber": null,
+      "hours_before_collapse_red": 96.48,
+      "n_reports": 72,
+      "n_structural": 53,
+      "n_red_points": 51
+    },
+    {
+      "theta": 0.02,
+      "asset_id": "MORBI_JHULTO_PUL",
+      "collapse": "2022-10-30T18:30:00+05:30",
+      "first_amber": "2022-10-27T07:33:00+05:30",
+      "first_red": "2022-10-26T18:01:00+05:30",
+      "first_red_token_id": "GJ-2022-16939",
+      "stress_model": "pressure",
+      "first_red_trigger": "velocity",
+      "first_red_modes": [
+        "F1",
+        "F4"
+      ],
+      "n_structural_before_first_red": 3,
+      "hours_before_collapse_amber": 82.95,
+      "hours_before_collapse_red": 96.48,
+      "n_reports": 72,
+      "n_structural": 53,
+      "n_red_points": 50
+    },
+    {
+      "theta": 0.04,
+      "asset_id": "MORBI_JHULTO_PUL",
+      "collapse": "2022-10-30T18:30:00+05:30",
+      "first_amber": "2022-10-27T07:33:00+05:30",
+      "first_red": "2022-10-26T18:01:00+05:30",
+      "first_red_token_id": "GJ-2022-16939",
+      "stress_model": "pressure",
+      "first_red_trigger": "velocity",
+      "first_red_modes": [
+        "F1",
+        "F4"
+      ],
+      "n_structural_before_first_red": 3,
+      "hours_before_collapse_amber": 82.95,
+      "hours_before_collapse_red": 96.48,
+      "n_reports": 72,
+      "n_structural": 53,
+      "n_red_points": 50
+    }
+  ],
+  "theta_velocity": 0.04,
+  "theta_velocity_found": true,
+  "theta_velocity_note": "largest θ with first RED ≥ 24 h before collapse",
+  "cluster_threshold_note": "calibrated on calib split (0.6); export + test tables are held-out. PRD 0.78 kept in the table for comparison",
+  "margin_quantiles": {
+    "min": -0.5249,
+    "p05": -0.3533,
+    "p25": -0.1411,
+    "p50": 0.1092,
+    "p75": 0.4857,
+    "p95": 0.6921,
+    "max": 0.7283
+  },
+  "margin_quantiles_structural": {
+    "min": -0.0084,
+    "p05": 0.0821,
+    "p25": 0.2711,
+    "p50": 0.4857,
+    "p75": 0.5864,
+    "p95": 0.7179,
+    "max": 0.7283
+  },
+  "margin_quantiles_routine": {
+    "min": -0.5249,
+    "p05": -0.4499,
+    "p25": -0.2918,
+    "p50": -0.1449,
+    "p75": -0.0122,
+    "p95": 0.1459,
+    "max": 0.2642
+  },
+  "margin_fraction_in_band": 0.219,
+  "margin_band": [
+    0.1,
+    0.4
+  ],
+  "tau_candidates_off_scale": false,
+  "param2_calls": 0
+}

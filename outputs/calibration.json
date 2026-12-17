@@ -1,0 +1,14 @@
+{
+  "lambda": 0.9,
+  "tau": 0.0,
+  "theta_velocity": 0.04,
+  "cluster_threshold": 0.6,
+  "space": "lens",
+  "stress_model": "pressure",
+  "mode_gated_clusters": true,
+  "source": "real",
+  "scorer": "v3",
+  "alpha": 0.1,
+  "knn_k": 7,
+  "generated_at": "2026-12-17T06:08:15+00:00"
+}

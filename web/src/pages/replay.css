@@ -1,0 +1,28 @@
+.banner {
+  display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; align-items: center; padding: 16px 18px; margin-bottom: 14px;
+  background: var(--void); color: var(--text); border-left: 6px solid var(--alert-dim); transition: border-color .6s, box-shadow .6s;
+}
+.banner.lit { border-left-color: var(--alert); box-shadow: 0 0 0 1px rgba(255,75,0,.3), 0 20px 50px -30px var(--alert); }
+.banner .btxt { font-family: var(--display); font-size: clamp(22px, 2.4vw, 34px); line-height: 1.05; text-transform: uppercase; }
+.banner .bsub { grid-column: 2; font-size: 11px; color: var(--text-2); }
+.stage { overflow: hidden; }
+.hud { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line); }
+.hud > div { padding: 10px 14px; border-left: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; }
+.hud > div:first-child { border-left: 0; }
+.hud .k { font: 500 10px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--text-2); }
+.hud .v { font-family: var(--display); font-size: 30px; line-height: 1; transition: color .5s; }
+.lanes2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.bins { display: flex; gap: 10px; align-items: flex-end; min-height: 150px; }
+.bin { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.bin .stack { display: flex; flex-direction: column-reverse; gap: 2px; min-height: 110px; justify-content: flex-start; }
+.bin .stack i { display: block; height: 5px; background: #4a4743; animation: drop .5s var(--ease-expo); }
+@keyframes drop { from { transform: translateY(-30px); opacity: 0; } }
+.arrive { padding: 10px 14px; border-bottom: 1px solid var(--line); animation: pageIn .5s var(--ease-expo); }
+.replay .wave { animation: wv 5s ease-in-out infinite alternate; }
+@keyframes wv { to { transform: translateX(-30px); } }
+.replay .sway { animation: sway var(--dur) ease-in-out infinite alternate; transform-origin: 50% 70%; }
+@keyframes sway { from { transform: translateY(calc(var(--amp) * -1)) skewX(-.4deg); } to { transform: translateY(var(--amp)) skewX(.4deg); } }
+.replay .crackflash { animation: cf 1.2s ease-in-out infinite alternate; }
+@keyframes cf { from { opacity: .3; } to { opacity: 1; } }
+.replay svg.collapsed .deckgroup { transform: translateY(60px) rotate(2deg); opacity: .35; transition: all 1.8s cubic-bezier(.7,0,.8,.3); }
+@media (max-width: 1100px) { .lanes2, .hud { grid-template-columns: 1fr 1fr; } }

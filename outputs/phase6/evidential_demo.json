@@ -1,0 +1,109 @@
+{
+  "space": "lens",
+  "anchor_file": "outputs/phase6/anchors_live.npy",
+  "update_log": "outputs/phase6/anchor_updates.jsonl",
+  "eta": 0.15,
+  "decay": 0.5,
+  "max_drift_deg": 20.0,
+  "steps": [
+    {
+      "action": "confirm",
+      "update": {
+        "seq": 1,
+        "ts": "2026-12-16T17:20:39+00:00",
+        "token_id": "GJ-2022-53973",
+        "failure_mode": "F1",
+        "verdict": "confirm",
+        "eta": 0.15,
+        "anchor_shift_deg": 9.0993,
+        "drift_from_original_deg": 9.0993,
+        "clamped": false,
+        "delta_l2": 0.158645,
+        "report_cos_before": 0.296427,
+        "report_cos_after": 0.443734,
+        "vectors_file": "outputs/phase6/anchor_updates/00001.npz"
+      },
+      "reviewed": {
+        "token_id": "GJ-2022-53973",
+        "raw_text": "cable ko chhua to haath pe laal-bhura rang lag gaya, naya paint tha phir bhi",
+        "language": "hinglish",
+        "margin_before": 0.3213,
+        "margin_after": 0.4686
+      },
+      "held_out": {
+        "token_id": "GJ-2022-32465",
+        "raw_text": "रंग वाले ने बताया कि रस्सी पर रंग से पहले कुछ साफ नहीं किया, सीधे ऊपर से पोत दिया",
+        "language": "hi",
+        "gold_failure_mode": "F1",
+        "cos_to_reviewed": 0.5148,
+        "margin_before": 0.1638,
+        "margin_after": 0.2386,
+        "tau": 0.25,
+        "crossed_threshold": false
+      },
+      "test_split_before": {
+        "precision": 0.9130434782608695,
+        "recall": 0.7924528301886793,
+        "tp": 42,
+        "fp": 4,
+        "fn": 11
+      },
+      "test_split_after": {
+        "precision": 0.9130434782608695,
+        "recall": 0.7924528301886793,
+        "tp": 42,
+        "fp": 4,
+        "fn": 11
+      }
+    },
+    {
+      "action": "reject",
+      "update": {
+        "seq": 2,
+        "ts": "2026-12-16T17:20:39+00:00",
+        "token_id": "GJ-2022-42409",
+        "failure_mode": "F4",
+        "verdict": "reject",
+        "eta": 0.15,
+        "anchor_shift_deg": 7.3297,
+        "drift_from_original_deg": 7.3297,
+        "clamped": false,
+        "delta_l2": 0.127841,
+        "report_cos_before": 0.331186,
+        "report_cos_after": 0.2081,
+        "vectors_file": "outputs/phase6/anchor_updates/00002.npz"
+      },
+      "reviewed": {
+        "token_id": "GJ-2022-42409",
+        "raw_text": "signal kharab hai chowk pe, roz jam lagta hai",
+        "language": "hinglish",
+        "margin_before": 0.3556,
+        "margin_after": 0.2325
+      },
+      "held_out": {
+        "token_id": "GJ-2022-83689",
+        "raw_text": "itna gussa aata hai, koi sunta hi nahi, sab paise khaane me lage hai",
+        "language": "hinglish",
+        "gold_failure_mode": "N0",
+        "cos_to_reviewed": 0.2755,
+        "margin_before": 0.2582,
+        "margin_after": 0.23,
+        "tau": 0.25
+      },
+      "test_split_before": {
+        "precision": 0.9130434782608695,
+        "recall": 0.7924528301886793,
+        "tp": 42,
+        "fp": 4,
+        "fn": 11
+      },
+      "test_split_after": {
+        "precision": 0.9555555555555556,
+        "recall": 0.8113207547169812,
+        "tp": 43,
+        "fp": 2,
+        "fn": 10
+      }
+    }
+  ]
+}

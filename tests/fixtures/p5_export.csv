@@ -1,0 +1,21 @@
+token_id,timestamp,asset_id,ward_or_location,raw_text,declared_department
+GJ-2022-10852,2022-10-20T08:06:00+05:30,MORBI_MANI_MANDIR_ROAD,"Mani Mandir Road, Morbi",Stray cattle sitting in the middle of Mani Mandir road every evening,Sanitation
+GJ-2022-11022,2022-10-20T14:30:00+05:30,MORBI_NAGAR_PALIKA_BLDG,"Nagar Palika Office, Morbi",Toilets at municipal office are dirty and no water in the taps,Sanitation
+GJ-2022-11762,2022-10-20T14:36:00+05:30,MORBI_MANI_MANDIR_ROAD,"Mani Mandir Road, Morbi","मणी मंदिर रस्त्यावर मोठे खड्डे पडलेत, दुचाकी घसरते",Roads & Bridges
+GJ-2022-12214,2022-10-20T18:34:00+05:30,MORBI_NAGAR_PALIKA_BLDG,"Nagar Palika Office, Morbi","नगरपालिका ऑफिस में पीने के पानी का कूलर खराब है, हफ्ते से",Municipal Maintenance
+GJ-2022-14083,2022-10-21T19:00:00+05:30,MORBI_NAGAR_PALIKA_BLDG,"Nagar Palika Office, Morbi","નગરપાલિકા ની ઓફિસ માં લિફ્ટ બંધ છે, વૃદ્ધો ને ત્રીજા માળે ચડવું પડે છે",Municipal Maintenance
+GJ-2022-15313,2022-10-21T19:47:00+05:30,MORBI_MANI_MANDIR_ROAD,"Mani Mandir Road, Morbi",road pe naya tar wala patch dala tha wo ek hafte me ukhad gaya,Roads & Bridges
+GJ-2022-16018,2022-10-23T10:49:00+05:30,MORBI_MANI_MANDIR_ROAD,"Mani Mandir Road, Morbi","Mani Mandir ke saamne auto wale beech road pe khade rehte hai, traffic jam roz",Traffic
+GJ-2022-16187,2022-10-23T16:15:00+05:30,MORBI_NAGAR_PALIKA_BLDG,"Nagar Palika Office, Morbi","ઓફિસ ની બારી નો કાચ તૂટેલો છે, વરસાદ માં પાણી અંદર આવે",Municipal Maintenance
+GJ-2022-17210,2022-10-23T18:52:00+05:30,MORBI_NAGAR_PALIKA_BLDG,"Nagar Palika Office, Morbi","नगरपालिका इमारतीच्या मागे गटार तुंबलंय, डास वाढलेत",Sanitation
+GJ-2022-17497,2022-10-24T13:24:00+05:30,MORBI_MANI_MANDIR_ROAD,"Mani Mandir Road, Morbi","મણિ મંદિર રોડ પર ત્રણ સ્ટ્રીટ લાઈટ બંધ છે, રાતે અંધારું ઘોર",Electrical
+GJ-2022-20591,2022-10-26T09:38:00+05:30,MORBI_NAGAR_PALIKA_BLDG,"Nagar Palika Office, Morbi","नगरपालिका भवन की पिछली दीवार में नींव के पास दरार है, हर हफ्ते चौड़ी होती जा रही है",Municipal Maintenance
+GJ-2022-22985,2022-10-26T11:48:00+05:30,MORBI_JHULTO_PUL,"Bridge approach, Ward 4, Morbi","પુલ ના પ્રવેશ પાસે કચરા ના ઢગલા પડ્યા છે, ગંધ મારે છે, સફાઈ કરાવો",Sanitation
+GJ-2022-23135,2022-10-26T13:47:00+05:30,MORBI_JHULTO_PUL,"Bridge approach, Ward 4, Morbi","pul pe 300-400 log ek saath, pura pul zor zor se jhool raha tha, kuch ladke jaan bujh ke hila rahe the",Traffic
+GJ-2022-31227,2022-10-26T17:58:00+05:30,MORBI_JHULTO_PUL,"Machchhu Riverfront, Morbi","पुल की लटकने वाली छड़ें पुरानी जंग लगी छड़ों पर ही वेल्ड कर दी हैं, चलते वक्त चर्र-चर्र आवाज आती है",Municipal Maintenance
+GJ-2022-34613,2022-10-26T19:06:00+05:30,MORBI_NAGAR_PALIKA_BLDG,"Nagar Palika Office, Morbi",નગરપાલિકા બિલ્ડીંગ ની પાછળની દીવાલ માં પાયા પાસે તિરાડ પડી છે અને દર અઠવાડિયે મોટી થાય છે,Municipal Maintenance
+GJ-2022-35108,2022-10-26T20:06:00+05:30,MORBI_JHULTO_PUL,"Machchhu Riverfront, Morbi","पुलाच्या लटकणाऱ्या सळया जुन्या गंजलेल्या सळयांवरच वेल्डिंग करून जोडल्यात, चालताना करकर आवाज येतो",Roads & Bridges
+GJ-2022-41721,2022-10-27T14:31:00+05:30,MORBI_JHULTO_PUL,"Bridge approach, Ward 4, Morbi","Way too many people let on at once, bridge was swinging side to side so hard people grabbed the ropes",Tourism
+GJ-2022-55355,2022-10-28T12:59:00+05:30,MORBI_JHULTO_PUL,"Bridge approach, Ward 4, Morbi","પુલ ની લટકતી સળિયા જૂના કાટવાળા સળિયા પર જ વેલ્ડ કરી દીધા છે, ચાલીએ ત્યારે કિચૂડ કિચૂડ અવાજ આવે",Roads & Bridges
+GJ-2022-64335,2022-10-28T20:42:00+05:30,MORBI_JHULTO_PUL,"Machchhu Riverfront, Morbi","પુલ પર સો કરતાં ઘણા વધારે લોકો ભેગા થઈ જાય છે, આખો પુલ ડાબે જમણે જોરથી ઝૂલે છે, ટિકિટ આપવાનું બંધ જ નથી કરતા",Traffic
+GJ-2022-88658,2022-10-30T11:07:00+05:30,MORBI_JHULTO_PUL,"Machchhu Riverfront, Morbi","पुल के गेट के पास कचरे का ढेर लगा है, बदबू आती है, सफाई करवाइए",Sanitation
