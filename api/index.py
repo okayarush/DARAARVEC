@@ -1,3 +1,9 @@
+# Vercel entrypoint (Vercel requires functions under /api). All app code lives in src/.
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
+
 from urllib.parse import parse_qs, urlencode
 
 from server.app import app as _fastapi_app

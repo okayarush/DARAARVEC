@@ -2,7 +2,7 @@
 
 **Model under evaluation:** `bharatgenai/Param2-Embedding-1.4B` (sole AI model; 2048-d truncated to 1024-d, L2-normalized)  
 **Active pipeline configuration:** v3 Lens (`space="lens"`, `scorer="v3"`, `λ = 0.90`, `τ = 0.00`, `α = 0.10`, `knn_k = 7`, `cluster_threshold = 0.60`, `θ_velocity = 0.04`)  
-**Source of embeddings:** Real Param 2 Embedding vectors (loaded from `data/cache/`, 0 new model calls during CSV export; `outputs/eval_report.json` generated `2026-12-17T06:08:15+00:00`)
+**Source of embeddings:** Real Param 2 Embedding vectors (loaded from `src/data/cache/`, 0 new model calls during CSV export; `evaluation/outputs/eval_report.json` generated `2026-12-17T06:08:15+00:00`)
 
 > **Empirical Evaluation vs. Synthetic Demonstration:**  
 > All datasets in this repository are **hand-authored synthetic reconstructions** (`data/README_SYNTHETIC.md`). Within these synthetic datasets:
@@ -134,7 +134,7 @@ Evaluated on `data/aaple_sarkar_morbi_export.csv` joined with `data/aaple_sarkar
 
 ---
 
-## 4. Pipeline Ablation & Robustness (`outputs/ablation.md`, `outputs/lci_validation.md`)
+## 4. Pipeline Ablation & Robustness (`evaluation/outputs/ablation.md`, `evaluation/outputs/lci_validation.md`)
 
 | Metric | v1 Raw | v2 Lens | v3 Lens (Active) |
 |---|---|---|---|

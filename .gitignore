@@ -1,10 +1,39 @@
+# ── Secrets: never commit real keys ─────────────────────────
 .env
+.env.*
+!.env.example
+
+# ── Python ──────────────────────────────────────────────────
 .venv/
-node_modules/
-web/dist/
-logs/
-data/cache/
+venv/
 __pycache__/
-video/footage/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# ── Node / front end ────────────────────────────────────────
+node_modules/
+src/web/dist/
+dist/
+build/
+
+# ── Runtime / local state ───────────────────────────────────
+logs/
+*.log
+src/data/cache/
+
+# ── Tooling / editor / OS ───────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
 .vercel
-.env*
+.agent/
+.impeccable/
+**/.impeccable/
+
+# ── Video project: keep source, drop heavy media ────────────
+extra/video/footage/
+extra/video/renders/
+extra/video/audio/
+extra/video/public/
+extra/video/out/

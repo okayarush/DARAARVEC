@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "cd web && npm ci && npm run build",
-  "outputDirectory": "web/dist",
+  "buildCommand": "cd src/web && npm ci && npm run build",
+  "outputDirectory": "src/web/dist",
   "functions": {
     "api/index.py": {
       "maxDuration": 30
