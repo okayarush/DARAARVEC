@@ -73,7 +73,20 @@ assert len(STATES) == 36, len(STATES)
 K = 3840 / 1400   # crops are given in 1400-px preview coordinates of 3840×2160 frames
 
 
-def crop(src: Path, x0, y0, x1, y1, out_w, gray=False, tag=""):
+def crop(src: Path, x0, y0, x1, y1, out_w, gray=False, tag="", aspect=None, anchor="c"):
+    """Crop a 1400-px-preview box; with aspect (h/w) the box is grown/shrunk vertically
+    around its centre (or kept at its top for anchor='t') to match exactly."""
+    if aspect:
+        h = (x1 - x0) * aspect
+        if anchor == "t":
+            y1 = y0 + h
+        else:
+            cy = (y0 + y1) / 2
+            y0, y1 = cy - h / 2, cy + h / 2
+        if y0 < 0:
+            y1 -= y0; y0 = 0
+        if y1 > 787.5:
+            y0 -= y1 - 787.5; y1 = 787.5
     x0, y0, x1, y1 = (int(round(v * K)) for v in (x0, y0, x1, y1))
     return crop_px(src, x0, y0, x1 - x0, y1 - y0, out_w, gray, tag)
 
@@ -95,7 +108,7 @@ def crop_px(src: Path, x0, y0, cw, ch, out_w, gray=False, tag=""):
 def pic(path_ratio, w, cls="", alt=""):
     p, r = path_ratio
     return (f'<div class="frame {cls}" style="width:{w}px;height:{w*r:.0f}px">'
-            f'<img data-img src="{p.relative_to(SRC.parent).as_posix() if False else "../" + p.relative_to(ROOT).as_posix()}" '
+            f'<img data-img src="../{p.relative_to(ROOT).as_posix()}" '
             f'alt="{escape(alt)}" style="width:{w}px;height:{w*r:.0f}px"></div>')
 
 
@@ -187,11 +200,9 @@ def hero_svg(closing=False):
     for r_ in (26, 46):
         o.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{r_}" fill="none" stroke="{ORANGE}" stroke-width="1" opacity="{0.9 if r_ == 26 else 0.45}"/>')
     # thread: crack → along the cable toward the tower, then horizontal out of frame at y=590 (film motif)
-    thread = [qb(t_c - k * 0.01) for k in range(0, 18)]
     ty = 590
-    last = thread[-1]
-    o.append(f'<path d="{P(thread)}" fill="none" stroke="{ORANGE}" stroke-width="2.4"/>')
-    o.append(f'<path d="M{last[0]:.1f},{last[1]:.1f} L{last[0]+60:.1f},{ty} L{W+20},{ty}" fill="none" stroke="{ORANGE}" stroke-width="2.4"/>')
+    o.append(f'<path d="M{cx+26:.1f},{cy+40:.1f} L{cx+26+(ty-cy-40)*0.32:.1f},{ty} L{W+20},{ty}" fill="none" stroke="{ORANGE}" stroke-width="2.4"/>')
+    o.append(f'<text x="{W-80}" y="{ty-16}" text-anchor="end" font-family="JBM" font-size="15" letter-spacing="2.4" fill="{ORANGE}">SIGNAL</text>')
     if closing:
         pass
     o.append("</svg>")
@@ -199,31 +210,37 @@ def hero_svg(closing=False):
 
 
 def network_svg():
-    """Closing slide: the y=590 thread branches at 18° into one connected network (ARVA geometry)."""
+    """Closing slide: the slide-1 thread (y=590) returns and joins scattered report fragments into
+    one network in the lower band (ARVA-style straight segments)."""
     W, H = 1920, 1080
-    t18 = math.tan(math.radians(18))
+    my = lambda y: 640 + (y - 70) * 0.40          # compress the network into y 640..990
     segs_p = [(0, 590, 420, 590), (420, 590, 960, 590), (960, 590, 1520, 590), (1520, 590, 1920, 590),
-              (420, 590, 420 + 400 * t18, 190), (420, 590, 420 - 338 * t18, 928), (960, 590, 960, 470),
-              (960, 470, 1340, 470), (960, 470, 620, 470), (1340, 470, 1340 + 400 * t18, 70),
-              (1340, 470, 1340 - 400 * t18, 870), (620, 470, 620 + 400 * t18, 70), (1520, 590, 1520 + 400 * t18, 190)]
+              (420, 590, 550, 190), (420, 590, 310, 928), (960, 590, 960, 470),
+              (960, 470, 1340, 470), (960, 470, 620, 470), (1340, 470, 1470, 70),
+              (1340, 470, 1210, 870), (620, 470, 750, 70), (1520, 590, 1650, 190)]
     segs_s = [(550, 190, 1650, 190), (160, 290, 550, 190), (160, 290, 160, 840), (160, 840, 1210, 870),
               (750, 70, 1470, 70), (1650, 190, 1780, 780), (1210, 870, 1780, 780), (620, 470, 490, 870), (490, 870, 1210, 870)]
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">']
+    # the thread arrives from the left edge at y=590 exactly as on slide 1, then drops into the network
+    o.append(f'<path d="M-20,590 L300,590 L{420},{my(590):.0f}" fill="none" stroke="{ORANGE}" stroke-width="2.4"/>')
     for x1, y1, x2, y2 in segs_s:
-        o.append(f'<line x1="{x1:.0f}" y1="{y1:.0f}" x2="{x2:.0f}" y2="{y2:.0f}" stroke="#EEE8DE" stroke-width="1" opacity=".22"/>')
-    for x1, y1, x2, y2 in segs_p:
-        o.append(f'<line x1="{x1:.0f}" y1="{y1:.0f}" x2="{x2:.0f}" y2="{y2:.0f}" stroke="{ORANGE}" stroke-width="2.2" opacity=".85"/>')
+        o.append(f'<line x1="{x1}" y1="{my(y1):.0f}" x2="{x2}" y2="{my(y2):.0f}" stroke="#EEE8DE" stroke-width="1" opacity=".22"/>')
+    for x1, y1, x2, y2 in segs_p[1:]:
+        o.append(f'<line x1="{x1}" y1="{my(y1):.0f}" x2="{x2}" y2="{my(y2):.0f}" stroke="{ORANGE}" stroke-width="2.2" opacity=".9"/>')
     nodes = {(420, 590), (960, 590), (1520, 590), (960, 470), (1340, 470), (620, 470), (550, 190), (1470, 70),
              (750, 70), (1650, 190), (160, 290), (160, 840), (1210, 870), (490, 870), (1780, 780), (310, 928)}
     for x, y in nodes:
-        o.append(f'<circle cx="{x}" cy="{y}" r="6" fill="{VOID}" stroke="{ORANGE}" stroke-width="2"/>')
-    # fragments joined: small script words at outer nodes (synthetic report vocabulary)
-    words = [(160, 290, "जंग", "deva"), (1470, 70, "કાટ", "gujr"), (160, 840, "गंजलेले", "deva"),
-             (1780, 780, "rust", "latn"), (750, 70, "jung", "latn"), (1650, 190, "ٹک ٹک", "arab")]
-    for x, y, w_, cls in words:
-        o.append(f'<text x="{x+14}" y="{y-12}" class="{cls}" font-size="22" fill="#A8A29A">{w_}</text>')
+        o.append(f'<circle cx="{x}" cy="{my(y):.0f}" r="6" fill="{VOID}" stroke="{ORANGE}" stroke-width="2"/>')
+    o.append(f'<circle cx="960" cy="{my(590):.0f}" r="14" fill="{ORANGE}"/><circle cx="960" cy="{my(590):.0f}" r="30" fill="none" stroke="{ORANGE}" stroke-width="1.4"/>')
     o.append("</svg>")
     return "\n".join(o)
+
+
+def network_words():
+    my = lambda y: 640 + (y - 70) * 0.40
+    words = [(160, 290, "जंग", "deva"), (1470, 70, "કાટ", "gujr"), (160, 840, "गंजलेले", "deva"),
+             (1780, 780, "rust", "latn"), (750, 70, "jung", "latn"), (1210, 870, "துரு", "taml")]
+    return "".join(f'<div data-t class="nw {c}" style="left:{x+14}px;top:{my(y)-44:.0f}px">{w}</div>' for x, y, w, c in words)
 
 
 # ---- slide 3: mechanism elevation (SIT-named mechanisms)
@@ -394,7 +411,7 @@ def s2():
     names = {"en": "ENGLISH", "gu": "GUJARATI", "hi": "HINDI", "mr": "MARATHI", "hinglish": "HINGLISH"}
     rows = []
     for i, (kind, r, cls, portal, tid, st, gloss) in enumerate(obs):
-        status = "".join(f'<span class="pill{" on" if j == st else ""}">{s}</span>' for j, s in enumerate(("RECEIVED", "ASSIGNED", "CLOSED")))
+        status = "".join(f'<span data-t class="pill mono{" on" if j == st else ""}">{s}</span>' for j, s in enumerate(("RECEIVED", "ASSIGNED", "CLOSED")))
         rows.append(f'''<div class="prow">
   <div class="obs"><div data-t class="okind mono">{kind} · {names[r["language"]]}</div>
     <div data-t class="otext {cls}">{escape(r["raw_text"])}</div>{f'<div data-t class="ogloss">“{gloss}”</div>' if gloss else ''}</div>
@@ -411,7 +428,7 @@ def s2():
   <div data-t class="h2b o">THE WARNINGS WERE NOT NECESSARILY CONNECTED.</div>
   <div class="heads"><span data-t class="mono">CITIZEN OBSERVATION</span><span data-t class="mono">CHANNEL</span><span data-t class="mono">DEPARTMENT · TICKET</span><span data-t class="mono">OWN WORKFLOW</span></div>
   <div class="ptable">{"".join(rows)}</div>
-  <div class="gap2"><div data-t class="gq">?</div><div data-t class="gt">Three of these describe <b>one bridge</b>. They sit in four departments, in three scripts, on separate clocks.</div><div data-t class="mono gm">NO SHARED VIEW</div></div>
+  <div class="gap2"><div data-t class="gq">?</div><div data-t class="gt">Four of these describe <b>one bridge</b>. They sit with three departments, in three scripts, as four separate tickets.</div><div data-t class="mono gm">NO SHARED VIEW</div></div>
   <div class="sla"><div data-t class="mono slak">ONE STATE PORTAL’S PUBLISHED TIMELINE · AAPLE SARKAR, MAHARASHTRA</div>
     <div data-t class="slat">“If your grievance is not resolved within 21 days … you can call concerned Nodal Officer.”</div>
     <div data-t class="slan">A redressal window for each ticket, not a rule that discards complaints.</div></div>
@@ -433,7 +450,7 @@ def s3():
       <div class="f3"><div data-t class="fbig">30 OCT</div><div data-t class="fl">~18:30 IST · the span collapsed into the river</div></div>
       <div class="f3"><div data-t class="fbig o">135</div><div data-t class="fl">people died (official toll)</div></div>
     </div>
-    <div data-t class="mono k3"><span class="chip hist">VERIFIED HISTORICAL</span>&nbsp; MECHANISMS NAMED BY THE GUJARAT SIT</div>
+    <div class="k3"><span data-t class="chip hist mono">VERIFIED HISTORICAL</span><span data-t class="mono k3t">MECHANISMS NAMED BY THE GUJARAT SIT</span></div>
     <div class="mech">{mechanism_svg()}</div>
     <div class="mlist">
       <div data-t class="mi"><b class="o">1</b> Corroded main-cable wires</div>
@@ -441,7 +458,7 @@ def s3():
       <div data-t class="mi"><b class="o">3</b> Heavy aluminium deck replaced the wooden one</div>
       <div data-t class="mi"><b class="o">4</b> Overcrowding; no load test before reopening</div>
     </div>
-    <div class="retro"><div data-t class="mono rk"><span class="chip ctf">COUNTERFACTUAL</span>&nbsp; RETROSPECTIVE EXPERIMENT ON SYNTHETIC REPORTS</div>
+    <div class="retro"><div class="rk"><span data-t class="chip ctf mono">COUNTERFACTUAL</span><span data-t class="mono k3t">RETROSPECTIVE EXPERIMENT ON SYNTHETIC REPORTS</span></div>
       <div data-t class="rt">{A["n_reports"]} hand-authored reports, real Param 2 vectors: DaraarVec’s first RED fires <b class="o">27 Oct 17:23 IST</b>, {M["lead_red_h"]:.0f} h before the collapse time, after {M["reports_before_red"]} reports.</div>
       <div data-t class="rn">No real complaints from 2022 are used. This is not a claim that the collapse could have been prevented.</div></div>
   </div>
@@ -456,7 +473,7 @@ def s4():
           ("05", "Evidence clustering", "Retellings across languages join one incident.", ""),
           ("06", "Temporal trend analysis", "Decaying pressure and drift velocity per asset.", ""),
           ("07", "Infrastructure intelligence", "Asset alert, inspection brief, audit log.", "")]
-    x0, x1, y = 150, 1770, 600
+    x0, x1, y = 330, 1700, 600
     xs = [x0 + i * (x1 - x0) / 6 for i in range(7)]
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" class="abs">']
     frags = [(60, 420, "जंग"), (40, 520, "કાટ"), (90, 700, "jung"), (30, 790, "rust"), (110, 330, "गंजून"), (70, 880, "ٹک ٹک")]
@@ -470,16 +487,16 @@ def s4():
             svg.append(f'<circle cx="{x}" cy="{y}" r="16" fill="{VOID}" stroke="{PAPER}" stroke-width="3"/>')
     svg.append(f'<circle cx="{x1+90}" cy="{y}" r="22" fill="{ORANGE}"/><circle cx="{x1+90}" cy="{y}" r="38" fill="none" stroke="{ORANGE}" stroke-width="1.5"/>')
     svg.append("</svg>")
-    frag_html = "".join(f'<div data-t class="frag {"latn" if w.isascii() else ""}" style="left:{fx}px;top:{fy-22}px">{w}</div>' for fx, fy, w in frags)
+    frag_html = "".join(f'<div data-t class="frag" style="left:{fx}px;top:{fy-22}px">{w}</div>' for fx, fy, w in frags)
     labels = []
     for i, (n, t, d, kind) in enumerate(st):
         x = xs[i]
         above = i % 2 == 0
-        top = y - 250 if above else y + 100
+        top = y - 225 if above else y + 96
         if kind == "ai":
-            labels.append(f'<div data-t class="ai-in" style="left:{x-66}px;top:{y-58}px">PARAM 2</div>')
-            top = y + 100
-        labels.append(f'<div class="stn" style="left:{x-120}px;top:{top}px"><div data-t class="mono sn">{n}{" · AI" if kind else " · ARITHMETIC" if i not in (0,) else " · INPUT"}</div>'
+            labels.append(f'<div data-t class="ai-in" style="left:{x-70}px;top:{y-30}px">PARAM 2</div>')
+            top = y + 96
+        labels.append(f'<div class="stn" style="left:{x-105}px;top:{top}px"><div data-t class="mono sn">{n}{" · AI" if kind else " · ARITHMETIC" if i not in (0,) else " · INPUT"}</div>'
                       f'<div data-t class="stt">{t}</div><div data-t class="std">{d}</div></div>')
     return f'''<section class="slide dark" id="s4">{"".join(svg)}{chrome(4, dark=True, title="THE SOLUTION")}
   <div data-t class="h4">FROM ISOLATED COMPLAINTS TO<br><span class="o">CONNECTED</span> INFRASTRUCTURE INTELLIGENCE.</div>
@@ -511,7 +528,7 @@ def s5():
     <div class="res5"><div data-t class="rv">M = {lab["margin_score"]:.3f}</div><div data-t class="rl5">&gt; τ {cal["tau"]:.2f} → <b>STRUCTURAL RISK · F1 CABLE CORROSION</b></div></div>
     <div data-t class="formula">M = max sim(failure anchors) − λ · sim(routine anchors) + α · vote</div>
   </div>
-  <div class="notai"><span data-t class="mono nk">NOT AI · DETERMINISTIC ARITHMETIC</span><span data-t class="nv">Unicode script tagging · language-neutral lens z = unit(x − μ<sub>script</sub>) · clustering · pressure &amp; alerts · static briefs</span></div>
+  <div class="notai"><span data-t class="mono nk">NOT AI · DETERMINISTIC ARITHMETIC</span><span data-t class="nv">Unicode script tagging · language-neutral lens z = unit(x − μ(script)) · clustering · pressure &amp; alerts · static briefs</span></div>
 </section>'''
 
 
@@ -521,20 +538,20 @@ def tile(n, name, desc, img):
 
 
 def s6():
-    W = 560
+    W, a6 = 560, 230 / 560
     t = [
         tile(1, "Structural Failure Fingerprint", "Pressure per mechanism, with a band showing what remains if the strongest report is removed.",
-             pic(crop(APP / "fingerprint.png", 193, 252, 723, 560, W), W)),
+             pic(crop(APP / "fingerprint.png", 193, 252, 723, 560, W, aspect=a6), W)),
         tile(2, "Structural Incident Genealogy", "Links only reports on the same asset and mechanism. Echoes vs independent agreement.",
-             pic(crop(APP / "genealogy.png", 193, 330, 1152, 640, W), W)),
+             pic(crop(APP / "genealogy.png", 193, 300, 1152, 640, W, aspect=a6), W)),
         tile(3, "Language Convergence", "More independent languages describing one problem make it harder to dismiss.",
-             pic(crop(APP / "genealogy.png", 1162, 553, 1381, 745, 270), 270, cls="half") + pic(crop(APP / "genealogy.png", 1162, 252, 1381, 540, 270), 270, cls="half")),
+             pic(crop(APP / "genealogy.png", 1162, 553, 1381, 745, 270, aspect=230 / 270), 270, cls="half") + pic(crop(APP / "genealogy.png", 1162, 252, 1381, 540, 270, aspect=230 / 270, anchor="t"), 270, cls="half")),
         tile(4, "Collapse Drift Velocity", "A rolling least-squares slope of warning pressure: is the evidence rising?",
-             pic(crop(APP / "command.png", 639, 505, 1055, 668, W), W)),
+             pic(crop(APP / "command.png", 639, 505, 1055, 668, W, aspect=a6), W)),
         tile(5, "Semantic Near-Miss Radar", "Reports just below the alert line, with the exact gap and what would change it.",
-             pic(crop(APP / "nearmiss.png", 792, 478, 1381, 700, W), W)),
+             pic(crop(APP / "nearmiss.png", 792, 478, 1381, 700, W, aspect=a6, anchor="t"), W)),
         tile(6, "Explainable Evidence Ledger", "An append-only Black Box. Rebuild what the system knew at any moment.",
-             pic(crop(APP / "blackbox.png", 193, 268, 1381, 532, W), W)),
+             pic(crop(APP / "blackbox.png", 193, 268, 1381, 532, W, aspect=a6), W)),
     ]
     return f'''<section class="slide" id="s6">{chrome(6, title="HOW DARAARVEC THINKS", src="Unaltered screenshots of the running app (Morbi replay and demo export, synthetic data, 0 model calls), cropped.")}
   <div data-t class="h6">HOW DARAARVEC <span class="o">THINKS</span></div>
@@ -545,14 +562,14 @@ def s6():
 
 def s7():
     hero = pic(crop(APP / "command.png", 175, 0, 1400, 690, 1120), 1120, alt="Command Centre")
-    W = 340
+    W, a7 = 290, 0.5625
     tiles = [
-        ("01", "Multilingual simulator · Signal Lab", crop(SUBA / "app_signal_lab.jpg", 193, 276, 753, 592, W)),
-        ("02", "Batch grievance triage", crop(APP / "triage.png", 193, 400, 1381, 787, W)),
-        ("03", "Morbi forensic replay", crop(SUBA / "app_replay.jpg", 193, 214, 1162, 610, W)),
-        ("04", "Evidence clustering", crop(APP / "genealogy.png", 193, 252, 1152, 640, W)),
-        ("05", "Confusion zone · evaluation", crop(APP / "eval.png", 193, 300, 880, 787, W)),
-        ("06", "Government implementation explorer", crop(APP / "implementation.png", 193, 300, 1381, 565, W)),
+        ("01", "Multilingual simulator · Signal Lab", crop(SUBA / "app_signal_lab.jpg", 193, 276, 753, 592, W, aspect=a7)),
+        ("02", "Batch grievance triage", crop(APP / "triage.png", 193, 400, 1381, 787, W, aspect=a7)),
+        ("03", "Morbi forensic replay", crop(SUBA / "app_replay.jpg", 193, 214, 1162, 610, W, aspect=a7)),
+        ("04", "Evidence clustering", crop(APP / "genealogy.png", 193, 252, 1152, 640, W, aspect=a7)),
+        ("05", "Confusion zone · evaluation", crop(APP / "eval.png", 193, 300, 880, 787, W, aspect=a7)),
+        ("06", "Government implementation explorer", crop(APP / "implementation.png", 193, 300, 1381, 565, W, aspect=a7)),
     ]
     th = "".join(f'<div class="t7">{pic(c, W)}<div data-t class="mono t7l"><span class="o">{n}</span> {l}</div></div>' for n, l, c in tiles)
     return f'''<section class="slide dark" id="s7">{chrome(7, dark=True, title="THE PRODUCT IN ACTION", src="Unaltered screenshots of the running DaraarVec app, cropped. Synthetic data. Header shows the live counters: BharatGen Param 2 · 0 LLMs.")}
@@ -606,10 +623,10 @@ def s9():
   <div class="c9l"><div data-t class="mono k9">STATE GRIEVANCE PORTALS · DEPLOYMENT EXPLORER DATA</div>
     <div class="carto" style="width:{cw}px;height:{chh}px">{carto}</div>
     <div class="leg9">
-      <span data-t class="mono"><i class="lk"></i>Official portal · {cnt["official"]}</span>
-      <span data-t class="mono"><i class="ls"></i>Secondary source · {cnt["secondary"]}</span>
-      <span data-t class="mono"><i class="lu"></i>Unconfirmed · {cnt["unverified"]}</span>
-      <span data-t class="mono"><i class="lc"></i>Via CPGRAMS · {cnt["cpgrams"]}</span>
+      <span class="lg"><i class="lk"></i><span data-t class="mono">OFFICIAL PORTAL · {cnt["official"]}</span></span>
+      <span class="lg"><i class="ls"></i><span data-t class="mono">SECONDARY SOURCE · {cnt["secondary"]}</span></span>
+      <span class="lg"><i class="lu"></i><span data-t class="mono">UNCONFIRMED · {cnt["unverified"]}</span></span>
+      <span class="lg"><i class="lc"></i><span data-t class="mono">VIA CPGRAMS · {cnt["cpgrams"]}</span></span>
     </div>
     <div data-t class="n9">Orange outline: Maharashtra (flagship proposal) and Gujarat (Morbi).</div>
   </div>
@@ -638,8 +655,7 @@ def s9():
 
 
 def s10():
-    return f'''<section class="slide dark" id="s10">{network_svg()}
-  <div class="node10"></div>
+    return f'''<section class="slide dark" id="s10">{network_svg()}{network_words()}
   <div data-t class="wm10">DARAARVEC</div>
   <div data-t class="tag10">FIND THE CRACK BEFORE THE COLLAPSE.</div>
   <div data-t class="arva">ARVA</div>
