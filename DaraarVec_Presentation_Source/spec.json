@@ -1,0 +1,6609 @@
+{
+ "slides": [
+  {
+   "id": "s1",
+   "dark": true,
+   "texts": [
+    {
+     "x": 100,
+     "y": 96,
+     "w": 198.015625,
+     "h": 28,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC",
+        "family": "JetBrains Mono",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 6.6
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 6.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 96,
+     "y": 170,
+     "w": 765.21875,
+     "h": 426,
+     "align": "left",
+     "lh": 142,
+     "paras": [
+      [
+       {
+        "text": "THE CRACK IS",
+        "family": "Anton",
+        "size": 156,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.78
+       }
+      ],
+      [
+       {
+        "text": "NEVER JUST",
+        "family": "Anton",
+        "size": 156,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.78
+       }
+      ],
+      [
+       {
+        "text": "A CRACK.",
+        "family": "Anton",
+        "size": 156,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0.78
+       }
+      ]
+     ],
+     "lines": 3
+    },
+    {
+     "x": 100,
+     "y": 640,
+     "w": 700,
+     "h": 84,
+     "align": "left",
+     "lh": 42,
+     "paras": [
+      [
+       {
+        "text": "DaraarVec — Cross-Lingual Structural Decay & Collapse Radar",
+        "family": "Archivo",
+        "size": 32,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 100,
+     "y": 1022,
+     "w": 561.609375,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "BHARATGEN EMBEDDATHON 2026 · IIT BOMBAY",
+        "family": "JetBrains Mono",
+        "size": 20,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 2.4
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1402.390625,
+     "y": 1022,
+     "w": 417.609375,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "TEAM GODDAMN · TM-9DA4F254B0B",
+        "family": "JetBrains Mono",
+        "size": 20,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.4
+       }
+      ]
+     ],
+     "lines": 1
+    }
+   ],
+   "images": [],
+   "charts": []
+  },
+  {
+   "id": "s2",
+   "dark": false,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 02",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1697.4375,
+     "y": 44,
+     "w": 142.5625,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "THE PROBLEM",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 1030,
+     "w": 1760,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "Reports, departments: DaraarVec synthetic dataset. Channels, ticket IDs, statuses: illustrative. Quote: grievances.maharashtra.gov.in, 17 Dec 2026.",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 100,
+     "w": 989.65625,
+     "h": 72,
+     "align": "left",
+     "lh": 72,
+     "paras": [
+      [
+       {
+        "text": "CITIZENS REPORTED. SYSTEMS RECORDED.",
+        "family": "Anton",
+        "size": 66,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 172,
+     "w": 1240.078125,
+     "h": 72,
+     "align": "left",
+     "lh": 72,
+     "paras": [
+      [
+       {
+        "text": "THE WARNINGS WERE NOT NECESSARILY CONNECTED.",
+        "family": "Anton",
+        "size": 66,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 286,
+     "w": 218.890625,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "CITIZEN OBSERVATION",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 770,
+     "y": 286,
+     "w": 80.640625,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "CHANNEL",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1020,
+     "y": 286,
+     "w": 218.890625,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "DEPARTMENT · TICKET",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1370,
+     "y": 286,
+     "w": 138.25,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "OWN WORKFLOW",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 330,
+     "w": 620,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "BRIDGE CRACK · CABLE · ENGLISH",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 356,
+     "w": 620,
+     "h": 60,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Main cable has rust coming through the new paint and one strand on the upstream side looks broken",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 785.59375,
+     "y": 363,
+     "w": 118.8125,
+     "h": 20,
+     "align": "center",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "STATE PORTAL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0.9
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 350,
+     "w": 226,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Roads & Bridges",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 376,
+     "w": 226,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ILLUS-0001",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1281,
+     "y": 359,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "RECEIVED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1382.921875,
+     "y": 359,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "ASSIGNED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1484.84375,
+     "y": 359,
+     "w": 55.453125,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "CLOSED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 441,
+     "w": 620,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "UNUSUAL MOVEMENT · GUJARATI",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 467,
+     "w": 620,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "સાંજે પુલ પર બહુ ભીડ, પુલ ડાબે-જમણે ઝૂલતો હતો, ગાર્ડ ટિકિટ આપ્યે જ રાખે",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 499,
+     "w": 620,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "“Evening crowd; the bridge swung left and right.”",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": true,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 785.59375,
+     "y": 471,
+     "w": 118.8125,
+     "h": 20,
+     "align": "center",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "STATE PORTAL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0.9
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 458,
+     "w": 226,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Traffic",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 484,
+     "w": 226,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ILLUS-0002",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1281,
+     "y": 467,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "RECEIVED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1382.921875,
+     "y": 467,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "ASSIGNED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1484.84375,
+     "y": 467,
+     "w": 55.453125,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "CLOSED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 549,
+     "w": 620,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "DAMAGED SUPPORT · HINDI",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 575,
+     "w": 620,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "लटकती छड़ों के जोड़ों पर वेल्डिंग फट गई है, भीड़ में खट-खट आवाज आती है",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 607,
+     "w": 620,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "“Welding has cracked at the hanger joints.”",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": true,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 775.6875,
+     "y": 579,
+     "w": 138.609375,
+     "h": 20,
+     "align": "center",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "CENTRAL PORTAL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0.9
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 566,
+     "w": 226,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Municipal Maintenance",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 592,
+     "w": 226,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ILLUS-0003",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1281,
+     "y": 575,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "RECEIVED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1382.921875,
+     "y": 575,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "ASSIGNED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1484.84375,
+     "y": 575,
+     "w": 55.453125,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "CLOSED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 657,
+     "w": 620,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "SAGGING DECK · MARATHI",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 683,
+     "w": 620,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "जड पत्र्यांमुळे पूल मध्यभागी वाकलाय, आधीपेक्षा खूप खाली दिसतो",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 715,
+     "w": 620,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "“Heavy sheets have bent the bridge at mid-span.”",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": true,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 795.5,
+     "y": 687,
+     "w": 99,
+     "h": 20,
+     "align": "center",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "MOBILE APP",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0.9
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 674,
+     "w": 226,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Roads & Bridges",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 700,
+     "w": 226,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ILLUS-0004",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1281,
+     "y": 683,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "RECEIVED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1382.921875,
+     "y": 683,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "ASSIGNED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1484.84375,
+     "y": 683,
+     "w": 55.453125,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "CLOSED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 764,
+     "w": 620,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ROAD DETERIORATION · HINGLISH",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 790,
+     "w": 620,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "road pe gaddhe hi gaddhe, kamar toot gayi",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 822,
+     "w": 620,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "“Potholes everywhere on the road.”",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": true,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 785.59375,
+     "y": 794,
+     "w": 118.8125,
+     "h": 20,
+     "align": "center",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "STATE PORTAL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0.9
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 781,
+     "w": 226,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Roads & Bridges",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 982,
+     "y": 807,
+     "w": 226,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ILLUS-0005",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1281,
+     "y": 790,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "RECEIVED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1382.921875,
+     "y": 790,
+     "w": 73.921875,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "ASSIGNED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1484.84375,
+     "y": 790,
+     "w": 55.453125,
+     "h": 28,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "CLOSED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 108,
+     "y": 886,
+     "w": 47.25,
+     "h": 104,
+     "align": "left",
+     "lh": 104,
+     "paras": [
+      [
+       {
+        "text": "?",
+        "family": "Anton",
+        "size": 96,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 190,
+     "y": 900,
+     "w": 720,
+     "h": 60,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Four of these describe ",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       },
+       {
+        "text": "one bridge",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       },
+       {
+        "text": ". They sit with three departments, in three scripts, as four separate tickets.",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 190,
+     "y": 966,
+     "w": 151.203125,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "NO SHARED VIEW",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1004,
+     "y": 892,
+     "w": 816,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ONE STATE PORTAL’S PUBLISHED TIMELINE · AAPLE SARKAR, MAHARASHTRA",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1004,
+     "y": 916,
+     "w": 816,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "“If your grievance is not resolved within 21 days … you can call concerned Nodal Officer.”",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 400,
+        "italic": true,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1004,
+     "y": 972,
+     "w": 816,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "A redressal window for each ticket, not a rule that discards complaints.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1553.515625,
+     "y": 104,
+     "w": 276.484375,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ILLUSTRATIVE · SYNTHETIC",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    }
+   ],
+   "images": [],
+   "charts": []
+  },
+  {
+   "id": "s3",
+   "dark": false,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 03",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1580.796875,
+     "y": 44,
+     "w": 259.203125,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "THE MORBI CASE STUDY",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 1030,
+     "w": 1760,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "SIT findings: Business Standard, ThePrint (Feb 2023). Photo: Camaal Mustafa Sikander, CC BY 3.0, Wikimedia Commons (cropped, greyscale). Map © OpenStreetMap, ODbL.",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 96,
+     "w": 882.15625,
+     "h": 140,
+     "align": "left",
+     "lh": 70,
+     "paras": [
+      [
+       {
+        "text": "WHAT IF FRAGMENTED SIGNALS COULD",
+        "family": "Anton",
+        "size": 64,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ],
+      [
+       {
+        "text": "HAVE BEEN ",
+        "family": "Anton",
+        "size": 64,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       },
+       {
+        "text": "CONNECTED EARLIER?",
+        "family": "Anton",
+        "size": 64,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 610,
+     "w": 560,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "JHULTO PUL, MORBI · PHOTOGRAPHED IN 2008",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 98,
+     "y": 910,
+     "w": 524,
+     "h": 40,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "JHULTO PUL · MACHCHHU RIVER",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 1.68
+       }
+      ],
+      [
+       {
+        "text": "22.8183° N · 70.8429° E · MORBI, GUJARAT",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 700,
+     "y": 284,
+     "w": 362.671875,
+     "h": 64,
+     "align": "left",
+     "lh": 64,
+     "paras": [
+      [
+       {
+        "text": "26 OCT",
+        "family": "Anton",
+        "size": 60,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 700,
+     "y": 352,
+     "w": 362.671875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "2022 · reopened after a renovation",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1088.671875,
+     "y": 284,
+     "w": 362.671875,
+     "h": 64,
+     "align": "left",
+     "lh": 64,
+     "paras": [
+      [
+       {
+        "text": "30 OCT",
+        "family": "Anton",
+        "size": 60,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1088.671875,
+     "y": 352,
+     "w": 362.671875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "~18:30 IST · the span collapsed",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1477.34375,
+     "y": 284,
+     "w": 362.671875,
+     "h": 64,
+     "align": "left",
+     "lh": 64,
+     "paras": [
+      [
+       {
+        "text": "135",
+        "family": "Anton",
+        "size": 60,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1477.34375,
+     "y": 352,
+     "w": 362.671875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "people died (official toll)",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 710,
+     "y": 420,
+     "w": 218.890625,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "VERIFIED HISTORICAL",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 952.890625,
+     "y": 420,
+     "w": 403.203125,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "MECHANISMS NAMED BY THE GUJARAT SIT",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1470,
+     "y": 494,
+     "w": 370,
+     "h": 31,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "1",
+        "family": "Anton",
+        "size": 24,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       },
+       {
+        "text": " Corroded main-cable wires",
+        "family": "Archivo",
+        "size": 21,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1470,
+     "y": 554,
+     "w": 370,
+     "h": 31,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "2",
+        "family": "Anton",
+        "size": 24,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       },
+       {
+        "text": " Old suspenders welded to new",
+        "family": "Archivo",
+        "size": 21,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1470,
+     "y": 614,
+     "w": 370,
+     "h": 31,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "3",
+        "family": "Anton",
+        "size": 24,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       },
+       {
+        "text": " Heavier aluminium deck, not wood",
+        "family": "Archivo",
+        "size": 21,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1470,
+     "y": 674,
+     "w": 370,
+     "h": 31,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "4",
+        "family": "Anton",
+        "size": 24,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       },
+       {
+        "text": " Overcrowding; no load test",
+        "family": "Archivo",
+        "size": 21,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 736,
+     "y": 834,
+     "w": 161.28125,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "COUNTERFACTUAL",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 255, 255)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 921.28125,
+     "y": 834,
+     "w": 518.40625,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "RETROSPECTIVE EXPERIMENT ON SYNTHETIC REPORTS",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 726,
+     "y": 872,
+     "w": 1090,
+     "h": 68,
+     "align": "left",
+     "lh": 34,
+     "paras": [
+      [
+       {
+        "text": "72 hand-authored reports, real Param 2 vectors: DaraarVec’s first RED fires ",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       },
+       {
+        "text": "27 Oct 17:23 IST",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       },
+       {
+        "text": ", 73 h before the collapse time, after 15 reports.",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 726,
+     "y": 950,
+     "w": 1090,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "No real complaints from 2022 are used. This is not a claim that the collapse could have been prevented.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    }
+   ],
+   "images": [
+    {
+     "x": 80,
+     "y": 270,
+     "w": 560,
+     "h": 327,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/Morbi_Hanging_Bridge_1_-_panoramio_gray_150_60_650x380.jpg",
+     "alt": "Jhulto Pul, Morbi, 2008"
+    }
+   ],
+   "charts": []
+  },
+  {
+   "id": "s4",
+   "dark": true,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 04",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1684.46875,
+     "y": 44,
+     "w": 155.53125,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "THE SOLUTION",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 96,
+     "w": 1137.421875,
+     "h": 156,
+     "align": "left",
+     "lh": 78,
+     "paras": [
+      [
+       {
+        "text": "FROM ISOLATED COMPLAINTS TO",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ],
+      [
+       {
+        "text": "CONNECTED",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       },
+       {
+        "text": " INFRASTRUCTURE INTELLIGENCE.",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 270,
+     "w": 1180,
+     "h": 68,
+     "align": "left",
+     "lh": 34,
+     "paras": [
+      [
+       {
+        "text": "DaraarVec is a cross-lingual infrastructure intelligence layer. It turns fragmented citizen observations into connected, explainable structural-risk evidence.",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(207, 200, 188)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 60,
+     "y": 408,
+     "w": 33.9375,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "जंग",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 120,
+     "y": 478,
+     "w": 31.90625,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "કાટ",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 40,
+     "y": 548,
+     "w": 48.375,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "गंजून",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 120,
+     "y": 638,
+     "w": 49.515625,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "jung",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 40,
+     "y": 718,
+     "w": 44.234375,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "rust",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 110,
+     "y": 788,
+     "w": 63.625,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "ٹک ٹک",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 225,
+     "y": 375,
+     "w": 210,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "01 · INPUT",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 225,
+     "y": 401,
+     "w": 210,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "Citizen observations",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 225,
+     "y": 465,
+     "w": 210,
+     "h": 72,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Any script, Hinglish or English. A read-only copy of portal data.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(175, 168, 157)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 3
+    },
+    {
+     "x": 453.328125,
+     "y": 696,
+     "w": 210,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "02 · ARITHMETIC",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 453.328125,
+     "y": 722,
+     "w": 210,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "Script identification",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 453.328125,
+     "y": 786,
+     "w": 210,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Unicode block ranges. No language-ID model.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(175, 168, 157)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 716.65625,
+     "y": 570,
+     "w": 140,
+     "h": 40,
+     "align": "center",
+     "lh": 40,
+     "paras": [
+      [
+       {
+        "text": "PARAM 2",
+        "family": "Anton",
+        "size": 34,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 681.65625,
+     "y": 696,
+     "w": 210,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "03 · AI",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 681.65625,
+     "y": 722,
+     "w": 210,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "BharatGen Param 2 Embedding",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 681.65625,
+     "y": 786,
+     "w": 210,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "The only AI model.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(175, 168, 157)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 910,
+     "y": 696,
+     "w": 210,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "04 · ARITHMETIC",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 910,
+     "y": 722,
+     "w": 210,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "Failure-mode matching",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 910,
+     "y": 786,
+     "w": 210,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Contrastive margin against 5 mechanisms.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(175, 168, 157)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1138.328125,
+     "y": 375,
+     "w": 210,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "05 · ARITHMETIC",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1138.328125,
+     "y": 401,
+     "w": 210,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "Evidence clustering",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1138.328125,
+     "y": 465,
+     "w": 210,
+     "h": 72,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Retellings across languages join one incident.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(175, 168, 157)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 3
+    },
+    {
+     "x": 1366.65625,
+     "y": 696,
+     "w": 210,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "06 · ARITHMETIC",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1366.65625,
+     "y": 722,
+     "w": 210,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "Temporal trend analysis",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1366.65625,
+     "y": 786,
+     "w": 210,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Decaying pressure and drift velocity per asset.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(175, 168, 157)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1595,
+     "y": 375,
+     "w": 210,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "07 · ARITHMETIC",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1595,
+     "y": 401,
+     "w": 210,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "Infrastructure intelligence",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1595,
+     "y": 465,
+     "w": 210,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Asset alert, inspection brief, audit log.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(175, 168, 157)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 951,
+     "w": 281.53125,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "1 MODEL CALL PER REPORT",
+        "family": "JetBrains Mono",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 2.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 544.265625,
+     "y": 951,
+     "w": 195.84375,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "0 GENERATED TEXT",
+        "family": "JetBrains Mono",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 2.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 922.84375,
+     "y": 951,
+     "w": 208.09375,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "EVERY CALL LOGGED",
+        "family": "JetBrains Mono",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 2.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1313.671875,
+     "y": 951,
+     "w": 526.328125,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "EVERY STEP AFTER 03 IS AUDITABLE ARITHMETIC",
+        "family": "JetBrains Mono",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 2.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1650,
+     "y": 700,
+     "w": 240,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "MORBI_JHULTO_PUL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 1.8
+       }
+      ],
+      [
+       {
+        "text": "RED · FOR INSPECTION",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 2
+    }
+   ],
+   "images": [],
+   "charts": []
+  },
+  {
+   "id": "s5",
+   "dark": false,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 05",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1477.109375,
+     "y": 44,
+     "w": 362.890625,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "POWERED BY BHARATGEN PARAM 2",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 1030,
+     "w": 1760,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "Model facts: BharatGen Param2-Embedding-1.4B model card. Scores: one real logged live call (logs/param2_calls.jsonl) on synthetic text. λ, α, τ: outputs/calibration.json.",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 96,
+     "w": 638.765625,
+     "h": 156,
+     "align": "left",
+     "lh": 78,
+     "paras": [
+      [
+       {
+        "text": "ONE EMBEDDING MODEL.",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ],
+      [
+       {
+        "text": "ZERO LLM DEPENDENCY.",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 304,
+     "w": 500,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "THE SOLE AI MODEL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 330,
+     "w": 500,
+     "h": 72,
+     "align": "left",
+     "lh": 36,
+     "paras": [
+      [
+       {
+        "text": "bharatgenai/",
+        "family": "Archivo",
+        "size": 30,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ],
+      [
+       {
+        "text": "Param2-Embedding-1.4B",
+        "family": "Archivo",
+        "size": 30,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 432,
+     "w": 500,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "VECTOR",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 458,
+     "w": 500,
+     "h": 56,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "2048-d output; first 1024 dims kept and renormalised",
+        "family": "Archivo",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 544,
+     "w": 500,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "COVERAGE (MODEL CARD)",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 570,
+     "w": 500,
+     "h": 56,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "English + 22 scheduled languages · 1.42B parameters",
+        "family": "Archivo",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 656,
+     "w": 500,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "RUNS",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 682,
+     "w": 500,
+     "h": 56,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "Locally or via the hosted API (per-text cosine ≥ 0.9999). Every call is logged.",
+        "family": "Archivo",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 630,
+     "y": 810,
+     "w": 248.40625,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "QUERY · GUJARATI REPORT",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 630,
+     "y": 836,
+     "w": 680,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "પુલના મુખ્ય કેબલ પર કાટ લાગ્યો છે, બે તાર તૂટી ગયા છે",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1360,
+     "y": 304,
+     "w": 480,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "HOW ONE REPORT IS SCORED · REAL LIVE CALL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1360,
+     "y": 340,
+     "w": 360,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Pull toward failure mechanisms",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1716,
+     "y": 370,
+     "w": 100.8125,
+     "h": 34,
+     "align": "left",
+     "lh": 34,
+     "paras": [
+      [
+       {
+        "text": "+0.706",
+        "family": "JetBrains Mono",
+        "size": 28,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1360,
+     "y": 446,
+     "w": 360,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Pull toward routine complaints × λ 0.9",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1716,
+     "y": 476,
+     "w": 100.8125,
+     "h": 34,
+     "align": "left",
+     "lh": 34,
+     "paras": [
+      [
+       {
+        "text": "−0.034",
+        "family": "JetBrains Mono",
+        "size": 28,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1360,
+     "y": 552,
+     "w": 360,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "Vote of 7 labelled neighbours × α 0.1",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1716,
+     "y": 582,
+     "w": 100.8125,
+     "h": 34,
+     "align": "left",
+     "lh": 34,
+     "paras": [
+      [
+       {
+        "text": "+0.100",
+        "family": "JetBrains Mono",
+        "size": 28,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1382,
+     "y": 666,
+     "w": 208.9375,
+     "h": 62,
+     "align": "left",
+     "lh": 62,
+     "paras": [
+      [
+       {
+        "text": "M = 0.773",
+        "family": "Anton",
+        "size": 56,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1382,
+     "y": 732,
+     "w": 430,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "> τ 0.00 → ",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       },
+       {
+        "text": "STRUCTURAL RISK · F1 CABLE CORROSION",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1360,
+     "y": 812,
+     "w": 480,
+     "h": 52,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "M = max sim(failure anchors) − λ · sim(routine anchors) + α · vote",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 106,
+     "y": 962,
+     "w": 380.171875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "NOT AI · DETERMINISTIC ARITHMETIC",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 552,
+     "y": 962,
+     "w": 1270,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Unicode script tagging · language-neutral lens z = unit(x − μ(script)) · clustering · pressure & alerts · static briefs",
+        "family": "Archivo",
+        "size": 21,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    }
+   ],
+   "images": [],
+   "charts": []
+  },
+  {
+   "id": "s6",
+   "dark": false,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 06",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1580.796875,
+     "y": 44,
+     "w": 259.203125,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "HOW DARAARVEC THINKS",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 1030,
+     "w": 1760,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "Unaltered screenshots of the running app (Morbi replay and demo export, synthetic data, 0 model calls), cropped.",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 96,
+     "w": 646.28125,
+     "h": 78,
+     "align": "left",
+     "lh": 78,
+     "paras": [
+      [
+       {
+        "text": "HOW DARAARVEC ",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       },
+       {
+        "text": "THINKS",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 190,
+     "w": 1500,
+     "h": 64,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "Separate reports converge on one asset and one failure mode. These signals measure how citizen reports change, not physical deterioration. They are not failure probabilities.",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 290,
+     "w": 23.046875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "01",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 128,
+     "y": 286,
+     "w": 327.53125,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Structural Failure Fingerprint",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 564,
+     "w": 560,
+     "h": 50,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "Pressure per mechanism, with a band showing what remains if the strongest report is removed.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 680,
+     "y": 290,
+     "w": 23.046875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "02",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 728,
+     "y": 286,
+     "w": 340.609375,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Structural Incident Genealogy",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 680,
+     "y": 564,
+     "w": 560,
+     "h": 50,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "Links only reports on the same asset and mechanism. Echoes vs independent agreement.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1280,
+     "y": 290,
+     "w": 23.046875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "03",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1328,
+     "y": 286,
+     "w": 272.578125,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Language Convergence",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1280,
+     "y": 564,
+     "w": 560,
+     "h": 50,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "More independent languages describing one problem make it harder to dismiss.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 650,
+     "w": 23.046875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "04",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 128,
+     "y": 646,
+     "w": 251.71875,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Collapse Drift Velocity",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 924,
+     "w": 560,
+     "h": 50,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "A rolling least-squares slope of warning pressure: is the evidence rising?",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 680,
+     "y": 650,
+     "w": 23.046875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "05",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 728,
+     "y": 646,
+     "w": 303.796875,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Semantic Near-Miss Radar",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 680,
+     "y": 924,
+     "w": 560,
+     "h": 50,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "Reports just below the alert line, with the exact gap and what would change it.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1280,
+     "y": 650,
+     "w": 23.046875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "06",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1328,
+     "y": 646,
+     "w": 331.5,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Explainable Evidence Ledger",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1280,
+     "y": 924,
+     "w": 560,
+     "h": 50,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "An append-only Black Box. Rebuild what the system knew at any moment.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    }
+   ],
+   "images": [
+    {
+     "x": 80,
+     "y": 324,
+     "w": 560,
+     "h": 230,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/fingerprint_529_881_1454x597.jpg",
+     "alt": ""
+    },
+    {
+     "x": 680,
+     "y": 324,
+     "w": 560,
+     "h": 230,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/genealogy_529_749_2631x1080.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1280,
+     "y": 324,
+     "w": 270,
+     "h": 230,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/genealogy_3187_1524_601x512.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1570,
+     "y": 324,
+     "w": 270,
+     "h": 230,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/genealogy_3187_691_601x512.jpg",
+     "alt": ""
+    },
+    {
+     "x": 80,
+     "y": 684,
+     "w": 560,
+     "h": 230,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/command_1753_1374_1141x469.jpg",
+     "alt": ""
+    },
+    {
+     "x": 680,
+     "y": 684,
+     "w": 560,
+     "h": 230,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/nearmiss_2172_1311_1616x664.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1280,
+     "y": 684,
+     "w": 560,
+     "h": 230,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/blackbox_529_428_3259x1338.jpg",
+     "alt": ""
+    }
+   ],
+   "charts": []
+  },
+  {
+   "id": "s7",
+   "dark": true,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 07",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1567.828125,
+     "y": 44,
+     "w": 272.171875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "THE PRODUCT IN ACTION",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 1030,
+     "w": 1760,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "Unaltered screenshots of the running DaraarVec app, cropped. Synthetic data. Header shows the live counters: BharatGen Param 2 · 0 LLMs.",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 0.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 96,
+     "w": 624.03125,
+     "h": 78,
+     "align": "left",
+     "lh": 78,
+     "paras": [
+      [
+       {
+        "text": "THE PRODUCT, ",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       },
+       {
+        "text": "RUNNING.",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 857,
+     "w": 1120,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "COMMAND CENTRE · STRUCTURAL RISK DASHBOARD · AAPLE SARKAR-FORMAT SAMPLE EXPORT (SYNTHETIC)",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1240,
+     "y": 383,
+     "w": 290,
+     "h": 40,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "01",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0.84
+       },
+       {
+        "text": " MULTILINGUAL SIMULATOR · SIGNAL LAB",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1550,
+     "y": 383,
+     "w": 290,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "02",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0.84
+       },
+       {
+        "text": " BATCH GRIEVANCE TRIAGE",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1240,
+     "y": 618,
+     "w": 290,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "03",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0.84
+       },
+       {
+        "text": " MORBI FORENSIC REPLAY",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1550,
+     "y": 618,
+     "w": 290,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "04",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0.84
+       },
+       {
+        "text": " EVIDENCE CLUSTERING",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1240,
+     "y": 833,
+     "w": 290,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "05",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0.84
+       },
+       {
+        "text": " CONFUSION ZONE · EVALUATION",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1550,
+     "y": 833,
+     "w": 290,
+     "h": 40,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "06",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0.84
+       },
+       {
+        "text": " GOVERNMENT IMPLEMENTATION EXPLORER",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0.84
+       }
+      ]
+     ],
+     "lines": 2
+    }
+   ],
+   "images": [
+    {
+     "x": 80,
+     "y": 210,
+     "w": 1120,
+     "h": 631,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/command_480_0_3360x1893.jpg",
+     "alt": "Command Centre"
+    },
+    {
+     "x": 1240,
+     "y": 210,
+     "w": 290,
+     "h": 163,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/app_signal_lab_529_758_1536x864.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1550,
+     "y": 210,
+     "w": 290,
+     "h": 163,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/triage_529_327_3259x1833.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1240,
+     "y": 445,
+     "w": 290,
+     "h": 163,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/app_replay_529_383_2658x1495.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1550,
+     "y": 445,
+     "w": 290,
+     "h": 163,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/genealogy_529_484_2631x1479.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1240,
+     "y": 660,
+     "w": 290,
+     "h": 163,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/eval_529_961_1885x1060.jpg",
+     "alt": ""
+    },
+    {
+     "x": 1550,
+     "y": 660,
+     "w": 290,
+     "h": 163,
+     "src": "/Users/okayarush/PROJECTS/DARAARVEC/presentation_assets/crops/implementation_529_327_3259x1833.jpg",
+     "alt": ""
+    }
+   ],
+   "charts": []
+  },
+  {
+   "id": "s8",
+   "dark": false,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 08",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1710.390625,
+     "y": 44,
+     "w": 129.609375,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "EVALUATION",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 1030,
+     "w": 1760,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "Sources: evaluation/evaluation_results.md · outputs/eval_report.json · outputs/ablation.md. Hand-authored synthetic data. No BharatGen model-card benchmark is used here.",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 96,
+     "w": 628.390625,
+     "h": 78,
+     "align": "left",
+     "lh": 78,
+     "paras": [
+      [
+       {
+        "text": "SHOW US THE ",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       },
+       {
+        "text": "EVIDENCE.",
+        "family": "Anton",
+        "size": 72,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 186,
+     "w": 1700,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Held-out test split, n = 105, never used for tuning. λ, τ and α were calibrated on a separate 105 reports. All data synthetic.",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 256,
+     "w": 250,
+     "h": 62,
+     "align": "left",
+     "lh": 62,
+     "paras": [
+      [
+       {
+        "text": "0.876",
+        "family": "Anton",
+        "size": 58,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 318,
+     "w": 250,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ACCURACY",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 350,
+     "y": 256,
+     "w": 250,
+     "h": 62,
+     "align": "left",
+     "lh": 62,
+     "paras": [
+      [
+       {
+        "text": "0.81",
+        "family": "Anton",
+        "size": 58,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 350,
+     "y": 318,
+     "w": 250,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "PRECISION",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 360,
+     "w": 250,
+     "h": 62,
+     "align": "left",
+     "lh": 62,
+     "paras": [
+      [
+       {
+        "text": "0.98",
+        "family": "Anton",
+        "size": 58,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 422,
+     "w": 250,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "RECALL",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 350,
+     "y": 360,
+     "w": 250,
+     "h": 62,
+     "align": "left",
+     "lh": 62,
+     "paras": [
+      [
+       {
+        "text": "0.89",
+        "family": "Anton",
+        "size": 58,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 350,
+     "y": 422,
+     "w": 250,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "F1",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 234,
+     "y": 472,
+     "w": 180,
+     "h": 32,
+     "align": "center",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "FLAGGED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 418,
+     "y": 472,
+     "w": 180,
+     "h": 32,
+     "align": "center",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "NOT FLAGGED",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 508,
+     "w": 150,
+     "h": 90,
+     "align": "left",
+     "lh": 90,
+     "paras": [
+      [
+       {
+        "text": "STRUCTURAL",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 298.296875,
+     "y": 525,
+     "w": 51.390625,
+     "h": 56,
+     "align": "left",
+     "lh": 56,
+     "paras": [
+      [
+       {
+        "text": "52",
+        "family": "Anton",
+        "size": 52,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 499.390625,
+     "y": 525,
+     "w": 17.203125,
+     "h": 56,
+     "align": "left",
+     "lh": 56,
+     "paras": [
+      [
+       {
+        "text": "1",
+        "family": "Anton",
+        "size": 52,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 255, 255)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 602,
+     "w": 150,
+     "h": 90,
+     "align": "left",
+     "lh": 90,
+     "paras": [
+      [
+       {
+        "text": "ROUTINE",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 302.546875,
+     "y": 619,
+     "w": 42.890625,
+     "h": 56,
+     "align": "left",
+     "lh": 56,
+     "paras": [
+      [
+       {
+        "text": "12",
+        "family": "Anton",
+        "size": 52,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 482.296875,
+     "y": 619,
+     "w": 51.390625,
+     "h": 56,
+     "align": "left",
+     "lh": 56,
+     "paras": [
+      [
+       {
+        "text": "40",
+        "family": "Anton",
+        "size": 52,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 704,
+     "w": 520,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Failure-mode accuracy on true positives: 1.00",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 650,
+     "y": 262,
+     "w": 560,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "THRESHOLD TRADE-OFF · PRECISION ",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       },
+       {
+        "text": "■",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 1.8
+       },
+       {
+        "text": " RECALL ",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       },
+       {
+        "text": "■",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 650,
+     "y": 630,
+     "w": 560,
+     "h": 25,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "Raising τ to 0.15 cuts false alarms from 12 to 3; recall falls to 0.87.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1280,
+     "y": 262,
+     "w": 560,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ACCURACY BY LANGUAGE · N ≥ 15 EACH",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1280,
+     "y": 600,
+     "w": 560,
+     "h": 50,
+     "align": "left",
+     "lh": 25,
+     "paras": [
+      [
+       {
+        "text": "Tamil, Bengali, Odia, Malayalam, Telugu, Punjabi: 1–3 test rows each, indicative only. Kannada, Urdu: none in the test split.",
+        "family": "Archivo",
+        "size": 19,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 786,
+     "w": 422,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "THE ONE MISS",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 814,
+     "w": 422,
+     "h": 87,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "பாலத்தின் முக்கிய கம்பியில் துரு, புதிய பெயிண்ட் அடித்து மறைத்திருக்கிறார்கள்",
+        "family": "Archivo",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 3
+    },
+    {
+     "x": 80,
+     "y": 909,
+     "w": 422,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Tamil · cable rust hidden by paint · margin −0.008",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 526,
+     "y": 786,
+     "w": 422,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "TYPICAL FALSE ALARMS",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 526,
+     "y": 814,
+     "w": 422,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "“signal kharab hai chowk pe” · “road pe gaddhe hi gaddhe”",
+        "family": "Archivo",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 526,
+     "y": 880,
+     "w": 422,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Routine traffic and pothole complaints; clear-noise accuracy 0.70",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 972,
+     "y": 786,
+     "w": 422,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "SECOND HELD-OUT SET · PORTAL EXPORT",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 972,
+     "y": 814,
+     "w": 422,
+     "h": 58,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "n = 80 · accuracy 0.963 · precision 0.91 · recall 1.00",
+        "family": "Archivo",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 972,
+     "y": 880,
+     "w": 422,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "Ablation: the raw embedding score keeps recall 0.11 at τ 0.25; the lens + v3 scorer keeps 0.77.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1418,
+     "y": 786,
+     "w": 422,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "NOT CLAIMED",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1418,
+     "y": 814,
+     "w": 422,
+     "h": 29,
+     "align": "left",
+     "lh": 29,
+     "paras": [
+      [
+       {
+        "text": "No keyword-search baseline was run.",
+        "family": "Archivo",
+        "size": 22,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1418,
+     "y": 851,
+     "w": 422,
+     "h": 48,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "So none is reported. Real grievance logs will be noisier than this data.",
+        "family": "Archivo",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    }
+   ],
+   "images": [],
+   "charts": [
+    {
+     "x": 650,
+     "y": 290,
+     "w": 560,
+     "h": 330,
+     "id": "sweep"
+    },
+    {
+     "x": 1280,
+     "y": 290,
+     "w": 560,
+     "h": 300,
+     "id": "langs"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "dark": false,
+   "texts": [
+    {
+     "x": 80,
+     "y": 44,
+     "w": 181.46875,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       },
+       {
+        "text": "/",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       },
+       {
+        "text": " 09",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1282.71875,
+     "y": 44,
+     "w": 557.28125,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "FROM ONE USE CASE TO INDIA’S INFRASTRUCTURE",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 1030,
+     "w": 1760,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "Portal registry: web/src/data/states.ts (each entry cites a public source). Tile cartogram: not to scale, not a boundary map. Aaple Sarkar: NeGD directory, CAG report 1/2023.",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0.6
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 96,
+     "w": 1152.484375,
+     "h": 132,
+     "align": "left",
+     "lh": 66,
+     "paras": [
+      [
+       {
+        "text": "WE DON’T REPLACE EXISTING GOVERNMENT SYSTEMS.",
+        "family": "Anton",
+        "size": 60,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ],
+      [
+       {
+        "text": "WE MAKE THEIR SIGNALS MORE INTELLIGIBLE.",
+        "family": "Anton",
+        "size": 60,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 80,
+     "y": 270,
+     "w": 640,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "STATE GRIEVANCE PORTALS · DEPLOYMENT EXPLORER DATA",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 106,
+     "y": 801,
+     "w": 201.609375,
+     "h": 18,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "OFFICIAL PORTAL · 14",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 406,
+     "y": 801,
+     "w": 201.609375,
+     "h": 18,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "SECONDARY SOURCE · 4",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 106,
+     "y": 830,
+     "w": 151.203125,
+     "h": 18,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "UNCONFIRMED · 1",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 406,
+     "y": 830,
+     "w": 161.28125,
+     "h": 18,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "VIA CPGRAMS · 17",
+        "family": "JetBrains Mono",
+        "size": 14,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 1.68
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 80,
+     "y": 860,
+     "w": 620,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "Orange outline: Maharashtra (flagship proposal) and Gujarat (Morbi).",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 798,
+     "y": 286,
+     "w": 199,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "EXISTS TODAY",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 798,
+     "y": 314,
+     "w": 199,
+     "h": 84,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "Existing grievance platforms",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 3
+    },
+    {
+     "x": 798,
+     "y": 408,
+     "w": 199,
+     "h": 88,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "e.g. Aaple Sarkar, Maharashtra — live since 2015, routes complaints to departments",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 4
+    },
+    {
+     "x": 1073,
+     "y": 286,
+     "w": 199,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "PROPOSED · READ-ONLY",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 255, 255)",
+        "ls": 1.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1073,
+     "y": 314,
+     "w": 199,
+     "h": 56,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "DaraarVec intelligence layer",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(255, 255, 255)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1073,
+     "y": 380,
+     "w": 199,
+     "h": 66,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "Reads a copy: CSV export works today; API or sidecar needs permission",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 255, 255)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 3
+    },
+    {
+     "x": 1348,
+     "y": 286,
+     "w": 199,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "PROPOSED",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1348,
+     "y": 314,
+     "w": 199,
+     "h": 56,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "Evidence & prioritisation",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1348,
+     "y": 380,
+     "w": 199,
+     "h": 44,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "Asset alerts, mechanisms, ticket-linked briefs",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1623,
+     "y": 286,
+     "w": 199,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "EXISTS TODAY",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 1.04
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1623,
+     "y": 314,
+     "w": 199,
+     "h": 56,
+     "align": "left",
+     "lh": 28,
+     "paras": [
+      [
+       {
+        "text": "Authorities & inspection teams",
+        "family": "Archivo",
+        "size": 23,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 2
+    },
+    {
+     "x": 1623,
+     "y": 380,
+     "w": 199,
+     "h": 66,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "PWD, municipal bodies, nodal officers decide and inspect",
+        "family": "Archivo",
+        "size": 17,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 3
+    },
+    {
+     "x": 780,
+     "y": 584,
+     "w": 1060,
+     "h": 26,
+     "align": "left",
+     "lh": 26,
+     "paras": [
+      [
+       {
+        "text": "0 changes to the citizen-facing portal · 0 records written back · no government endorsement or access exists yet",
+        "family": "Archivo",
+        "size": 20,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 780,
+     "y": 668,
+     "w": 1060,
+     "h": 20,
+     "align": "left",
+     "lh": 20,
+     "paras": [
+      [
+       {
+        "text": "ASSET CLASSES",
+        "family": "JetBrains Mono",
+        "size": 15,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.8
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 798,
+     "y": 714,
+     "w": 89.390625,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Bridges",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 798,
+     "y": 754,
+     "w": 102.96875,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "IN THE DEMO",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.56
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1155.328125,
+     "y": 714,
+     "w": 107.9375,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Buildings",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1155.328125,
+     "y": 754,
+     "w": 102.96875,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "IN THE DEMO",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.56
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1512.65625,
+     "y": 714,
+     "w": 73.8125,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Roads",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1512.65625,
+     "y": 754,
+     "w": 102.96875,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "IN THE DEMO",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 1.56
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 798,
+     "y": 826,
+     "w": 103.90625,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Drainage",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 798,
+     "y": 866,
+     "w": 121.6875,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "NEEDS ANCHORS",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.56
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1155.328125,
+     "y": 826,
+     "w": 160.46875,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Public utilities",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1155.328125,
+     "y": 866,
+     "w": 121.6875,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "NEEDS ANCHORS",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.56
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1512.65625,
+     "y": 826,
+     "w": 220.109375,
+     "h": 30,
+     "align": "left",
+     "lh": 30,
+     "paras": [
+      [
+       {
+        "text": "Other public assets",
+        "family": "Archivo",
+        "size": 24,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(13, 12, 11)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1512.65625,
+     "y": 866,
+     "w": 121.6875,
+     "h": 18,
+     "align": "left",
+     "lh": 18,
+     "paras": [
+      [
+       {
+        "text": "NEEDS ANCHORS",
+        "family": "JetBrains Mono",
+        "size": 13,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(90, 84, 77)",
+        "ls": 1.56
+       }
+      ]
+     ],
+     "lines": 1
+    }
+   ],
+   "images": [],
+   "charts": []
+  },
+  {
+   "id": "s10",
+   "dark": true,
+   "texts": [
+    {
+     "x": 174,
+     "y": 684,
+     "w": 33.9375,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "जंग",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(168, 162, 154)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1484,
+     "y": 596,
+     "w": 31.90625,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "કાટ",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(168, 162, 154)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 174,
+     "y": 904,
+     "w": 69.1875,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "गंजलेले",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(168, 162, 154)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1794,
+     "y": 880,
+     "w": 44.234375,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "rust",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(168, 162, 154)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 764,
+     "y": 596,
+     "w": 49.515625,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "jung",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(168, 162, 154)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1664,
+     "y": 644,
+     "w": 55.703125,
+     "h": 32,
+     "align": "left",
+     "lh": 32,
+     "paras": [
+      [
+       {
+        "text": "துரு",
+        "family": "Archivo",
+        "size": 26,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(168, 162, 154)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 110,
+     "y": 150,
+     "w": 1043.359375,
+     "h": 240,
+     "align": "left",
+     "lh": 240,
+     "paras": [
+      [
+       {
+        "text": "DARAARVEC",
+        "family": "Anton",
+        "size": 240,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 2.4
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 118,
+     "y": 418,
+     "w": 972.90625,
+     "h": 56,
+     "align": "left",
+     "lh": 56,
+     "paras": [
+      [
+       {
+        "text": "FIND THE CRACK BEFORE THE COLLAPSE.",
+        "family": "Archivo",
+        "size": 46,
+        "weight": 700,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 0
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1571.890625,
+     "y": 176,
+     "w": 228.109375,
+     "h": 100,
+     "align": "left",
+     "lh": 100,
+     "paras": [
+      [
+       {
+        "text": "ARVA",
+        "family": "Anton",
+        "size": 96,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(238, 232, 222)",
+        "ls": 11.52
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 1463.015625,
+     "y": 290,
+     "w": 336.984375,
+     "h": 24,
+     "align": "left",
+     "lh": 24,
+     "paras": [
+      [
+       {
+        "text": "MADE IN THE WORLD OF ",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 2.16
+       },
+       {
+        "text": "ARVA.",
+        "family": "JetBrains Mono",
+        "size": 18,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(255, 75, 0)",
+        "ls": 2.16
+       }
+      ]
+     ],
+     "lines": 1
+    },
+    {
+     "x": 118,
+     "y": 1022,
+     "w": 817.921875,
+     "h": 22,
+     "align": "left",
+     "lh": 22,
+     "paras": [
+      [
+       {
+        "text": "TEAM GODDAMN · TM-9DA4F254B0B · BHARATGEN EMBEDDATHON 2026 · IIT BOMBAY",
+        "family": "JetBrains Mono",
+        "size": 16,
+        "weight": 400,
+        "italic": false,
+        "color": "rgb(138, 131, 122)",
+        "ls": 1.92
+       }
+      ]
+     ],
+     "lines": 1
+    }
+   ],
+   "images": [],
+   "charts": []
+  }
+ ],
+ "issues": []
+}

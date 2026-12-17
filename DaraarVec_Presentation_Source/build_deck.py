@@ -202,7 +202,7 @@ def hero_svg(closing=False):
     # thread: crack → along the cable toward the tower, then horizontal out of frame at y=590 (film motif)
     ty = 590
     o.append(f'<path d="M{cx+26:.1f},{cy+40:.1f} L{cx+26+(ty-cy-40)*0.32:.1f},{ty} L{W+20},{ty}" fill="none" stroke="{ORANGE}" stroke-width="2.4"/>')
-    o.append(f'<text x="{W-80}" y="{ty-16}" text-anchor="end" font-family="JBM" font-size="15" letter-spacing="2.4" fill="{ORANGE}">SIGNAL</text>')
+    o.append(f'<text x="1490" y="{ty-16}" text-anchor="end" font-family="JBM" font-size="15" letter-spacing="2.4" fill="{ORANGE}">SIGNAL</text>')
     if closing:
         pass
     o.append("</svg>")
@@ -239,7 +239,7 @@ def network_svg():
 def network_words():
     my = lambda y: 640 + (y - 70) * 0.40
     words = [(160, 290, "जंग", "deva"), (1470, 70, "કાટ", "gujr"), (160, 840, "गंजलेले", "deva"),
-             (1780, 780, "rust", "latn"), (750, 70, "jung", "latn"), (1210, 870, "துரு", "taml")]
+             (1780, 780, "rust", "latn"), (750, 70, "jung", "latn"), (1650, 190, "துரு", "taml")]
     return "".join(f'<div data-t class="nw {c}" style="left:{x+14}px;top:{my(y)-44:.0f}px">{w}</div>' for x, y, w, c in words)
 
 
@@ -326,7 +326,7 @@ def scoring_svg(w=720, h=520):
 # ---- slide 8: html/svg fallbacks for the two native charts
 def sweep_svg(w=560, h=330):
     taus = [0.0, 0.15, 0.25, 0.35]
-    pl, pr, pt, pb = 54, 20, 20, 44
+    pl, pr, pt, pb = 54, 34, 20, 44
     X = lambda t: pl + (w - pl - pr) * t / 0.35
     Y = lambda v: pt + (h - pt - pb) * (1 - (v - 0.5) / 0.5)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">']
@@ -355,7 +355,7 @@ def langbar_svg(langs, w=560, h=300):
     return "\n".join(o)
 
 
-def cartogram_svg(cell=46, gap=5):
+def cartogram_svg(cell=54, gap=6):
     col = {"official": INK, "secondary": "#7A6A1E", "unverified": ORANGE, "cpgrams": PAPER}
     xs = max(s["x"] + s["w"] for s in STATES)
     ys = max(s["y"] for s in STATES) + 1
@@ -423,7 +423,7 @@ def s2():
   <div class="pills">{status}</div>
   <div class="iso"><i></i></div>
 </div>''')
-    return f'''<section class="slide" id="s2">{chrome(2, title="THE PROBLEM", src="Reports: rows of DaraarVec’s hand-authored synthetic dataset (departments as declared there). Portal labels, ticket IDs and statuses are illustrative. 21-day text: grievances.maharashtra.gov.in, captured 17 Dec 2026.")}
+    return f'''<section class="slide" id="s2">{chrome(2, title="THE PROBLEM", src="Reports, departments: DaraarVec synthetic dataset. Channels, ticket IDs, statuses: illustrative. Quote: grievances.maharashtra.gov.in, 17 Dec 2026.")}
   <div data-t class="h2a">CITIZENS REPORTED. SYSTEMS RECORDED.</div>
   <div data-t class="h2b o">THE WARNINGS WERE NOT NECESSARILY CONNECTED.</div>
   <div class="heads"><span data-t class="mono">CITIZEN OBSERVATION</span><span data-t class="mono">CHANNEL</span><span data-t class="mono">DEPARTMENT · TICKET</span><span data-t class="mono">OWN WORKFLOW</span></div>
@@ -438,25 +438,25 @@ def s2():
 
 def s3():
     photo = crop_px(PHOTO, 150, 60, 650, 380, 560, gray=True, tag="_gray")
-    return f'''<section class="slide" id="s3">{chrome(3, title="THE MORBI CASE STUDY", src="Facts: Gujarat SIT report as reported by Business Standard and ThePrint (Feb 2023). Death toll: official figure, 135. Photo: Camaal Mustafa Sikander, 2008, CC BY 3.0 (Wikimedia Commons), cropped, greyscale. Map: © OpenStreetMap contributors (ODbL).")}
+    return f'''<section class="slide" id="s3">{chrome(3, title="THE MORBI CASE STUDY", src="SIT findings: Business Standard, ThePrint (Feb 2023). Photo: Camaal Mustafa Sikander, CC BY 3.0, Wikimedia Commons (cropped, greyscale). Map © OpenStreetMap, ODbL.")}
   <div data-t class="h3">WHAT IF FRAGMENTED SIGNALS COULD<br>HAVE BEEN <span class="o">CONNECTED EARLIER?</span></div>
   <div class="c3l">{pic(photo, 560, alt="Jhulto Pul, Morbi, 2008")}
-    <div data-t class="cap3 mono">JHULTO PUL, MORBI · 2008 · 14 YEARS BEFORE THE COLLAPSE</div>
+    <div data-t class="cap3 mono">JHULTO PUL, MORBI · PHOTOGRAPHED IN 2008</div>
     <div class="mapbox">{osm_svg()}<div data-t class="maplab mono">JHULTO PUL · MACHCHHU RIVER<br>22.8183° N · 70.8429° E · MORBI, GUJARAT</div></div>
   </div>
   <div class="c3r">
     <div class="facts3">
       <div class="f3"><div data-t class="fbig">26 OCT</div><div data-t class="fl">2022 · reopened after a renovation</div></div>
-      <div class="f3"><div data-t class="fbig">30 OCT</div><div data-t class="fl">~18:30 IST · the span collapsed into the river</div></div>
+      <div class="f3"><div data-t class="fbig">30 OCT</div><div data-t class="fl">~18:30 IST · the span collapsed</div></div>
       <div class="f3"><div data-t class="fbig o">135</div><div data-t class="fl">people died (official toll)</div></div>
     </div>
     <div class="k3"><span data-t class="chip hist mono">VERIFIED HISTORICAL</span><span data-t class="mono k3t">MECHANISMS NAMED BY THE GUJARAT SIT</span></div>
     <div class="mech">{mechanism_svg()}</div>
     <div class="mlist">
-      <div data-t class="mi"><b class="o">1</b> Corroded main-cable wires</div>
-      <div data-t class="mi"><b class="o">2</b> Old suspenders welded to new ones</div>
-      <div data-t class="mi"><b class="o">3</b> Heavy aluminium deck replaced the wooden one</div>
-      <div data-t class="mi"><b class="o">4</b> Overcrowding; no load test before reopening</div>
+      <div data-t class="mi"><b class="o">1</b>&nbsp;&nbsp;Corroded main-cable wires</div>
+      <div data-t class="mi"><b class="o">2</b>&nbsp;&nbsp;Old suspenders welded to new</div>
+      <div data-t class="mi"><b class="o">3</b>&nbsp;&nbsp;Heavier aluminium deck, not wood</div>
+      <div data-t class="mi"><b class="o">4</b>&nbsp;&nbsp;Overcrowding; no load test</div>
     </div>
     <div class="retro"><div class="rk"><span data-t class="chip ctf mono">COUNTERFACTUAL</span><span data-t class="mono k3t">RETROSPECTIVE EXPERIMENT ON SYNTHETIC REPORTS</span></div>
       <div data-t class="rt">{A["n_reports"]} hand-authored reports, real Param 2 vectors: DaraarVec’s first RED fires <b class="o">27 Oct 17:23 IST</b>, {M["lead_red_h"]:.0f} h before the collapse time, after {M["reports_before_red"]} reports.</div>
@@ -476,7 +476,7 @@ def s4():
     x0, x1, y = 330, 1700, 600
     xs = [x0 + i * (x1 - x0) / 6 for i in range(7)]
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" class="abs">']
-    frags = [(60, 420, "जंग"), (40, 520, "કાટ"), (90, 700, "jung"), (30, 790, "rust"), (110, 330, "गंजून"), (70, 880, "ٹک ٹک")]
+    frags = [(60, 430, "जंग"), (120, 500, "કાટ"), (40, 570, "गंजून"), (120, 660, "jung"), (40, 740, "rust"), (110, 810, "ٹک ٹک")]
     for fx, fy, _ in frags:
         svg.append(f'<path d="M{fx+60},{fy} C{fx+120},{fy} {x0-60},{y} {x0},{y}" fill="none" stroke="#5A544D" stroke-width="1.2" stroke-dasharray="3 4"/>')
     svg.append(f'<line x1="{x0}" y1="{y}" x2="{x1+60}" y2="{y}" stroke="{ORANGE}" stroke-width="3"/>')
@@ -502,17 +502,18 @@ def s4():
   <div data-t class="h4">FROM ISOLATED COMPLAINTS TO<br><span class="o">CONNECTED</span> INFRASTRUCTURE INTELLIGENCE.</div>
   <div data-t class="l4">DaraarVec is a cross-lingual infrastructure intelligence layer. It turns fragmented citizen observations into connected, explainable structural-risk evidence.</div>
   {frag_html}{"".join(labels)}
-  <div data-t class="mono outlab">ASSET · MORBI_JHULTO_PUL<br><span class="o">RED · EVIDENCE FOR INSPECTION</span></div>
+  <div class="strip4"><span data-t class="mono">1 MODEL CALL PER REPORT</span><span data-t class="mono">0 GENERATED TEXT</span><span data-t class="mono">EVERY CALL LOGGED</span><span data-t class="mono">EVERY STEP AFTER 03 IS AUDITABLE ARITHMETIC</span></div>
+  <div data-t class="mono outlab">MORBI_JHULTO_PUL<br><span class="o">RED · FOR INSPECTION</span></div>
 </section>'''
 
 
 def s5():
     lam, alpha = cal["lambda"], cal["alpha"]
-    return f'''<section class="slide" id="s5">{chrome(5, title="POWERED BY BHARATGEN PARAM 2", src="Model facts: Param2-Embedding-1.4B model card (BharatGen). Scores: a real live call logged in logs/param2_calls.jsonl; text is synthetic. Calibrated λ, α, τ from outputs/calibration.json.")}
+    return f'''<section class="slide" id="s5">{chrome(5, title="POWERED BY BHARATGEN PARAM 2", src="Model facts: BharatGen Param2-Embedding-1.4B model card. Scores: one real logged live call (logs/param2_calls.jsonl) on synthetic text. λ, α, τ: outputs/calibration.json.")}
   <div data-t class="h5">ONE EMBEDDING MODEL.<br><span class="o">ZERO LLM DEPENDENCY.</span></div>
   <div class="spec">
     <div class="sp"><div data-t class="mono spk">THE SOLE AI MODEL</div><div data-t class="spv">bharatgenai/<br>Param2-Embedding-1.4B</div></div>
-    <div class="sp"><div data-t class="mono spk">VECTOR</div><div data-t class="spv2">2048-d output → first 1024 dims kept, re-normalised</div></div>
+    <div class="sp"><div data-t class="mono spk">VECTOR</div><div data-t class="spv2">2048-d output; first 1024 dims kept and renormalised</div></div>
     <div class="sp"><div data-t class="mono spk">COVERAGE (MODEL CARD)</div><div data-t class="spv2">English + 22 scheduled languages · 1.42B parameters</div></div>
     <div class="sp"><div data-t class="mono spk">RUNS</div><div data-t class="spv2">Locally or via the hosted API (per-text cosine ≥ 0.9999). Every call is logged.</div></div>
   </div>
@@ -541,7 +542,7 @@ def s6():
     W, a6 = 560, 230 / 560
     t = [
         tile(1, "Structural Failure Fingerprint", "Pressure per mechanism, with a band showing what remains if the strongest report is removed.",
-             pic(crop(APP / "fingerprint.png", 193, 252, 723, 560, W, aspect=a6), W)),
+             pic(crop(APP / "fingerprint.png", 193, 300, 723, 560, W, aspect=a6), W)),
         tile(2, "Structural Incident Genealogy", "Links only reports on the same asset and mechanism. Echoes vs independent agreement.",
              pic(crop(APP / "genealogy.png", 193, 300, 1152, 640, W, aspect=a6), W)),
         tile(3, "Language Convergence", "More independent languages describing one problem make it harder to dismiss.",
@@ -565,11 +566,11 @@ def s7():
     W, a7 = 290, 0.5625
     tiles = [
         ("01", "Multilingual simulator · Signal Lab", crop(SUBA / "app_signal_lab.jpg", 193, 276, 753, 592, W, aspect=a7)),
-        ("02", "Batch grievance triage", crop(APP / "triage.png", 193, 400, 1381, 787, W, aspect=a7)),
+        ("02", "Batch grievance triage", crop(APP / "triage.png", 193, 470, 1381, 787, W, aspect=a7)),
         ("03", "Morbi forensic replay", crop(SUBA / "app_replay.jpg", 193, 214, 1162, 610, W, aspect=a7)),
         ("04", "Evidence clustering", crop(APP / "genealogy.png", 193, 252, 1152, 640, W, aspect=a7)),
         ("05", "Confusion zone · evaluation", crop(APP / "eval.png", 193, 300, 880, 787, W, aspect=a7)),
-        ("06", "Government implementation explorer", crop(APP / "implementation.png", 193, 300, 1381, 565, W, aspect=a7)),
+        ("06", "Government implementation explorer", crop(APP / "implementation.png", 193, 300, 1381, 565, W, aspect=a7, anchor="t")),
     ]
     th = "".join(f'<div class="t7">{pic(c, W)}<div data-t class="mono t7l"><span class="o">{n}</span> {l}</div></div>' for n, l, c in tiles)
     return f'''<section class="slide dark" id="s7">{chrome(7, dark=True, title="THE PRODUCT IN ACTION", src="Unaltered screenshots of the running DaraarVec app, cropped. Synthetic data. Header shows the live counters: BharatGen Param 2 · 0 LLMs.")}
@@ -585,7 +586,7 @@ def s8():
     CH = {"sweep": {t: dict(p=TH[t]["precision"], r=TH[t]["recall"]) for t in (0.0, 0.15, 0.25, 0.35)},
           "langs": [(n, a) for n, _, a in langs]}
     (SRC / "charts.json").write_text(json.dumps(CH, indent=1))
-    return f'''<section class="slide" id="s8">{chrome(8, title="EVALUATION", src="evaluation/evaluation_results.md · outputs/eval_report.json · outputs/ablation.md. All data synthetic and hand-authored. BharatGen's published MTEB scores are not used here.")}
+    return f'''<section class="slide" id="s8">{chrome(8, title="EVALUATION", src="Sources: evaluation/evaluation_results.md · outputs/eval_report.json · outputs/ablation.md. Hand-authored synthetic data. No BharatGen model-card benchmark is used here.")}
   <div data-t class="h8">SHOW US THE <span class="o">EVIDENCE.</span></div>
   <div data-t class="l8">Held-out test split, n = {T0["n_test"]}, never used for tuning. λ, τ and α were calibrated on a separate {ev["n_calib"]} reports. All data synthetic.</div>
   <div class="c8a">
@@ -618,7 +619,7 @@ def s8():
 def s9():
     carto, cw, chh = cartogram_svg()
     cnt = {k: sum(1 for s in STATES if s["verify"] == k) for k in ("official", "secondary", "unverified", "cpgrams")}
-    return f'''<section class="slide" id="s9">{chrome(9, title="FROM ONE USE CASE TO INDIA’S INFRASTRUCTURE", src="Portal registry: web/src/data/states.ts (every portal checked against a public source on 17 Dec 2026). Tile cartogram, not to scale and not a boundary map. Aaple Sarkar facts: NeGD directory, CAG report 1/2023.")}
+    return f'''<section class="slide" id="s9">{chrome(9, title="FROM ONE USE CASE TO INDIA’S INFRASTRUCTURE", src="Portal registry: web/src/data/states.ts (each entry cites a public source). Tile cartogram: not to scale, not a boundary map. Aaple Sarkar: NeGD directory, CAG report 1/2023.")}
   <div data-t class="h9">WE DON’T REPLACE EXISTING GOVERNMENT SYSTEMS.<br><span class="o">WE MAKE THEIR SIGNALS MORE INTELLIGIBLE.</span></div>
   <div class="c9l"><div data-t class="mono k9">STATE GRIEVANCE PORTALS · DEPLOYMENT EXPLORER DATA</div>
     <div class="carto" style="width:{cw}px;height:{chh}px">{carto}</div>
@@ -666,7 +667,7 @@ def s10():
 
 NOTES = {
     1: "Open on the image. The crack is never just a crack: it is a signal. DaraarVec, the Cross-Lingual Structural Decay and Collapse Radar, built on BharatGen Param 2 Embedding.",
-    2: "Citizens already report what they see, on state and central portals. Each report becomes a ticket in its own language, department and workflow. Three of these five describe the same bridge, but nothing joins them. The 21-day text is one state portal's published redressal window, not a deletion rule. All reports shown are synthetic.",
+    2: "Citizens already report what they see, on state and central portals. Each report becomes a ticket in its own language, department and workflow. Four of these five describe the same bridge, filed with three departments, but nothing joins them. The 21-day text is one state portal's published redressal window, not a deletion rule. All reports shown are synthetic.",
     3: "Morbi, 30 October 2022: the Jhulto Pul collapsed four days after reopening; 135 people died. The SIT named corroded cables, welded suspenders, a heavy aluminium deck and overcrowding. Our replay uses 72 synthetic reports: the first RED fires 73 hours before the collapse time. This is a counterfactual on synthetic data, not a claim of prevention.",
     4: "DaraarVec is a read-only intelligence layer. Seven steps: observations, Unicode script identification, Param 2 embedding (the only AI step), failure-mode matching, evidence clustering, temporal trends, and asset-level intelligence.",
     5: "One embedding model, zero LLMs. A real live call: a Gujarati report about a rusting cable with broken wires. Pull toward failure 0.706, minus 0.9 times the routine pull, plus a small vote from labelled neighbours: margin 0.773, so structural risk, F1 cable corrosion. Everything after the embedding is arithmetic.",
