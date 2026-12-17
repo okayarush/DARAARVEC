@@ -5,15 +5,15 @@
 **Source of embeddings:** Real Param 2 Embedding vectors (loaded from `src/data/cache/`, 0 new model calls during CSV export; `evaluation/outputs/eval_report.json` generated `2026-12-17T06:08:15+00:00`)
 
 > **Empirical Evaluation vs. Synthetic Demonstration:**  
-> All datasets in this repository are **hand-authored synthetic reconstructions** (`data/README_SYNTHETIC.md`). Within these synthetic datasets:
+> All datasets in this repository are **hand-authored synthetic reconstructions** (`src/data/README_SYNTHETIC.md`). Within these synthetic datasets:
 > - **Empirical Evaluation Splits** (`test_queries.csv` / `product_outputs.csv`, `n = 185`): Held-out, gold-labelled test sets (`validation_test` `n = 105` + `portal_export` `n = 80`) never seen during calibration (`calib` `n = 105`).
-> - **Synthetic Retrospective Demonstration** (`data/morbi_replay.jsonl`, `n = 72`): A causal hour-by-hour replay of fictional citizen reports reconstructed around the 30 Oct 2022 Morbi Jhulto Pul collapse mechanisms. Used to demonstrate temporal pressure, drift velocity, and incident genealogy—not historical evidence that the collapse could have been prevented.
+> - **Synthetic Retrospective Demonstration** (`src/data/morbi_replay.jsonl`, `n = 72`): A causal hour-by-hour replay of fictional citizen reports reconstructed around the 30 Oct 2022 Morbi Jhulto Pul collapse mechanisms. Used to demonstrate temporal pressure, drift velocity, and incident genealogy—not historical evidence that the collapse could have been prevented.
 
 ---
 
 ## 1. Evaluation Methodology
 
-1. **Zero Data Leakage Calibration:** All hyperparameters (`λ = 0.90`, `τ = 0.00`, `α = 0.10`, `cluster_threshold = 0.60`, `θ_velocity = 0.04`) and the 7-NN reference example bank (`daraarvec/anchor_bank.py`) were fitted/calibrated strictly on the `calib` split (`n = 105`) of `data/validation_labeled.csv`, with same-incident duplicate groups excluded from voting during calibration. The Language-Neutral Lens (`daraarvec/lens.py`) was fitted unsupervised (no gold labels read) on `calib` raw texts + unlabeled `portal_export` raw texts + anchor phrases.
+1. **Zero Data Leakage Calibration:** All hyperparameters (`λ = 0.90`, `τ = 0.00`, `α = 0.10`, `cluster_threshold = 0.60`, `θ_velocity = 0.04`) and the 7-NN reference example bank (`src/daraarvec/anchor_bank.py`) were fitted/calibrated strictly on the `calib` split (`n = 105`) of `src/data/validation_labeled.csv`, with same-incident duplicate groups excluded from voting during calibration. The Language-Neutral Lens (`src/daraarvec/lens.py`) was fitted unsupervised (no gold labels read) on `calib` raw texts + unlabeled `portal_export` raw texts + anchor phrases.
 2. **Scoring Rule:** For each query embedding $z$ in lens space:
    $$M(z) = \max_{i \in \{F_1..F_5\}} \text{topk\_mean}_3(\cos(z, P_i)) - \lambda \max_{j} \cos(z, R_j) + \alpha \cdot \text{knn\_vote}_7(z)$$
    A report is classified as `Structural Risk` iff $M(z) > \tau$, and assigned to $\arg\max_i (\cos(z, f_i) + \text{topk\_mean}_3(z, P_i))$. Otherwise it is `Routine / Safe` (`N0`).
@@ -99,7 +99,7 @@
 
 ## 3. Secondary Held-Out Evaluation (`portal_export`, `n = 80`)
 
-Evaluated on `data/aaple_sarkar_morbi_export.csv` joined with `data/aaple_sarkar_morbi_export.labels.csv` (`τ = 0.00`, `λ = 0.90`).
+Evaluated on `src/data/aaple_sarkar_morbi_export.csv` joined with `src/data/aaple_sarkar_morbi_export.labels.csv` (`τ = 0.00`, `λ = 0.90`).
 
 ### Confusion Matrix & Summary Metrics (`portal_export`, `n = 80`)
 
